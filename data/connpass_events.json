@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T08:50:42.355734+09:00",
+  "fetched_at": "2026-12-01T22:24:07.182657+09:00",
   "date": "20261201",
   "count": 6,
   "events": [
@@ -16,7 +16,7 @@
       "published_at": "2026-11-25T09:59:32+09:00",
       "limit": 20,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 17735,
         "subdomain": "ht-kaiwai",
@@ -30,7 +30,7 @@
       "owner_id": 2079,
       "owner_nickname": "hidesuke",
       "owner_display_name": "hidesuke",
-      "accepted": 3,
+      "accepted": 4,
       "waiting": 0,
       "updated_at": "2026-11-25T09:59:32+09:00"
     },
@@ -38,7 +38,7 @@
       "id": 411840,
       "title": "第64回 Tokyo Jazug Night",
       "catch": "年末恒例大LT大会！！",
-      "description": "<h1>今年最後のLT大会！登壇者を大募集します！！</h1>\n<p>今回は<strong>懇親会しながらのLT大会</strong>です！<br>\nLT（ライトニング）とは持ち時間(今回は10分)の短いプレゼンテーションのことです。<br>\nMicrosoft Azureがテーマなら何でもOK!! (Igniteの最新アップデートの共有をしてくれる方大歓迎！！)<br>\n登壇したいけどメインセッションは。。。や、40分も話せないけど細かいネタはある方など大歓迎です！！ <br>\n軽食やドリンクを囲みながらワイワイしましょう。<br></p>\n<h3>登壇テーマの例</h3>\n<ul>\n<li>今年の胸アツAzureサービスは〇〇〇！</li>\n<li>サンタさん〇〇〇に〇〇〇な機能をください！</li>\n<li>初心者だからこそ気づいた〇〇〇(Azureのサービス)のつまずきポイント！</li>\n<li>今年の大失敗と大成功！</li>\n</ul>\n<h1>来場時の注意事項</h1>\n<p>会場の都合で、 <strong>20時00分以降は入場をお待ちいただく、または入場いただくことができない可能性があります</strong> 。20時00分までの来場をお願いします。<br></p>\n<h1>イベント登録時の氏名及び所属入力のお願い</h1>\n<p>会場の入館管理をより効率化するため、本イベント登録時に氏名(ローマ字)および所属(日本語)の入力を必須とさせていただきます。(本来であればオフライン参加の方のみ必須としたいのですが、Connpassのアンケートでは特定ステータスの方のみの必須入力というのができませんでした。) <br>\nなお頂いた情報に関しては入館管理以外使用いたしません。</p>\n<h1>当日の配信について</h1>\n<p>当日はYoutube Liveでの配信を予定しております。\n参加申し込みした方は、本ページの「参加者への情報」で表示されていますのでご確認ください。</p>\n<h1>Tokyo Jazug Nightとは</h1>\n<ul>\n<li>毎月だいたい第3,4週の平日夜に東京で開催する予定のJapan Azure User Groupの勉強会です。</li>\n<li>毎回、テーマを2つ(くらい)用意してお届けします。 Jazugのゆるふわっとした勉強会にしていきますので、しゃべりたい！って人も募集しています。</li>\n</ul>\n<h1>アジェンダ📌</h1>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>タイトル</th>\n<th>スピーカー</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>19:30 - 19:35</td>\n<td>ご挨拶 &amp; 諸注意</td>\n<td>jazug</td>\n</tr>\n<tr>\n<td>19:35 - 19:45 (10min)</td>\n<td>コスト最適化目線で見る Microsoft Ignite 2026 まとめ</td>\n<td>御成門プログラマー</td>\n</tr>\n<tr>\n<td>19:50 - 20:00 (10min)</td>\n<td>GCPユーザーがAzureを使ってみた（仮）</td>\n<td>cris-cmd</td>\n</tr>\n<tr>\n<td>20:05 - 20:15 (10min)</td>\n<td>(仮)Microsoft Ignite 2026 レポート</td>\n<td>Harada Kotaro</td>\n</tr>\n<tr>\n<td>20:20 - 20:35 (15min)</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>20:35 - 20:45 (10min)</td>\n<td>AVD運用のトラブルシューティング関して話したいです(タイトル未定)</td>\n<td>akio1024-</td>\n</tr>\n<tr>\n<td>20:50 - 21:00 (10min)</td>\n<td>Microsoft Sentinel を使ったセキュリティ運用を考えてみた</td>\n<td>Kazuki Masuda</td>\n</tr>\n<tr>\n<td>21:05 - 21:15 (10min)</td>\n<td>Graph API(カスタムスクリプト)実行基盤の開発</td>\n<td>Tsubasa_A_0417</td>\n</tr>\n<tr>\n<td>21:20 - 21:30 (10min)</td>\n<td>イグナイトに行ってきました</td>\n<td>ueshiman21</td>\n</tr>\n<tr>\n<td>21:30 - 21:35 (5min)</td>\n<td>告知</td>\n<td>jazug</td>\n</tr>\n</tbody>\n</table>\n<h2></h2>\n<h1>注意点</h1>\n<p>懇親会は予定しておりません。</p>\n<h1>参加いただくすべての方へのお願い ⚠️</h1>\n<p>私たちは、勉強会に参加する全員をコミュニティメンバーと考えています。すべてのコミュニティメンバーが悲しむことがないよう、以下のような迷惑行為は禁止させていただきます。迷惑行為を取られた方は、即刻退場いただくとともに、次回以降の勉強会への参加をお断りします。</p>\n<ul>\n<li>参加者、スピーカー、スタッフ、各種スポンサーを含むすべてのコミュニティメンバーに対する、ハラスメント行為</li>\n<li>人材紹介、転職、宗教、マルチ商法など、本勉強会とは関係のない勧誘や営業活動</li>\n</ul>\n<p>もしこれらの行為を受けた・目撃した場合は <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdhyQvNtPaRp1BaiB13OKkZrmcY4AEf3q3Yx9HQk-tf50Eg0w/viewform\" rel=\"nofollow\">JAZUG 報告フォーム</a> にてご連絡ください。</p>\n<p>また、セッション中の写真撮影は、シャッター音など周りの方へのご配慮をお願いいたします。 次回以降の勉強会のリクエストは大歓迎です。『こんなことを知りたい！』というご希望がありましたら、是非スタッフまでお知らせください。</p>",
+      "description": "<h1>今年最後のLT大会！登壇者を大募集します！！</h1>\n<p>今回は<strong>懇親会しながらのLT大会</strong>です！<br>\nLT（ライトニング）とは持ち時間(今回は10分)の短いプレゼンテーションのことです。<br>\nMicrosoft Azureがテーマなら何でもOK!! (Igniteの最新アップデートの共有をしてくれる方大歓迎！！)<br>\n登壇したいけどメインセッションは。。。や、40分も話せないけど細かいネタはある方など大歓迎です！！ <br>\n軽食やドリンクを囲みながらワイワイしましょう。<br></p>\n<h3>登壇テーマの例</h3>\n<ul>\n<li>今年の胸アツAzureサービスは〇〇〇！</li>\n<li>サンタさん〇〇〇に〇〇〇な機能をください！</li>\n<li>初心者だからこそ気づいた〇〇〇(Azureのサービス)のつまずきポイント！</li>\n<li>今年の大失敗と大成功！</li>\n</ul>\n<h1>来場時の注意事項</h1>\n<p>会場の都合で、 <strong>20時00分以降は入場をお待ちいただく、または入場いただくことができない可能性があります</strong> 。20時00分までの来場をお願いします。<br></p>\n<h1>イベント登録時の氏名及び所属入力のお願い</h1>\n<p>会場の入館管理をより効率化するため、本イベント登録時に氏名(ローマ字)および所属(日本語)の入力を必須とさせていただきます。(本来であればオフライン参加の方のみ必須としたいのですが、Connpassのアンケートでは特定ステータスの方のみの必須入力というのができませんでした。) <br>\nなお頂いた情報に関しては入館管理以外使用いたしません。</p>\n<h1>当日の配信について</h1>\n<p>当日はYoutube Liveでの配信を予定しております。\n参加申し込みした方は、本ページの「参加者への情報」で表示されていますのでご確認ください。</p>\n<h1>Tokyo Jazug Nightとは</h1>\n<ul>\n<li>毎月だいたい第3,4週の平日夜に東京で開催する予定のJapan Azure User Groupの勉強会です。</li>\n<li>毎回、テーマを2つ(くらい)用意してお届けします。 Jazugのゆるふわっとした勉強会にしていきますので、しゃべりたい！って人も募集しています。</li>\n</ul>\n<h1>アジェンダ📌</h1>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>タイトル</th>\n<th>スピーカー</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>19:30 - 19:35</td>\n<td>ご挨拶 &amp; 諸注意</td>\n<td>jazug</td>\n</tr>\n<tr>\n<td>19:35 - 19:45 (10min)</td>\n<td>コスト最適化目線で見る Microsoft Ignite 2026 まとめ</td>\n<td>御成門プログラマー</td>\n</tr>\n<tr>\n<td>19:50 - 20:00 (10min)</td>\n<td>Azure初心者がArcを使ってみた（仮）</td>\n<td>Cris</td>\n</tr>\n<tr>\n<td>20:05 - 20:15 (10min)</td>\n<td>(仮)Microsoft Ignite 2026 レポート</td>\n<td>Harada Kotaro</td>\n</tr>\n<tr>\n<td>20:20 - 20:35 (15min)</td>\n<td>休憩</td>\n<td></td>\n</tr>\n<tr>\n<td>20:35 - 20:45 (10min)</td>\n<td>CVEで知るセキュリティ業務のプラクティス</td>\n<td>akio1024-</td>\n</tr>\n<tr>\n<td>20:50 - 21:00 (10min)</td>\n<td>Microsoft Sentinel を使ったセキュリティ運用を考えてみた</td>\n<td>Kazuki Masuda</td>\n</tr>\n<tr>\n<td>21:05 - 21:15 (10min)</td>\n<td>Graph API(カスタムスクリプト)実行基盤の開発</td>\n<td>Tsubasa_A_0417CVE</td>\n</tr>\n<tr>\n<td>21:20 - 21:30 (10min)</td>\n<td>イグナイトに行ってきました</td>\n<td>ueshiman21</td>\n</tr>\n<tr>\n<td>21:30 - 21:35 (5min)</td>\n<td>告知</td>\n<td>jazug</td>\n</tr>\n</tbody>\n</table>\n<h2></h2>\n<h1>注意点</h1>\n<p>懇親会は予定しておりません。</p>\n<h1>参加いただくすべての方へのお願い ⚠️</h1>\n<p>私たちは、勉強会に参加する全員をコミュニティメンバーと考えています。すべてのコミュニティメンバーが悲しむことがないよう、以下のような迷惑行為は禁止させていただきます。迷惑行為を取られた方は、即刻退場いただくとともに、次回以降の勉強会への参加をお断りします。</p>\n<ul>\n<li>参加者、スピーカー、スタッフ、各種スポンサーを含むすべてのコミュニティメンバーに対する、ハラスメント行為</li>\n<li>人材紹介、転職、宗教、マルチ商法など、本勉強会とは関係のない勧誘や営業活動</li>\n</ul>\n<p>もしこれらの行為を受けた・目撃した場合は <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdhyQvNtPaRp1BaiB13OKkZrmcY4AEf3q3Yx9HQk-tf50Eg0w/viewform\" rel=\"nofollow\">JAZUG 報告フォーム</a> にてご連絡ください。</p>\n<p>また、セッション中の写真撮影は、シャッター音など周りの方へのご配慮をお願いいたします。 次回以降の勉強会のリクエストは大歓迎です。『こんなことを知りたい！』というご希望がありましたら、是非スタッフまでお知らせください。</p>",
       "url": "https://jazug.connpass.com/event/411840/",
       "image_url": "https://media.connpass.com/thumbs/72/87/7287b014b2c0d33408443320806004c9.png",
       "hash_tag": "jazug",
@@ -47,7 +47,7 @@
       "published_at": "2026-11-05T18:00:05+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 2451,
         "subdomain": "jazug",
@@ -61,24 +61,24 @@
       "owner_id": 17874,
       "owner_nickname": "ag0u3",
       "owner_display_name": "Yoshitomo Ago",
-      "accepted": 67,
+      "accepted": 83,
       "waiting": 0,
-      "updated_at": "2026-11-26T10:18:28+09:00"
+      "updated_at": "2026-12-01T18:39:04+09:00"
     },
     {
       "id": 409973,
       "title": "※増枠【カオナビ ✕ HERP】『ツール導入』を超えた組織浸透と、エンジニアの領域越境",
       "catch": "",
-      "description": "<h1>お知らせ</h1>\n<p>2026/11/30：ご好評につき、増枠しました。</p>\n<h1>💭 イベント概要</h1>\n<p><strong>『ツール導入』を超えた組織浸透と、エンジニアの領域越境のリアルを語り合うオフライン勉強会です！</strong></p>\n<p>AIの進化で、「開発」はボトルネックではなくなりつつあります。\nでは、ボトルネックはどこに移ったのでしょうか。そのとき、エンジニアは何をするのでしょうか。</p>\n<p>AIツールを入れて、コードを書くスピードは上がった。でも、「一部の人しか使っていない」「何を期待すればいいのか決めきれない」「期待は伝えたけれど、評価や制度が追いついていない」……そんな悩みはありませんか？</p>\n<p>ツールを入れるだけでは、組織は変わりません。\nエンジニアがディスカバリなど上流にも踏み込み、領域を越えていくには、期待の再定義と、それを後押しする評価や仕組みが必要になります。</p>\n<p>今回は、各社のエンジニア組織の現在地を持ち寄るミートアップを開催します。\nLTで各社の事例を共有したあとは、OST（オープン・スペース・テクノロジー）形式で、テーマごとに分かれてじっくり語り合います。</p>\n<p>正解を一方的にお伝えする場ではなく、「みんなで悩みを持ち寄り、一緒に考えたい」というスタンスです。オフラインならではの、生々しい話をしましょう 🗣️</p>\n<h2>🙋 こんな方におすすめ！</h2>\n<ul>\n<li>AIツールの導入・浸透で苦戦している、または工夫している方</li>\n<li>AI全盛期の中で、エンジニアにどんな期待を渡すか悩んでいるEM・マネージャー・リーダーの方</li>\n<li>開発がボトルネックでなくなった後、エンジニアがディスカバリや企画など上流へ越境する事例を知りたい方</li>\n<li>期待を伝えるだけでなく、評価制度などの仕組みに落とし込む方法に関心がある方</li>\n<li>同じ立場の方と、オフラインで本音ベースの情報交換をしたい方</li>\n</ul>\n<h1>📝 タイムテーブル</h1>\n<p>※ 当日までに変わる場合があります</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時間</th>\n<th style=\"text-align: left;\">やること</th>\n<th style=\"text-align: left;\">誰が</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">19:00</td>\n<td style=\"text-align: left;\">開場</td>\n<td style=\"text-align: left;\"></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:15</td>\n<td style=\"text-align: left;\">スタート・オープニング</td>\n<td style=\"text-align: left;\">運営</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:20</td>\n<td style=\"text-align: left;\">LT（各社2名、1人5分）</td>\n<td style=\"text-align: left;\">登壇者</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:55</td>\n<td style=\"text-align: left;\">OST</td>\n<td style=\"text-align: left;\">みんな</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">20:30</td>\n<td style=\"text-align: left;\">懇親会</td>\n<td style=\"text-align: left;\">みんな</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">21:00</td>\n<td style=\"text-align: left;\">クロージング</td>\n<td style=\"text-align: left;\">運営</td>\n</tr>\n</tbody>\n</table>\n<h1>LT</h1>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>会社</th>\n<th>登壇者</th>\n<th>タイトル</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>①</td>\n<td>株式会社HERP</td>\n<td>doya</td>\n<td>仕組みでエンジニアのドメイン関与を推進する〜AIネイティブな組織におけるエンジニアの役割の再定義〜</td>\n</tr>\n<tr>\n<td>②</td>\n<td>株式会社HERP</td>\n<td>mrsekut</td>\n<td>エンジニア全員ディスカバリやっている</td>\n</tr>\n<tr>\n<td>③</td>\n<td>株式会社カオナビ</td>\n<td>Genki Sano</td>\n<td>越境できるチームを増やすために、組織ができること</td>\n</tr>\n<tr>\n<td>④</td>\n<td>株式会社カオナビ</td>\n<td>Shohei Takai</td>\n<td>仕様書、いる？</td>\n</tr>\n</tbody>\n</table>\n<h1>🎤 登壇者</h1>\n<h2>doya</h2>\n<p><img src=\"https://lh3.googleusercontent.com/d/1x4l8LwuG7KdDIVupysoUMXNh8QgPiUwi\" width=\"150\"><br>\nX: <a href=\"https://x.com/hilinker\" rel=\"nofollow\">@hilinker</a></p>\n<p>株式会社HERP<br>\nプロダクト領域統括エンジニア</p>\n<p>2023年11月にHERPに入社し、2人目のエンジニアとして『ジョブミル』開発チームにジョイン。現在は、ジョブミルに加えて複数プロダクトを管轄し、プロダクト領域の統括エンジニアとして、全体の事業優先度の判断や開発プロセス設計、組織設計などを担う。直近はエンジニア採用責任者として、HERPのエンジニア採用全体の採用戦略等も策定している。</p>\n<h2>mrsekut</h2>\n<p><img src=\"https://lh3.googleusercontent.com/d/1jIPi4lpA6D1gU_6K5iNbFLtQn6otC1GI\" width=\"150\"><br>\nX: <a href=\"https://x.com/mrsekut\" rel=\"nofollow\">@mrsekut</a></p>\n<p>株式会社HERP<br>\nEM、フルスタックエンジニア</p>\n<p>「ジョブミル」の開発リードとしてプロダクト開発に従事。ユーザにとっても開発者にとっても「わかりやすさ」が大事で、それを追求している。直近はディスカバリできるエンジニア組織を作っている。</p>\n<h2>Genki Sano</h2>\n<p><img src=\"https://pbs.twimg.com/profile_images/1459059462460014592/33RGdKXk_400x400.jpg\" width=\"150\"><br>\nX: <a href=\"https://x.com/sanogemaru\" rel=\"nofollow\">@sanogemaru</a></p>\n<p>株式会社カオナビ<br>\nエンジニアリングマネージャー</p>\n<p>ソフトウェアエンジニアとしてキャリアをスタートし、小規模チームで開発からプロダクトマネジメント、顧客対応まで幅広く経験。その後2020年にカオナビへ入社し、テックリードを経て現在はエンジニアリングマネージャーとして組織づくりに取り組む。</p>\n<h2>Shohei Takai</h2>\n<p><img src=\"https://pbs.twimg.com/profile_images/1691382408292294656/YA9KjsEx.jpg\" width=\"150\"><br>\nX: <a href=\"https://x.com/shouheitakai\" rel=\"nofollow\">@shouheitakai</a></p>\n<p>株式会社カオナビ<br>\nフロントエンジニア、チームリーダー</p>\n<p>ソフトウェアエンジニアとしてSESでキャリアをスタートし、3人から20名までのチームでの開発リードを経験。その後プロダクトマネージャを経験しつつもやはりエンジニアが好きで、2024年からフロントエンジニアとしてカオナビへJoin。現在はチームリーダーとしてエンジニアを越境中</p>\n<h1>🤝 共催企業</h1>\n<h2>株式会社 カオナビ</h2>\n<p>株式会社カオナビは、「\"はたらく\"にテクノロジーを実装し 個の力から社会の仕様を変える」をパーパスに掲げる企業です。タレントマネジメントシステム「カオナビ」は国内シェアNo.1、利用企業数は4,500社超。マルチプロダクト戦略で蓄積した人材データとAIを掛け合わせ、新ビジョン「Talent intelligence」のもと、「個」の力を最大限に引き出すデータプラットフォーマーを目指しています。</p>\n<ul>\n<li><a href=\"https://corp.kaonavi.jp/\" rel=\"nofollow\">会社情報</a></li>\n<li><a href=\"https://recruit.kaonavi.jp/engineer/\" rel=\"nofollow\">採用情報</a></li>\n<li><a href=\"https://recruit.kaonavi.jp/careers/?j=engineer\" rel=\"nofollow\">求人一覧</a></li>\n</ul>\n<h2>株式会社 HERP</h2>\n<p>HERPは、「採用を変え、日本を強く。」をミッションに掲げ、デジタル人材採用を加速する採用管理システム「HERP Hire」やオンライン完結型リファレンスチェックツール「HERP Trust」、人材紹介システム「ジョブミル」、スタートアップに特化した求人メディア「HERP Career」など、複数のHRプロダクトを提供しています。  </p>\n<ul>\n<li><a href=\"https://herp.co.jp/\" rel=\"nofollow\">会社情報</a></li>\n<li><a href=\"https://careers.herp.co.jp/\" rel=\"nofollow\">採用情報</a></li>\n<li><a href=\"https://herp.careers/v1/herpinc/requisition-groups/84aec4e1-19c7-4268-b62a-027470d1ebd9\" rel=\"nofollow\">求人一覧</a></li>\n</ul>\n<h1>スポンサー</h1>\n<h2><a href=\"https://rosca.jp/\" rel=\"nofollow\">ROSCA株式会社</a></h2>\n<p>ROSCA株式会社では、<strong>「目の前の\"1\"を大切にし、最大限の価値を提供する」</strong>というビジョンのもと、IT人材に特化したエージェント事業を展開しています。\nジュニア層からハイキャリアまで、正社員・顧問・業務委託などの就業形態にとらわれず、一人ひとりに寄り添った最適なキャリア選択をサポートしています。</p>\n<h1>⚠️ 注意事項</h1>\n<p>当イベントの内容およびスケジュールは、予告なく変更となる場合があります。予めご了承ください。\nブログやSNS等で当イベントに関する発信を行う際は、公序良俗に反する内容のないよう、ご協力をお願いします。</p>\n<p>また、ご参加者の方々が最大限楽しんでいただけるよう、運営サイドで参加にふさわしくないと判断させていただいた方については、申し込み強制キャンセルやイベント中でのご退席などをお願いすることがございます。</p>\n<ul>\n<li>保険、宗教、ネットワークビジネスの勧誘が目的と見られる方</li>\n<li>その他運営サイドで参加が不適切だと判断した方</li>\n</ul>\n<p>誠に恐れ入りますが、あらかじめご了承くださいませ。</p>\n<h1>プライバシーポリシー</h1>\n<ul>\n<li><a href=\"https://herp.co.jp/privacypolicy\" rel=\"nofollow\">HERPプライバシーポリシー</a></li>\n<li><a href=\"https://corp.kaonavi.jp/privacypolicy/\" rel=\"nofollow\">株式会社カオナビ プライバシーポリシー</a></li>\n</ul>",
+      "description": "<h1>お知らせ</h1>\n<p>2026/12/01：ご好評につき、増枠しました。<br>\n2026/11/30：ご好評につき、増枠しました。</p>\n<h1>💭 イベント概要</h1>\n<p><strong>『ツール導入』を超えた組織浸透と、エンジニアの領域越境のリアルを語り合うオフライン勉強会です！</strong></p>\n<p>AIの進化で、「開発」はボトルネックではなくなりつつあります。\nでは、ボトルネックはどこに移ったのでしょうか。そのとき、エンジニアは何をするのでしょうか。</p>\n<p>AIツールを入れて、コードを書くスピードは上がった。でも、「一部の人しか使っていない」「何を期待すればいいのか決めきれない」「期待は伝えたけれど、評価や制度が追いついていない」……そんな悩みはありませんか？</p>\n<p>ツールを入れるだけでは、組織は変わりません。\nエンジニアがディスカバリなど上流にも踏み込み、領域を越えていくには、期待の再定義と、それを後押しする評価や仕組みが必要になります。</p>\n<p>今回は、各社のエンジニア組織の現在地を持ち寄るミートアップを開催します。\nLTで各社の事例を共有したあとは、OST（オープン・スペース・テクノロジー）形式で、テーマごとに分かれてじっくり語り合います。</p>\n<p>正解を一方的にお伝えする場ではなく、「みんなで悩みを持ち寄り、一緒に考えたい」というスタンスです。オフラインならではの、生々しい話をしましょう 🗣️</p>\n<h2>🙋 こんな方におすすめ！</h2>\n<ul>\n<li>AIツールの導入・浸透で苦戦している、または工夫している方</li>\n<li>AI全盛期の中で、エンジニアにどんな期待を渡すか悩んでいるEM・マネージャー・リーダーの方</li>\n<li>開発がボトルネックでなくなった後、エンジニアがディスカバリや企画など上流へ越境する事例を知りたい方</li>\n<li>期待を伝えるだけでなく、評価制度などの仕組みに落とし込む方法に関心がある方</li>\n<li>同じ立場の方と、オフラインで本音ベースの情報交換をしたい方</li>\n</ul>\n<h1>📝 タイムテーブル</h1>\n<p>※ 当日までに変わる場合があります</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時間</th>\n<th style=\"text-align: left;\">やること</th>\n<th style=\"text-align: left;\">誰が</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">19:00</td>\n<td style=\"text-align: left;\">開場</td>\n<td style=\"text-align: left;\"></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:15</td>\n<td style=\"text-align: left;\">スタート・オープニング</td>\n<td style=\"text-align: left;\">運営</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:20</td>\n<td style=\"text-align: left;\">LT（各社2名、1人5分）</td>\n<td style=\"text-align: left;\">登壇者</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">19:55</td>\n<td style=\"text-align: left;\">OST</td>\n<td style=\"text-align: left;\">みんな</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">20:30</td>\n<td style=\"text-align: left;\">懇親会</td>\n<td style=\"text-align: left;\">みんな</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">21:00</td>\n<td style=\"text-align: left;\">クロージング</td>\n<td style=\"text-align: left;\">運営</td>\n</tr>\n</tbody>\n</table>\n<h1>LT</h1>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>会社</th>\n<th>登壇者</th>\n<th>タイトル</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>①</td>\n<td>株式会社HERP</td>\n<td>doya</td>\n<td>仕組みでエンジニアのドメイン関与を推進する〜AIネイティブな組織におけるエンジニアの役割の再定義〜</td>\n</tr>\n<tr>\n<td>②</td>\n<td>株式会社HERP</td>\n<td>mrsekut</td>\n<td>エンジニア全員ディスカバリやっている</td>\n</tr>\n<tr>\n<td>③</td>\n<td>株式会社カオナビ</td>\n<td>Genki Sano</td>\n<td>越境できるチームを増やすために、組織ができること</td>\n</tr>\n<tr>\n<td>④</td>\n<td>株式会社カオナビ</td>\n<td>Shohei Takai</td>\n<td>仕様書、いる？</td>\n</tr>\n</tbody>\n</table>\n<h1>🎤 登壇者</h1>\n<h2>doya</h2>\n<p><img src=\"https://lh3.googleusercontent.com/d/1x4l8LwuG7KdDIVupysoUMXNh8QgPiUwi\" width=\"150\"><br>\nX: <a href=\"https://x.com/hilinker\" rel=\"nofollow\">@hilinker</a></p>\n<p>株式会社HERP<br>\nプロダクト領域統括エンジニア</p>\n<p>2023年11月にHERPに入社し、2人目のエンジニアとして『ジョブミル』開発チームにジョイン。現在は、ジョブミルに加えて複数プロダクトを管轄し、プロダクト領域の統括エンジニアとして、全体の事業優先度の判断や開発プロセス設計、組織設計などを担う。直近はエンジニア採用責任者として、HERPのエンジニア採用全体の採用戦略等も策定している。</p>\n<h2>mrsekut</h2>\n<p><img src=\"https://lh3.googleusercontent.com/d/1jIPi4lpA6D1gU_6K5iNbFLtQn6otC1GI\" width=\"150\"><br>\nX: <a href=\"https://x.com/mrsekut\" rel=\"nofollow\">@mrsekut</a></p>\n<p>株式会社HERP<br>\nEM、フルスタックエンジニア</p>\n<p>「ジョブミル」の開発リードとしてプロダクト開発に従事。ユーザにとっても開発者にとっても「わかりやすさ」が大事で、それを追求している。直近はディスカバリできるエンジニア組織を作っている。</p>\n<h2>Genki Sano</h2>\n<p><img src=\"https://pbs.twimg.com/profile_images/1459059462460014592/33RGdKXk_400x400.jpg\" width=\"150\"><br>\nX: <a href=\"https://x.com/sanogemaru\" rel=\"nofollow\">@sanogemaru</a></p>\n<p>株式会社カオナビ<br>\nエンジニアリングマネージャー</p>\n<p>ソフトウェアエンジニアとしてキャリアをスタートし、小規模チームで開発からプロダクトマネジメント、顧客対応まで幅広く経験。その後2020年にカオナビへ入社し、テックリードを経て現在はエンジニアリングマネージャーとして組織づくりに取り組む。</p>\n<h2>Shohei Takai</h2>\n<p><img src=\"https://pbs.twimg.com/profile_images/1691382408292294656/YA9KjsEx.jpg\" width=\"150\"><br>\nX: <a href=\"https://x.com/shouheitakai\" rel=\"nofollow\">@shouheitakai</a></p>\n<p>株式会社カオナビ<br>\nフロントエンジニア、チームリーダー</p>\n<p>ソフトウェアエンジニアとしてSESでキャリアをスタートし、3人から20名までのチームでの開発リードを経験。その後プロダクトマネージャを経験しつつもやはりエンジニアが好きで、2024年からフロントエンジニアとしてカオナビへJoin。現在はチームリーダーとしてエンジニアを越境中</p>\n<h1>ハッシュタグ</h1>\n<p><strong><a href=\"http://x.com/hashtag/kaonavi_herp_meetup\" rel=\"nofollow\">#kaonavi_herp_meetup</a></strong></p>\n<p>参加者の皆様、こちらのハッシュタグでポストよろしくお願いいたします！</p>\n<h1>🤝 共催企業</h1>\n<h2>株式会社 カオナビ</h2>\n<p>株式会社カオナビは、「\"はたらく\"にテクノロジーを実装し 個の力から社会の仕様を変える」をパーパスに掲げる企業です。タレントマネジメントシステム「カオナビ」は国内シェアNo.1、利用企業数は4,500社超。マルチプロダクト戦略で蓄積した人材データとAIを掛け合わせ、新ビジョン「Talent intelligence」のもと、「個」の力を最大限に引き出すデータプラットフォーマーを目指しています。</p>\n<ul>\n<li><a href=\"https://corp.kaonavi.jp/\" rel=\"nofollow\">会社情報</a></li>\n<li><a href=\"https://recruit.kaonavi.jp/engineer/\" rel=\"nofollow\">採用情報</a></li>\n<li><a href=\"https://recruit.kaonavi.jp/careers/?j=engineer\" rel=\"nofollow\">求人一覧</a></li>\n</ul>\n<h2>株式会社 HERP</h2>\n<p>HERPは、「採用を変え、日本を強く。」をミッションに掲げ、デジタル人材採用を加速する採用管理システム「HERP Hire」やオンライン完結型リファレンスチェックツール「HERP Trust」、人材紹介システム「ジョブミル」、スタートアップに特化した求人メディア「HERP Career」など、複数のHRプロダクトを提供しています。  </p>\n<ul>\n<li><a href=\"https://herp.co.jp/\" rel=\"nofollow\">会社情報</a></li>\n<li><a href=\"https://careers.herp.co.jp/\" rel=\"nofollow\">採用情報</a></li>\n<li><a href=\"https://herp.careers/v1/herpinc/requisition-groups/84aec4e1-19c7-4268-b62a-027470d1ebd9\" rel=\"nofollow\">求人一覧</a></li>\n</ul>\n<h1>スポンサー</h1>\n<h2><a href=\"https://rosca.jp/\" rel=\"nofollow\">ROSCA株式会社</a></h2>\n<p>ROSCA株式会社では、<strong>「目の前の\"1\"を大切にし、最大限の価値を提供する」</strong>というビジョンのもと、IT人材に特化したエージェント事業を展開しています。\nジュニア層からハイキャリアまで、正社員・顧問・業務委託などの就業形態にとらわれず、一人ひとりに寄り添った最適なキャリア選択をサポートしています。</p>\n<h1>⚠️ 注意事項</h1>\n<p>当イベントの内容およびスケジュールは、予告なく変更となる場合があります。予めご了承ください。\nブログやSNS等で当イベントに関する発信を行う際は、公序良俗に反する内容のないよう、ご協力をお願いします。</p>\n<p>また、ご参加者の方々が最大限楽しんでいただけるよう、運営サイドで参加にふさわしくないと判断させていただいた方については、申し込み強制キャンセルやイベント中でのご退席などをお願いすることがございます。</p>\n<ul>\n<li>保険、宗教、ネットワークビジネスの勧誘が目的と見られる方</li>\n<li>その他運営サイドで参加が不適切だと判断した方</li>\n</ul>\n<p>誠に恐れ入りますが、あらかじめご了承くださいませ。</p>\n<h1>プライバシーポリシー</h1>\n<ul>\n<li><a href=\"https://herp.co.jp/privacypolicy\" rel=\"nofollow\">HERPプライバシーポリシー</a></li>\n<li><a href=\"https://corp.kaonavi.jp/privacypolicy/\" rel=\"nofollow\">株式会社カオナビ プライバシーポリシー</a></li>\n</ul>",
       "url": "https://kaonavi.connpass.com/event/409973/",
       "image_url": "https://media.connpass.com/thumbs/65/55/6555306eb63bfffeb6a4a22182b9451e.png",
       "hash_tag": "kaonavi_herp_meetup",
       "started_at": "2026-12-01T19:15:00+09:00",
       "ended_at": "2026-12-01T21:15:00+09:00",
       "published_at": "2026-10-28T10:15:42+09:00",
-      "limit": 40,
+      "limit": 45,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 12201,
         "subdomain": "kaonavi",
@@ -92,40 +92,9 @@
       "owner_id": 648513,
       "owner_nickname": "kaonavi",
       "owner_display_name": "kaonavi",
-      "accepted": 34,
+      "accepted": 41,
       "waiting": 0,
-      "updated_at": "2026-11-30T16:35:22+09:00"
-    },
-    {
-      "id": 411235,
-      "title": "毎週火曜にやってる！プログラミング&ITなんでも勉強部屋（12月第1週）",
-      "catch": "毎週火曜にやってる、もくもく勉強部屋！！",
-      "description": "<p><a href=\"https://twitter.com/search?q=%23%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E5%8B%89%E5%BC%B7%E9%83%A8%E5%B1%8B%20%20%23eLV%E5%8B%89%E5%BC%B7%E4%BC%9A&amp;src=typed_query\" rel=\"nofollow\">#プログラミング勉強部屋 #eLV勉強会</a> </p>\n<h2>毎週火曜やってます!!</h2>\n<p>※その他の火曜も参加希望の場合は<a href=\"https://hfs.connpass.com/\" rel=\"nofollow\">このリンク</a> からお願いします！<br><br></p>\n<h2>どんなイベント？<br></h2>\n<p>一人だと、自宅だと、だらけちゃって自分に負けちゃう！やる気はあるのに進まない......心配ありません、人間そんなものです（笑）そこで、以下の環境を用意しております！！<br></p>\n<ul>\n<li>\n<h5>なんとなく学習モードに切り替わることのできる「場」</h5>\n</li>\n<li>\n<h5>一人ではなく同じような学習テーマをもった「仲間」</h5>\n</li>\n<li>\n<h5>毎週火曜日開催！</h5>\n</li>\n</ul>\n<p>無言、途中参加、途中退出、ちょっと抜けてまた戻ってくる、などなど自由です。<br>\nゆる〜くやっているので、お気軽にご参加ください。<br>\n<img alt=\"ロゴ画像\" src=\"https://cdn-ak.f.st-hatena.com/images/fotolife/m/medellinjp/20240118/20240118120528.jpg\"></p>\n<h2>参加者ってどんなことやっているの？<br></h2>\n<p>・プログラミングの勉強<br>\n・ネットワークやCloudの勉強<br>\n・書籍を読む<br>\n・会社の仕事を仕上げる<br>\n・各種資料を作成する<br>\n・ブログなどの記事を書く<br>\n・統計や数学など基礎的な勉強<br>\n・その他なんでも！<br></p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">Time</th>\n<th style=\"text-align: left;\">内容</th>\n<th style=\"text-align: left;\">備考</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">18:00</td>\n<td style=\"text-align: left;\">勉強部屋OPEN！</td>\n<td style=\"text-align: left;\"></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:00~20:00</td>\n<td style=\"text-align: left;\">自習タイム</td>\n<td style=\"text-align: left;\">途中入場OK！</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">20:00~20:30頃</td>\n<td style=\"text-align: left;\">自己紹介＆交流タイム</td>\n<td style=\"text-align: left;\">最近の「気付き・学び」「興味」などその日の人数や雰囲気でお話しいただきますのでご準備を！<br> スライドを使ってのショートプレゼンもOK<br>※できるだけ皆が分かるような＆利するような内容でお願いしまーす！</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">20:30~22:00</td>\n<td style=\"text-align: left;\">自習タイム</td>\n<td style=\"text-align: left;\">途中退場OK！</td>\n</tr>\n</tbody>\n</table>\n<h2>■参加資格</h2>\n<ul>\n<li>無断欠席しない人</li>\n<li>\n<p>ITエンジニアまたはITエンジニアを目指す人（学生さんも歓迎）</p>\n</li>\n<li>\n<h5>eLVオフィシャルサイト、またイベント告知サイトなどへの掲載目的として勉強会、交流会風景の撮影を行わせて頂いております。掲載へ不都合が御座います方は、恐れ入りますが運営スタッフまでお申し出下さい。</h5>\n</li>\n</ul>\n<h2>■ITエンジニアコミュニティeLVとは？</h2>\n<p><img alt=\"ロゴ画像\" src=\"https://assets.st-note.com/img/1705545691300-zhq3UaWO4g.png\"></p>\n<p>eLVはスキルアップに資する誰でも参加可能なコミュニティです。</p>\n<p>※他のイベントはこちらからチェック下さい。<br>\n<a href=\"https://elv.connpass.com/\" rel=\"nofollow\">https://elv.connpass.com/</a></p>\n<p>※Co-Creation BAR（ICT関係者の集うBAR）のイベントはこちらからチェック下さい。<br>\n<a href=\"https://elv-ccb.connpass.com/\" rel=\"nofollow\">https://elv-ccb.connpass.com/</a></p>\n<p><br>\n<br></p>\n<h1>運営母体とお問合せ先について</h1>\n<hr>\n<p>ITエンジニアコミュニティeLV（engineer's Learning･Vesper）powered by <a href=\"https://note.com/cre_co_es\" rel=\"nofollow\">CRE-CO</a>\n<br>〒102-0093 東京都千代田区平河町1-4-3 平河町伏見ビル 2F Co-CreationLABO\n<br>e-MAIL：elv@cre-co.jp</p>",
-      "url": "https://hfs.connpass.com/event/411235/",
-      "image_url": "https://media.connpass.com/thumbs/ac/08/ac08caf5d6f6fbad2c98f7119e04f98a.png",
-      "hash_tag": "プログラミング勉強部屋",
-      "started_at": "2026-12-01T19:00:00+09:00",
-      "ended_at": "2026-12-01T22:00:00+09:00",
-      "published_at": "2026-11-10T07:01:29+09:00",
-      "limit": null,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 1717,
-        "subdomain": "hfs",
-        "title": "Hacker’s Free Space",
-        "url": "https://hfs.connpass.com/"
-      },
-      "address": "〒102-0093 東京都千代田区平河町1-4-3 平河町伏見ビル 2F",
-      "place": "Co-Creation LABO",
-      "lat": "35.682793000000",
-      "lon": "139.739039500000",
-      "owner_id": 14295,
-      "owner_nickname": "medellinjp",
-      "owner_display_name": "冨元 雅仁",
-      "accepted": 4,
-      "waiting": 0,
-      "updated_at": "2026-11-10T07:01:29+09:00"
+      "updated_at": "2026-12-01T19:45:38+09:00"
     },
     {
       "id": 412957,
@@ -140,7 +109,7 @@
       "published_at": "2026-11-21T10:01:41+09:00",
       "limit": 10,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 11523,
         "subdomain": "tokium",
@@ -159,6 +128,37 @@
       "updated_at": "2026-11-21T10:01:41+09:00"
     },
     {
+      "id": 411235,
+      "title": "毎週火曜にやってる！プログラミング&ITなんでも勉強部屋（12月第1週）",
+      "catch": "毎週火曜にやってる、もくもく勉強部屋！！",
+      "description": "<p><a href=\"https://twitter.com/search?q=%23%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E5%8B%89%E5%BC%B7%E9%83%A8%E5%B1%8B%20%20%23eLV%E5%8B%89%E5%BC%B7%E4%BC%9A&amp;src=typed_query\" rel=\"nofollow\">#プログラミング勉強部屋 #eLV勉強会</a> </p>\n<h2>毎週火曜やってます!!</h2>\n<p>※その他の火曜も参加希望の場合は<a href=\"https://hfs.connpass.com/\" rel=\"nofollow\">このリンク</a> からお願いします！<br><br></p>\n<h2>どんなイベント？<br></h2>\n<p>一人だと、自宅だと、だらけちゃって自分に負けちゃう！やる気はあるのに進まない......心配ありません、人間そんなものです（笑）そこで、以下の環境を用意しております！！<br></p>\n<ul>\n<li>\n<h5>なんとなく学習モードに切り替わることのできる「場」</h5>\n</li>\n<li>\n<h5>一人ではなく同じような学習テーマをもった「仲間」</h5>\n</li>\n<li>\n<h5>毎週火曜日開催！</h5>\n</li>\n</ul>\n<p>無言、途中参加、途中退出、ちょっと抜けてまた戻ってくる、などなど自由です。<br>\nゆる〜くやっているので、お気軽にご参加ください。<br>\n<img alt=\"ロゴ画像\" src=\"https://cdn-ak.f.st-hatena.com/images/fotolife/m/medellinjp/20240118/20240118120528.jpg\"></p>\n<h2>参加者ってどんなことやっているの？<br></h2>\n<p>・プログラミングの勉強<br>\n・ネットワークやCloudの勉強<br>\n・書籍を読む<br>\n・会社の仕事を仕上げる<br>\n・各種資料を作成する<br>\n・ブログなどの記事を書く<br>\n・統計や数学など基礎的な勉強<br>\n・その他なんでも！<br></p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">Time</th>\n<th style=\"text-align: left;\">内容</th>\n<th style=\"text-align: left;\">備考</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">18:00</td>\n<td style=\"text-align: left;\">勉強部屋OPEN！</td>\n<td style=\"text-align: left;\"></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">18:00~20:00</td>\n<td style=\"text-align: left;\">自習タイム</td>\n<td style=\"text-align: left;\">途中入場OK！</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">20:00~20:30頃</td>\n<td style=\"text-align: left;\">自己紹介＆交流タイム</td>\n<td style=\"text-align: left;\">最近の「気付き・学び」「興味」などその日の人数や雰囲気でお話しいただきますのでご準備を！<br> スライドを使ってのショートプレゼンもOK<br>※できるだけ皆が分かるような＆利するような内容でお願いしまーす！</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">20:30~22:00</td>\n<td style=\"text-align: left;\">自習タイム</td>\n<td style=\"text-align: left;\">途中退場OK！</td>\n</tr>\n</tbody>\n</table>\n<h2>■参加資格</h2>\n<ul>\n<li>無断欠席しない人</li>\n<li>\n<p>ITエンジニアまたはITエンジニアを目指す人（学生さんも歓迎）</p>\n</li>\n<li>\n<h5>eLVオフィシャルサイト、またイベント告知サイトなどへの掲載目的として勉強会、交流会風景の撮影を行わせて頂いております。掲載へ不都合が御座います方は、恐れ入りますが運営スタッフまでお申し出下さい。</h5>\n</li>\n</ul>\n<h2>■ITエンジニアコミュニティeLVとは？</h2>\n<p><img alt=\"ロゴ画像\" src=\"https://assets.st-note.com/img/1705545691300-zhq3UaWO4g.png\"></p>\n<p>eLVはスキルアップに資する誰でも参加可能なコミュニティです。</p>\n<p>※他のイベントはこちらからチェック下さい。<br>\n<a href=\"https://elv.connpass.com/\" rel=\"nofollow\">https://elv.connpass.com/</a></p>\n<p>※Co-Creation BAR（ICT関係者の集うBAR）のイベントはこちらからチェック下さい。<br>\n<a href=\"https://elv-ccb.connpass.com/\" rel=\"nofollow\">https://elv-ccb.connpass.com/</a></p>\n<p><br>\n<br></p>\n<h1>運営母体とお問合せ先について</h1>\n<hr>\n<p>ITエンジニアコミュニティeLV（engineer's Learning･Vesper）powered by <a href=\"https://note.com/cre_co_es\" rel=\"nofollow\">CRE-CO</a>\n<br>〒102-0093 東京都千代田区平河町1-4-3 平河町伏見ビル 2F Co-CreationLABO\n<br>e-MAIL：elv@cre-co.jp</p>",
+      "url": "https://hfs.connpass.com/event/411235/",
+      "image_url": "https://media.connpass.com/thumbs/ac/08/ac08caf5d6f6fbad2c98f7119e04f98a.png",
+      "hash_tag": "プログラミング勉強部屋",
+      "started_at": "2026-12-01T19:00:00+09:00",
+      "ended_at": "2026-12-01T22:00:00+09:00",
+      "published_at": "2026-11-10T07:01:29+09:00",
+      "limit": null,
+      "event_type": "participation",
+      "open_status": "close",
+      "group": {
+        "id": 1717,
+        "subdomain": "hfs",
+        "title": "Hacker’s Free Space",
+        "url": "https://hfs.connpass.com/"
+      },
+      "address": "〒102-0093 東京都千代田区平河町1-4-3 平河町伏見ビル 2F",
+      "place": "Co-Creation LABO",
+      "lat": "35.682793000000",
+      "lon": "139.739039500000",
+      "owner_id": 14295,
+      "owner_nickname": "medellinjp",
+      "owner_display_name": "冨元 雅仁",
+      "accepted": 5,
+      "waiting": 0,
+      "updated_at": "2026-11-10T07:01:29+09:00"
+    },
+    {
       "id": 410653,
       "title": "Agentic AI 文化祭 - 第5回 Hackathon最終ピッチ＆後夜祭",
       "catch": "「作れる」から「使える」へ。8組のAIエージェントが最終ピッチ。",
@@ -171,7 +171,7 @@
       "published_at": "2026-10-26T11:44:52+09:00",
       "limit": 608,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": null,
       "address": "〒150-0002 東京都渋谷区渋谷三丁目21番3号",
       "place": "渋谷ストリーム",
@@ -180,8 +180,8 @@
       "owner_id": 14553,
       "owner_nickname": "classmethod",
       "owner_display_name": "クラスメソッド株式会社",
-      "accepted": 439,
-      "waiting": 4,
+      "accepted": 434,
+      "waiting": 3,
       "updated_at": "2026-11-30T18:55:45+09:00"
     }
   ]
