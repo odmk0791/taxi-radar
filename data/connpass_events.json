@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T02:35:33.554396+09:00",
+  "fetched_at": "2026-12-05T09:25:25.772150+09:00",
   "date": "20261205",
   "count": 10,
   "events": [
@@ -61,7 +61,7 @@
       "owner_id": 383754,
       "owner_nickname": "IPA-MITOU",
       "owner_display_name": "IPA未踏ターゲット事業",
-      "accepted": 34,
+      "accepted": 33,
       "waiting": 0,
       "updated_at": "2026-12-04T09:54:51+09:00"
     },
@@ -92,7 +92,7 @@
       "owner_id": 1050069,
       "owner_nickname": "wokashi_jbi",
       "owner_display_name": "wokashi_jbi",
-      "accepted": 6,
+      "accepted": 7,
       "waiting": 0,
       "updated_at": "2026-11-10T11:07:01+09:00"
     },
@@ -123,7 +123,7 @@
       "owner_id": 109434,
       "owner_nickname": "weeyble",
       "owner_display_name": "コワーキングスペース秋葉原Weeyble",
-      "accepted": 6,
+      "accepted": 7,
       "waiting": 0,
       "updated_at": "2026-11-28T13:11:38+09:00"
     },
@@ -156,7 +156,7 @@
       "owner_display_name": "ymattu",
       "accepted": 103,
       "waiting": 19,
-      "updated_at": "2026-12-04T20:39:29+09:00"
+      "updated_at": "2026-12-05T02:39:31+09:00"
     },
     {
       "id": 413411,
@@ -185,7 +185,7 @@
       "owner_id": 51,
       "owner_nickname": "takanori",
       "owner_display_name": "Takanori Suzuki",
-      "accepted": 11,
+      "accepted": 12,
       "waiting": 0,
       "updated_at": "2026-11-18T14:29:48+09:00"
     },
@@ -278,7 +278,7 @@
       "owner_id": 559493,
       "owner_nickname": "KM020",
       "owner_display_name": "前原和典",
-      "accepted": 5,
+      "accepted": 4,
       "waiting": 0,
       "updated_at": "2026-11-28T13:01:05+09:00"
     },
@@ -295,7 +295,7 @@
       "published_at": "2026-11-28T00:29:44+09:00",
       "limit": 3,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 13830,
         "subdomain": "networktraining",
