@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T09:25:25.772150+09:00",
+  "fetched_at": "2026-12-05T17:39:43.885522+09:00",
   "date": "20261205",
   "count": 10,
   "events": [
@@ -47,7 +47,7 @@
       "published_at": "2026-11-20T14:45:07+09:00",
       "limit": 50,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 9655,
         "subdomain": "mitoutg",
@@ -61,7 +61,7 @@
       "owner_id": 383754,
       "owner_nickname": "IPA-MITOU",
       "owner_display_name": "IPA未踏ターゲット事業",
-      "accepted": 33,
+      "accepted": 32,
       "waiting": 0,
       "updated_at": "2026-12-04T09:54:51+09:00"
     },
@@ -78,7 +78,7 @@
       "published_at": "2026-11-10T10:56:38+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 18228,
         "subdomain": "bitcoinbase",
@@ -92,7 +92,7 @@
       "owner_id": 1050069,
       "owner_nickname": "wokashi_jbi",
       "owner_display_name": "wokashi_jbi",
-      "accepted": 7,
+      "accepted": 8,
       "waiting": 0,
       "updated_at": "2026-11-10T11:07:01+09:00"
     },
@@ -107,9 +107,9 @@
       "started_at": "2026-12-05T13:00:00+09:00",
       "ended_at": "2026-12-05T17:00:00+09:00",
       "published_at": "2026-11-28T13:11:38+09:00",
-      "limit": 8,
+      "limit": 11,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 3331,
         "subdomain": "weeyble-data",
@@ -123,9 +123,9 @@
       "owner_id": 109434,
       "owner_nickname": "weeyble",
       "owner_display_name": "コワーキングスペース秋葉原Weeyble",
-      "accepted": 7,
+      "accepted": 10,
       "waiting": 0,
-      "updated_at": "2026-11-28T13:11:38+09:00"
+      "updated_at": "2026-12-05T11:53:03+09:00"
     },
     {
       "id": 409561,
@@ -140,7 +140,7 @@
       "published_at": "2026-10-17T18:01:43+09:00",
       "limit": 119,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 3053,
         "subdomain": "japanr",
@@ -162,7 +162,7 @@
       "id": 413411,
       "title": "(第190回)Python mini Hack-a-thon(ハイブリッド)",
       "catch": "国際ボランティア・デー",
-      "description": "<h2>ハイブリッド開催です</h2>\n<ul>\n<li>オンラインとオフラインのハイブリッド開催をします。</li>\n<li>前日か当日にZoomのURLを送るので、ぜひご参加ください。</li>\n</ul>\n<h2>現地参加について</h2>\n<ul>\n<li>今回の会場は中野の<strong>Pleasanter Lounge</strong>です</li>\n<li>住所: 東京都中野区中野2-30-5 中野アーバンビル7F(中野駅徒歩2分、<a href=\"https://maps.app.goo.gl/zUrBNJARAQrQ7zqc6\" rel=\"nofollow\">Googleマップ</a>)</li>\n</ul>\n<p>参加者は直接7階にいってください、11時までには開場する予定です。</p>\n<h2>この勉強会について</h2>\n<p>基本的に毎月開催です。スプリントのゆるい版みたいな感じで各自自分でやりたいことを持ってきて、勝手に開発を進めています。参加費は無料です。\n初めての方も常連さんもぜひご参加ください。</p>\n<ul>\n<li>slackあります <a href=\"https://join.slack.com/t/pyhack/shared_invite/zt-1j3v4er5g-B0QUOjWIa_cc5zVnyDd~ag\" rel=\"nofollow\">参加はこちら</a></li>\n</ul>\n<p>オフラインの場合、会場には無線LANと電源があります。各自で用意するものは以下のとおりです。</p>\n<ul>\n<li>開発用のPC</li>\n</ul>\n<h3>タイムテーブル</h3>\n<p>以下は大体の目安です。また、遅刻早退はご自由にどうぞ（ただし事前にお知らせください）。</p>\n<ul>\n<li>11:00- 入館、自己紹介とやること発表</li>\n<li>11:30- 開発開始</li>\n<li>12:30- 昼食</li>\n<li>13:30- もくもくと開発</li>\n<li>17:30- 成果発表(できたとこまで)</li>\n<li>18:45- 後片付け</li>\n<li>19:15- 懇親会</li>\n</ul>\n<h3>会場スポンサー</h3>\n<ul>\n<li><a href=\"https://pleasanter.org/\" rel=\"nofollow\">プリザンター｜OSSのノーコード・ローコード開発ツール</a></li>\n</ul>\n<p><img src=\" https://pleasanter.org/assets/images/common/pleasanter-h.png\" width=\"400\"></p>\n<h3>前回の様子や関連リンク</h3>\n<ul>\n<li>TBD</li>\n</ul>\n<h3>成果物とかブログとか</h3>\n<ul>\n<li>TBD</li>\n</ul>\n<h3>参考リンク</h3>\n<ul>\n<li>TBD</li>\n</ul>\n<h3>告知されたイベント</h3>\n<ul>\n<li>TBD</li>\n</ul>",
+      "description": "<h2>ハイブリッド開催です</h2>\n<ul>\n<li>オンラインとオフラインのハイブリッド開催をします。</li>\n<li>前日か当日にZoomのURLを送るので、ぜひご参加ください。</li>\n</ul>\n<h2>現地参加について</h2>\n<ul>\n<li>今回の会場は中野の<strong>Pleasanter Lounge</strong>です</li>\n<li>住所: 東京都中野区中野2-30-5 中野アーバンビル7F(中野駅徒歩2分、<a href=\"https://maps.app.goo.gl/zUrBNJARAQrQ7zqc6\" rel=\"nofollow\">Googleマップ</a>)</li>\n</ul>\n<p>参加者は直接7階にいってください、11時までには開場する予定です。</p>\n<h2>この勉強会について</h2>\n<p>基本的に毎月開催です。スプリントのゆるい版みたいな感じで各自自分でやりたいことを持ってきて、勝手に開発を進めています。参加費は無料です。\n初めての方も常連さんもぜひご参加ください。</p>\n<ul>\n<li>slackあります <a href=\"https://join.slack.com/t/pyhack/shared_invite/zt-1j3v4er5g-B0QUOjWIa_cc5zVnyDd~ag\" rel=\"nofollow\">参加はこちら</a></li>\n</ul>\n<p>オフラインの場合、会場には無線LANと電源があります。各自で用意するものは以下のとおりです。</p>\n<ul>\n<li>開発用のPC</li>\n</ul>\n<h3>タイムテーブル</h3>\n<p>以下は大体の目安です。また、遅刻早退はご自由にどうぞ（ただし事前にお知らせください）。</p>\n<ul>\n<li>11:00- 入館、自己紹介とやること発表</li>\n<li>11:30- 開発開始</li>\n<li>12:30- 昼食</li>\n<li>13:30- もくもくと開発</li>\n<li>17:30- 成果発表(できたとこまで)</li>\n<li>18:45- 後片付け</li>\n<li>19:15- 懇親会</li>\n</ul>\n<h3>会場スポンサー</h3>\n<ul>\n<li><a href=\"https://pleasanter.org/\" rel=\"nofollow\">プリザンター｜OSSのノーコード・ローコード開発ツール</a></li>\n</ul>\n<p><img src=\" https://pleasanter.org/assets/images/common/pleasanter-h.png\" width=\"400\"></p>\n<h3>前回の様子や関連リンク</h3>\n<ul>\n<li><a href=\"https://posfie.com/@takanory/p/A3QDqEy\" rel=\"nofollow\">Python mini Hack-a-thon #189 - posfie</a></li>\n</ul>\n<h3>成果物とかブログとか</h3>\n<ul>\n<li>TBD</li>\n</ul>\n<h3>参考リンク</h3>\n<ul>\n<li>TBD</li>\n</ul>\n<h3>告知されたイベント</h3>\n<ul>\n<li>TBD</li>\n</ul>",
       "url": "https://pyhack.connpass.com/event/413411/",
       "image_url": "https://media.connpass.com/thumbs/1b/99/1b9935378324208d0a427cf777dc88cc.png",
       "hash_tag": "pyhack",
@@ -171,7 +171,7 @@
       "published_at": "2026-11-18T14:29:48+09:00",
       "limit": 30,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 14,
         "subdomain": "pyhack",
@@ -185,9 +185,9 @@
       "owner_id": 51,
       "owner_nickname": "takanori",
       "owner_display_name": "Takanori Suzuki",
-      "accepted": 12,
+      "accepted": 15,
       "waiting": 0,
-      "updated_at": "2026-11-18T14:29:48+09:00"
+      "updated_at": "2026-12-05T11:19:09+09:00"
     },
     {
       "id": 411648,
@@ -202,7 +202,7 @@
       "published_at": "2026-10-31T11:39:02+09:00",
       "limit": 10,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 2987,
         "subdomain": "jinji-gottani",
@@ -233,7 +233,7 @@
       "published_at": "2026-11-28T11:01:22+09:00",
       "limit": 30,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 4845,
         "subdomain": "sqlserver",
@@ -247,7 +247,7 @@
       "owner_id": 132797,
       "owner_nickname": "yangjiayi",
       "owner_display_name": "Jiayi Yang",
-      "accepted": 9,
+      "accepted": 11,
       "waiting": 0,
       "updated_at": "2026-11-28T11:01:22+09:00"
     },
@@ -264,7 +264,7 @@
       "published_at": "2026-11-28T13:01:05+09:00",
       "limit": 6,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 11642,
         "subdomain": "techmokmok",
@@ -295,7 +295,7 @@
       "published_at": "2026-11-28T00:29:44+09:00",
       "limit": 3,
       "event_type": "participation",
-      "open_status": "open",
+      "open_status": "close",
       "group": {
         "id": 13830,
         "subdomain": "networktraining",
