@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T08:39:44.669856+09:00",
+  "fetched_at": "2026-12-06T14:06:04.280440+09:00",
   "date": "20261206",
   "count": 8,
   "events": [
@@ -61,7 +61,7 @@
       "owner_id": 594772,
       "owner_nickname": "tomochi1",
       "owner_display_name": "ともち",
-      "accepted": 3,
+      "accepted": 2,
       "waiting": 0,
       "updated_at": "2026-11-21T09:30:27+09:00"
     },
@@ -78,7 +78,7 @@
       "published_at": "2026-11-01T21:41:31+09:00",
       "limit": 4,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 16803,
         "subdomain": "creatorscafe",
@@ -92,7 +92,7 @@
       "owner_id": 140486,
       "owner_nickname": "Takumi0430",
       "owner_display_name": "Takumi",
-      "accepted": 1,
+      "accepted": 2,
       "waiting": 0,
       "updated_at": "2026-12-06T00:04:31+09:00"
     },
@@ -109,7 +109,7 @@
       "published_at": "2026-11-28T15:51:25+09:00",
       "limit": 9,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 2959,
         "subdomain": "weeyble-creative",
@@ -140,7 +140,7 @@
       "published_at": "2026-11-24T17:42:29+09:00",
       "limit": 11,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 15625,
         "subdomain": "tougebu",
@@ -171,7 +171,7 @@
       "published_at": "2026-11-26T12:03:36+09:00",
       "limit": 40,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 13436,
         "subdomain": "indiegame",
@@ -185,7 +185,7 @@
       "owner_id": 123017,
       "owner_nickname": "iwski",
       "owner_display_name": "岩崎",
-      "accepted": 35,
+      "accepted": 34,
       "waiting": 0,
       "updated_at": "2026-11-28T12:34:01+09:00"
     },
@@ -202,7 +202,7 @@
       "published_at": "2026-11-29T10:00:00+09:00",
       "limit": 8,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 966,
         "subdomain": "devmorning",
@@ -233,7 +233,7 @@
       "published_at": "2026-11-05T13:13:47+09:00",
       "limit": 16,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 15319,
         "subdomain": "coderdojo-harumi",
