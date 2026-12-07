@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T12:55:05.738073+09:00",
+  "fetched_at": "2026-12-07T23:30:23.105835+09:00",
   "date": "20261207",
   "count": 8,
   "events": [
@@ -16,7 +16,7 @@
       "published_at": "2026-11-29T10:30:36+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 5203,
         "subdomain": "rpacommunity",
@@ -30,7 +30,7 @@
       "owner_id": 684738,
       "owner_nickname": "RPACommunity",
       "owner_display_name": "RPACommunity",
-      "accepted": 49,
+      "accepted": 60,
       "waiting": 0,
       "updated_at": "2026-12-07T09:50:14+09:00"
     },
@@ -78,7 +78,7 @@
       "published_at": "2026-12-03T13:27:43+09:00",
       "limit": 10,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 17553,
         "subdomain": "mokumoku-infra-ai",
@@ -92,7 +92,7 @@
       "owner_id": 1009800,
       "owner_nickname": "bonsmith_ceo",
       "owner_display_name": "ろとさん",
-      "accepted": 6,
+      "accepted": 8,
       "waiting": 0,
       "updated_at": "2026-12-04T01:18:24+09:00"
     },
@@ -109,7 +109,7 @@
       "published_at": "2026-11-06T08:05:26+09:00",
       "limit": 25,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 8961,
         "subdomain": "softwaredesign",
@@ -140,7 +140,7 @@
       "published_at": "2026-11-26T17:11:53+09:00",
       "limit": 40,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 14764,
         "subdomain": "grafana-meetup-japan",
@@ -154,7 +154,7 @@
       "owner_id": 1046652,
       "owner_nickname": "yuna-tsuji-ambl",
       "owner_display_name": "yuna-tsuji-ambl",
-      "accepted": 33,
+      "accepted": 34,
       "waiting": 0,
       "updated_at": "2026-12-06T18:12:27+09:00"
     },
@@ -171,7 +171,7 @@
       "published_at": "2026-11-20T07:56:08+09:00",
       "limit": 50,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 6108,
         "subdomain": "layerx",
@@ -186,7 +186,7 @@
       "owner_nickname": "serima",
       "owner_display_name": "serima",
       "accepted": 50,
-      "waiting": 10,
+      "waiting": 1,
       "updated_at": "2026-12-01T01:01:11+09:00"
     },
     {
@@ -202,7 +202,7 @@
       "published_at": "2026-10-30T08:41:35+09:00",
       "limit": 365,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 15759,
         "subdomain": "iceberg",
@@ -216,7 +216,7 @@
       "owner_id": 23847,
       "owner_nickname": "ebyhr",
       "owner_display_name": "Yuya Ebihara",
-      "accepted": 154,
+      "accepted": 164,
       "waiting": 0,
       "updated_at": "2026-12-07T10:01:13+09:00"
     },
@@ -233,7 +233,7 @@
       "published_at": "2026-11-02T07:36:16+09:00",
       "limit": 35,
       "event_type": "advertisement",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": null,
       "address": "〒150-6140 東京都渋谷区渋谷二丁目24番12号 渋谷スクランブルスクエア 40F",
       "place": "株式会社ディー・エヌ・エー 渋谷オフィス（本社)",
