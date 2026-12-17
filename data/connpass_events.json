@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T02:28:38.940624+09:00",
+  "fetched_at": "2026-12-18T06:39:37.120398+09:00",
   "date": "20261218",
   "count": 17,
   "events": [
@@ -242,37 +242,6 @@
       "updated_at": "2026-11-29T15:10:47+09:00"
     },
     {
-      "id": 414538,
-      "title": "2026年総決算！GitHub Year End Jam ＠Avanade",
-      "catch": "",
-      "description": "<h1>このイベントについて</h1>\n<p>2026年も残りわずかとなりました。\n本イベントでは「今年 GitHub で何をした？どんな使い方をした？どんな学びがあった？」を、Avanade Japan のメンバーとゲストがざっくばらんに共有します。\nゲストには日本Microsoftの大川さんをお迎えし、GitHub Universe の Recap もお届けします。\nセッション後はネットワーキングの時間を用意しています。\n今年のGitHub活用のふりかえりや、来年やってみたいことを気軽に話しましょう！</p>\n<h1>開催概要</h1>\n<ul>\n<li>日時：2026/12/18 (金) 19:00 - 21:30（受付開始 18:45）</li>\n<li>場所：泉ガーデンタワー9F　アバナードオフィス「カフェスペース」</li>\n<li>参加費：無料</li>\n</ul>\n<p>※途中入場不可のため、必ず時間通りに受付お願いいたします</p>\n<h1>タイムテーブル</h1>\n<p>※内容は調整中のため変更の可能性があります</p>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n<th>登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:45 - 19:00</td>\n<td>受付</td>\n<td>Community運営</td>\n</tr>\n<tr>\n<td>19:00 - 19:45</td>\n<td>GitHub Univrerseからのイベント総ざらい（仮）</td>\n<td>日本Microsoft 大川 貴志</td>\n</tr>\n<tr>\n<td>19:45 - 20:10</td>\n<td>Microsoft Copilot SDK 2.0で創る、エンジニアのためのAIエージェントベンチマーク ― そのAIエージェント、本当に優秀ですか？</td>\n<td>アバナード株式会社 長田 豊</td>\n</tr>\n<tr>\n<td>20:10 - 20:25</td>\n<td>Copilotと歩んだ1年 ー GitHub Copilotと挑んだ7つのクエストと、見えてきた「任せる境界」</td>\n<td>アバナード株式会社 黒田 一成</td>\n</tr>\n<tr>\n<td>20:25 - 20:40</td>\n<td>開発業務だけじゃない。GitHub Copilotは「業務全体」の武器になる ― インフラ設計構築・運用保守業務まで、5つの実践と3つの気づき</td>\n<td>アバナード株式会社 小田 裕太郎</td>\n</tr>\n<tr>\n<td>20:40 - 21:30</td>\n<td>ネットワーキング</td>\n<td>All</td>\n</tr>\n</tbody>\n</table>\n<h2>セッション概要</h2>\n<h3>Microsoft Copilot SDK 2.0で創る、エンジニアのためのAIエージェントベンチマーク ― そのAIエージェント、本当に優秀ですか？（GitHub Stars 長田 豊）</h3>\n<p>GPT、Claude など、GitHub Copilot で選べる AI モデルは急速に増えました。しかし「どのモデルが自分の開発に合うのか」「高いモデルは本当に費用に見合うのか」「Custom Instructions や Skills は効果があるのか」を、自分のリポジトリで確かめる手段は多くありません。公開ベンチマークは参考になりますが、自分たちの開発タスクで同じ結果になるとは限りません。</p>\n<p>本セッションでは、Microsoft Copilot SDK 2.0 を使って開発した OSS のベンチマークツール「AgentMeter」を紹介します。同じ開発タスクを複数のモデルに同じ条件で実行させ、AI の「実装完了」という自己申告ではなく、AI には見せない隠しテストで合否を判定し、作業時間と費用（AI クレジット）をあわせて比較します。AI の実行と採点はそれぞれ隔離したコンテナで行います。</p>\n<p>ライブデモでは、モデル一覧と価格の取得、バグ修正タスクの実行と採点、Custom Instructions / Skills の有無による比較、比較レポートの確認までをお見せします。あわせて、SDK で何ができるのか、実際に計測して分かったことも共有します。</p>\n<h3>Copilotと歩んだ1年 ー GitHub Copilotと挑んだ7つのクエストと、見えてきた「任せる境界」（アバナード株式会社 黒田 一成）</h3>\n<p>2026 年、GitHub Copilot は CLI、SDK、Copilot app、Canvas と、毎月のように「できること」が増えました。一方で、「結局どこまで任せていいのか」は、使ってみないと分かりません。この 1 年、私が Copilot と何をやってきたのか、RPG 風に振り返ります。</p>\n<p>紹介する 7 つの挑戦は次のとおりです。<br>\n・GitHub Copilot Quest への参加（Microsoft公式ハッカソン）<br>\n・レガシー Java のモダナイズ<br>\n・仕様書駆動開発(spec-kitの利用)<br>\n・コードの自動生成<br>\n・Agent Framework x Copilot SDK で作った DB 評価エージェント<br>\n・GitHub Copilot App Canvas による、課題と見直し期限の見える化<br>\n・GitHub Copilot CLI の動きのトレース<br></p>\n<p>サクッと進んだものもあれば、コンテキストが圧迫されて苦戦したものもあります。成功談だけでなく、失敗談もそのままお話しします。使用して見えてきた、Copilot に「任せていい範囲」と「人が確かめる範囲」の境界線も共有します。これから Copilot に挑む方が、自分の現場で次の一歩を決めるヒントになれば嬉しいです。</p>\n<h3>開発業務だけじゃない。GitHub Copilotは「業務全体」の武器になる ― インフラ設計構築・運用保守業務まで、5つの実践と3つの気づき（アバナード株式会社 小田 裕太郎）</h3>\n<p>GitHub Copilot には「開発工程業務を進めるためのツール」というイメージが強い方もいらっしゃるかもしれません。\nしかし実際の現場では、インフラの構成確認、ログの調査、Excel でのデータ整理など、コーディング以外の作業もたくさんあります。\nこれまで上流設計や運用保守を主に担当し、実装は外部チームに依頼することが多かった私が、Copilot を使ってこうした業務にどこまで取り組めたのかを振り返ります。</p>\n<p>紹介する 5 つの実践は次のとおりです。<br>\n・設計書をもとにしたコーディング<br>\n・Azure SDK を使った、クラウド環境の構成確認ツールの作成<br>\n・AWS Athenaのログを自動で整形・抽出するツールの作成 <br>\n・Excel マクロによるヒアリングシートのチェックと、登録用 SQL の自動生成 ツールの作成<br>\n・自作ツールの不具合調査と修正<br></p>\n<p>あわせて、業務を進める中で気づいたことなども共有します。\n開発以外の業務でも Copilot を試してみたい方が、身近な作業から小さく始めるきっかけになれば嬉しいです。</p>\n<h1>こんな方におすすめ</h1>\n<ul>\n<li>GitHub Universe の発表をまとめてキャッチアップしたい方</li>\n<li>GitHub Copilot を現場でどう使いこなすか、他社・他チームの事例を知りたい方</li>\n<li>AIモデルやAIエージェントの使い分けに関心がある方</li>\n<li>GitHub や開発者ツールが好きな人たちと交流したい方</li>\n</ul>\n<h1>参加にあたっての注意事項</h1>\n<ul>\n<li>本イベントはAvanade Japanオフライン開催およびオンライン配信予定です。</li>\n<li>現地で入館の際、本人確認のため名刺を2枚ご提示いただきます。</li>\n<li>発表内容は個人の見解を含む場合があります。</li>\n<li>撮影・録画を行う場合があります。あらかじめご了承ください。</li>\n<li>内容およびスケジュールは予告なく変更される可能性があります。</li>\n<li>本イベントは Avanade Japan の有志による活動です。発表内容は個人の見解であり、所属する組織・企業・団体の公式な見解を示すものではありません。</li>\n</ul>",
-      "url": "https://avanadejapantech.connpass.com/event/414538/",
-      "image_url": "https://media.connpass.com/thumbs/db/5e/db5ef8d7d7571b1a91b46e742b763b5d.png",
-      "hash_tag": "",
-      "started_at": "2026-12-18T19:00:00+09:00",
-      "ended_at": "2026-12-18T21:30:00+09:00",
-      "published_at": "2026-11-28T10:26:45+09:00",
-      "limit": null,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 17736,
-        "subdomain": "avanadejapantech",
-        "title": "Avanade Japan Tech",
-        "url": "https://avanadejapantech.connpass.com/"
-      },
-      "address": "東京都港区六本木１丁目６−１ 泉ガーデンタワー 9F",
-      "place": "アバナードオフィス：カフェスペース",
-      "lat": "35.664561600000",
-      "lon": "139.739496300000",
-      "owner_id": 389698,
-      "owner_nickname": "_shn_hsn_",
-      "owner_display_name": "hoshino",
-      "accepted": 41,
-      "waiting": 0,
-      "updated_at": "2026-11-30T17:14:49+09:00"
-    },
-    {
       "id": 415639,
       "title": "秋葉原 もくもく会 & ごくごく会",
       "catch": "すこしもくもく会したあとに飲みながら作業する会です",
@@ -302,6 +271,37 @@
       "accepted": 5,
       "waiting": 0,
       "updated_at": "2026-12-08T16:32:27+09:00"
+    },
+    {
+      "id": 414538,
+      "title": "2026年総決算！GitHub Year End Jam ＠Avanade",
+      "catch": "",
+      "description": "<h1>このイベントについて</h1>\n<p>2026年も残りわずかとなりました。\n本イベントでは「今年 GitHub で何をした？どんな使い方をした？どんな学びがあった？」を、Avanade Japan のメンバーとゲストがざっくばらんに共有します。\nゲストには日本Microsoftの大川さんをお迎えし、GitHub Universe の Recap もお届けします。\nセッション後はネットワーキングの時間を用意しています。\n今年のGitHub活用のふりかえりや、来年やってみたいことを気軽に話しましょう！</p>\n<h1>開催概要</h1>\n<ul>\n<li>日時：2026/12/18 (金) 19:00 - 21:30（受付開始 18:45）</li>\n<li>場所：泉ガーデンタワー9F　アバナードオフィス「カフェスペース」</li>\n<li>参加費：無料</li>\n</ul>\n<p>※途中入場不可のため、必ず時間通りに受付お願いいたします</p>\n<h1>タイムテーブル</h1>\n<p>※内容は調整中のため変更の可能性があります</p>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n<th>登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:45 - 19:00</td>\n<td>受付</td>\n<td>Community運営</td>\n</tr>\n<tr>\n<td>19:00 - 19:45</td>\n<td>GitHub Univrerseからのイベント総ざらい（仮）</td>\n<td>日本Microsoft 大川 貴志</td>\n</tr>\n<tr>\n<td>19:45 - 20:10</td>\n<td>Microsoft Copilot SDK 2.0で創る、エンジニアのためのAIエージェントベンチマーク ― そのAIエージェント、本当に優秀ですか？</td>\n<td>アバナード株式会社 長田 豊</td>\n</tr>\n<tr>\n<td>20:10 - 20:25</td>\n<td>Copilotと歩んだ1年 ー GitHub Copilotと挑んだ7つのクエストと、見えてきた「任せる境界」</td>\n<td>アバナード株式会社 黒田 一成</td>\n</tr>\n<tr>\n<td>20:25 - 20:40</td>\n<td>開発業務だけじゃない。GitHub Copilotは「業務全体」の武器になる ― インフラ設計構築・運用保守業務まで、5つの実践と3つの気づき</td>\n<td>アバナード株式会社 小田 裕太郎</td>\n</tr>\n<tr>\n<td>20:40 - 21:30</td>\n<td>ネットワーキング</td>\n<td>All</td>\n</tr>\n</tbody>\n</table>\n<h2>セッション概要</h2>\n<h3>Microsoft Copilot SDK 2.0で創る、エンジニアのためのAIエージェントベンチマーク ― そのAIエージェント、本当に優秀ですか？（GitHub Stars 長田 豊）</h3>\n<p>GPT、Claude など、GitHub Copilot で選べる AI モデルは急速に増えました。しかし「どのモデルが自分の開発に合うのか」「高いモデルは本当に費用に見合うのか」「Custom Instructions や Skills は効果があるのか」を、自分のリポジトリで確かめる手段は多くありません。公開ベンチマークは参考になりますが、自分たちの開発タスクで同じ結果になるとは限りません。</p>\n<p>本セッションでは、Microsoft Copilot SDK 2.0 を使って開発した OSS のベンチマークツール「AgentMeter」を紹介します。同じ開発タスクを複数のモデルに同じ条件で実行させ、AI の「実装完了」という自己申告ではなく、AI には見せない隠しテストで合否を判定し、作業時間と費用（AI クレジット）をあわせて比較します。AI の実行と採点はそれぞれ隔離したコンテナで行います。</p>\n<p>ライブデモでは、モデル一覧と価格の取得、バグ修正タスクの実行と採点、Custom Instructions / Skills の有無による比較、比較レポートの確認までをお見せします。あわせて、SDK で何ができるのか、実際に計測して分かったことも共有します。</p>\n<h3>Copilotと歩んだ1年 ー GitHub Copilotと挑んだ7つのクエストと、見えてきた「任せる境界」（アバナード株式会社 黒田 一成）</h3>\n<p>2026 年、GitHub Copilot は CLI、SDK、Copilot app、Canvas と、毎月のように「できること」が増えました。一方で、「結局どこまで任せていいのか」は、使ってみないと分かりません。この 1 年、私が Copilot と何をやってきたのか、RPG 風に振り返ります。</p>\n<p>紹介する 7 つの挑戦は次のとおりです。<br>\n・GitHub Copilot Quest への参加（Microsoft公式ハッカソン）<br>\n・レガシー Java のモダナイズ<br>\n・仕様書駆動開発(spec-kitの利用)<br>\n・コードの自動生成<br>\n・Agent Framework x Copilot SDK で作った DB 評価エージェント<br>\n・GitHub Copilot App Canvas による、課題と見直し期限の見える化<br>\n・GitHub Copilot CLI の動きのトレース<br></p>\n<p>サクッと進んだものもあれば、コンテキストが圧迫されて苦戦したものもあります。成功談だけでなく、失敗談もそのままお話しします。使用して見えてきた、Copilot に「任せていい範囲」と「人が確かめる範囲」の境界線も共有します。これから Copilot に挑む方が、自分の現場で次の一歩を決めるヒントになれば嬉しいです。</p>\n<h3>開発業務だけじゃない。GitHub Copilotは「業務全体」の武器になる ― インフラ設計構築・運用保守業務まで、5つの実践と3つの気づき（アバナード株式会社 小田 裕太郎）</h3>\n<p>GitHub Copilot には「開発工程業務を進めるためのツール」というイメージが強い方もいらっしゃるかもしれません。\nしかし実際の現場では、インフラの構成確認、ログの調査、Excel でのデータ整理など、コーディング以外の作業もたくさんあります。\nこれまで上流設計や運用保守を主に担当し、実装は外部チームに依頼することが多かった私が、Copilot を使ってこうした業務にどこまで取り組めたのかを振り返ります。</p>\n<p>紹介する 5 つの実践は次のとおりです。<br>\n・設計書をもとにしたコーディング<br>\n・Azure SDK を使った、クラウド環境の構成確認ツールの作成<br>\n・AWS Athenaのログを自動で整形・抽出するツールの作成 <br>\n・Excel マクロによるヒアリングシートのチェックと、登録用 SQL の自動生成 ツールの作成<br>\n・自作ツールの不具合調査と修正<br></p>\n<p>あわせて、業務を進める中で気づいたことなども共有します。\n開発以外の業務でも Copilot を試してみたい方が、身近な作業から小さく始めるきっかけになれば嬉しいです。</p>\n<h1>こんな方におすすめ</h1>\n<ul>\n<li>GitHub Universe の発表をまとめてキャッチアップしたい方</li>\n<li>GitHub Copilot を現場でどう使いこなすか、他社・他チームの事例を知りたい方</li>\n<li>AIモデルやAIエージェントの使い分けに関心がある方</li>\n<li>GitHub や開発者ツールが好きな人たちと交流したい方</li>\n</ul>\n<h1>参加にあたっての注意事項</h1>\n<ul>\n<li>本イベントはAvanade Japanオフライン開催およびオンライン配信予定です。</li>\n<li>現地で入館の際、本人確認のため名刺を2枚ご提示いただきます。</li>\n<li>発表内容は個人の見解を含む場合があります。</li>\n<li>撮影・録画を行う場合があります。あらかじめご了承ください。</li>\n<li>内容およびスケジュールは予告なく変更される可能性があります。</li>\n<li>本イベントは Avanade Japan の有志による活動です。発表内容は個人の見解であり、所属する組織・企業・団体の公式な見解を示すものではありません。</li>\n</ul>",
+      "url": "https://avanadejapantech.connpass.com/event/414538/",
+      "image_url": "https://media.connpass.com/thumbs/db/5e/db5ef8d7d7571b1a91b46e742b763b5d.png",
+      "hash_tag": "",
+      "started_at": "2026-12-18T19:00:00+09:00",
+      "ended_at": "2026-12-18T21:30:00+09:00",
+      "published_at": "2026-11-28T10:26:45+09:00",
+      "limit": null,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 17736,
+        "subdomain": "avanadejapantech",
+        "title": "Avanade Japan Tech",
+        "url": "https://avanadejapantech.connpass.com/"
+      },
+      "address": "東京都港区六本木１丁目６−１ 泉ガーデンタワー 9F",
+      "place": "アバナードオフィス：カフェスペース",
+      "lat": "35.664561600000",
+      "lon": "139.739496300000",
+      "owner_id": 389698,
+      "owner_nickname": "_shn_hsn_",
+      "owner_display_name": "hoshino",
+      "accepted": 41,
+      "waiting": 0,
+      "updated_at": "2026-11-30T17:14:49+09:00"
     },
     {
       "id": 413391,
