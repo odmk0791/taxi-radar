@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T10:06:51.228251+09:00",
+  "fetched_at": "2026-12-18T16:34:50.519899+09:00",
   "date": "20261218",
   "count": 17,
   "events": [
@@ -25,7 +25,7 @@
       "owner_id": 971633,
       "owner_nickname": "Q_Q_box",
       "owner_display_name": "Q_Q",
-      "accepted": 9,
+      "accepted": 8,
       "waiting": 0,
       "updated_at": "2026-12-14T20:41:46+09:00"
     },
@@ -56,7 +56,7 @@
       "owner_id": 407759,
       "owner_nickname": "IQ_Bocchi",
       "owner_display_name": "IQ_Bocchi",
-      "accepted": 30,
+      "accepted": 31,
       "waiting": 0,
       "updated_at": "2026-11-07T22:32:28+09:00"
     },
@@ -95,7 +95,7 @@
       "id": 413954,
       "title": "Minato.dev#02",
       "catch": "",
-      "description": "<h1 style=\"text-align:center;\">この冬はTypeScriptがアツい！</h1>\n\n<h1>LT募集中</h1>\n<p>エントリーするにはconnpassのLT枠を選択し、登壇タイトル、プロフィールを入力してください。</p>\n<p>募集は先着順となります。</p>\n<h2>LTについて</h2>\n<p>LTは5分で収まるようお願いします。</p>\n<h3>テーマ例：</h3>\n<ul>\n<li>TypeScript 7.1 Betaリリースに関連する話</li>\n<li>tsrs関連の話</li>\n<li>TypeScriptを中心としたフロントエンド・バックエンドの話</li>\n<li>海、または港にまつわるエンジニアリング話について</li>\n</ul>\n<p><strong>※海、または港関連のLTを行う場合、登壇中に「海/Sea/Ocean」か「港/Port/Harbor」と発言することが条件です</strong></p>\n<h1>Minato.devとは</h1>\n\n<p>Minato.devとは、港周辺に住む、または働くエンジニアが交流するためのコミュニティです！</p>\n<p>主に品川区、港区、江東区を中心としたエリアで活動していますが、在住・勤務地外であっても </p>\n<p><strong>「海や港が好きなら誰でも参加OK！🌊」</strong></p>\n<p>最近気になっていたり触っている技術について互いに学び、交流しましょう！🙌</p>\n<h1>こんな人におすすめ</h1>\n<ul>\n<li>海が好きなエンジニア</li>\n<li>品川や大井町、高輪周辺で働いている・住んでいるエンジニア</li>\n<li>これから開発について学んでいきたいと思っている人</li>\n</ul>\n<h1>開催日時・場所</h1>\n<h2>日時：12/18(金) 19:30</h2>\n<h2>場所：ANDPAD STADIUM (ANDPAD三田オフィス)</h2>\n<p>東京都港区三田三丁目5番19号</p>\n<p>JR山手線「浜松町」駅から徒歩10分\n都営三田線「三田」駅から徒歩10分</p>\n<p>※詳細なアクセス・入館方法は参加者向けにご案内いたします。</p>\n<h1>タイムテーブル</h1>\n\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>所用時間</th>\n<th>テーマ</th>\n<th>発表者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>19:00</td>\n<td></td>\n<td>開場</td>\n<td></td>\n</tr>\n<tr>\n<td>19:30</td>\n<td>5分</td>\n<td>オープニング</td>\n<td>Hal</td>\n</tr>\n<tr>\n<td>19:35</td>\n<td>10分</td>\n<td><strong>主催セッション：海を越える時、PWAが大活躍した話</strong></td>\n<td>Hal</td>\n</tr>\n<tr>\n<td>19:45</td>\n<td>5分</td>\n<td><strong>LT1：TypeScriptアンチが転生したらTypeScriptエンジニアだった件</strong></td>\n<td>ささぴよ</td>\n</tr>\n<tr>\n<td>19:50</td>\n<td>5分</td>\n<td><strong>LT2：tsrsをESLintに組み込んでみる</strong></td>\n<td>Hal</td>\n</tr>\n<tr>\n<td>19:55</td>\n<td>5分</td>\n<td><strong>LT3：5分でContent Mapper APIを完全に理解する</strong></td>\n<td>yamanoku</td>\n</tr>\n<tr>\n<td>20:00</td>\n<td>5分</td>\n<td><strong>LT4：useState()でもなく、Signalでもなく、handleという考え方</strong></td>\n<td>L4Ph</td>\n</tr>\n<tr>\n<td>20:05</td>\n<td>5分</td>\n<td>クロージング</td>\n<td></td>\n</tr>\n<tr>\n<td>20:10</td>\n<td></td>\n<td>懇親会</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h1>登壇者プロフィール</h1>\n\n<h2>主催セッション：海を越える時、PWAが大活躍した話</h2>\n<h4><a href=\"https://hal-spidernight.void.app/\" rel=\"nofollow\">Hal</a></h4>\n<p><img src=\"https://pbs.twimg.com/profile_images/1940785403545427968/hzaKjiA7_400x400.jpg\" height=\"200\" alt=\"halアイコン\"></p>\n<p>Minato.dev運営 / chibivue land 放火魔</p>\n<hr>\n<h2>LT紹介</h2>\n\n<hr>\n<h2>TypeScriptアンチが転生したらTypeScriptエンジニアだった件</h2>\n<h4><a href=\"https://x.com/sasagawaki\" rel=\"nofollow\">ささぴよ</a></h4>\n<p><img src=\"https://github.com/sasagar.png\" height=\"200\" alt=\"ささぴよアイコン\"></p>\n<p>LAPRAS株式会社 DevRel&amp;Marketing/SWE 15年超のフリーランスを超えて2026年4月に会社員に生まれ変わったところ。必要な理由はわかるけど型が嫌い。最近マーケティングに配置転換して脳みそおかしなってる。</p>\n<h2>5分でContent Mapper APIを完全に理解する</h2>\n<h4><a href=\"https://yamanoku.net/\" rel=\"nofollow\">yamanoku</a></h4>\n<p><img src=\"https://weblog.yamanoku.net/gyazo/c6448ef4958591138994a4b420590561.png\" height=\"200\" alt=\"yamanokuアイコン\"></p>\n<p>一児の父です。元・会社員です</p>\n<h2>useState()でもなく、Signalでもなく、handleという考え方</h2>\n<h4><a href=\"https://l4ph.moe\" rel=\"nofollow\">L4Ph</a></h4>\n<p>虚業</p>\n<h1>登壇者の方へ</h1>\n<ul>\n<li>会場ではWi-Fiが利用できます。</li>\n<li>プレゼンに使う端末はご持参ください。</li>\n<li>プロジェクターはUSB Type-C/HDML端子を利用できます。</li>\n</ul>\n<h1>飲食について</h1>\n<p>会場では軽食と飲料を用意しております。</p>\n<h1>当日の連絡方法</h1>\n<p>X（旧: Twitter）でハッシュタグ #minatodev をつけて投稿をお願いします。運営が対応いたします。</p>\n<p>開始時間より遅れて参加される場合は運営までご連絡ください。</p>\n<h1>注意事項</h1>\n<ol>\n<li>質問等はXアカウント(<a href=\"https://x.com/minato_dev1\" rel=\"nofollow\">https://x.com/minato_dev1</a> ) までDMでご連絡ください。</li>\n<li>参加目的が不適切だと判断される場合、運営側で参加をキャンセルする場合があります。</li>\n</ol>\n<p>詳細はDiscordサーバーの行動規範をご確認ください。</p>\n<p><a href=\"https://discord.gg/vbY5PjVTBE\" rel=\"nofollow\">https://discord.gg/vbY5PjVTBE</a></p>\n<h1>会場・飲食スポンサー</h1>\n<div style=\"text-align:center; padding:4em 1.5em;\"><img src=\"https://engineer.andpad.co.jp/assets/images/share/Secondary%20Logo_UI_RGB@5x.png\" width=\"300\"></div>\n\n<p>アンドパッドは、「幸せを築く人を、幸せに。」というミッションを掲げ、業界の人手不足解決、働き方改革を加速させる建設・建築業に特化した Vertical AI 「 ANDPAD 」を開発・提供しています。</p>\n<ul>\n<li><a href=\"https://andpad.co.jp/\" rel=\"nofollow\">会社情報</a></li>\n<li><a href=\"https://engineer.andpad.co.jp/\" rel=\"nofollow\">採用情報</a></li>\n<li><a href=\"https://tech.andpad.co.jp/\" rel=\"nofollow\">テックブログ</a></li>\n<li><a href=\"https://x.com/andpad_dev\" rel=\"nofollow\">X</a></li>\n</ul>\n<h1>行動規範・プライバシーポリシー</h1>\n<h2>行動規範</h2>\n<p>本イベントは、開催テーマやその他トピックスに関する情報交換や交流を行うための場所です。 そのため、参加者に対して以下のようなハラスメント行為は許容しません。</p>\n<ul>\n<li>言葉による性別、性的指向、障害の有無、外見、身体の大きさ、人種、宗教に関する攻撃的なコメント</li>\n<li>公的空間での性的な映像表現</li>\n<li>意図的な威力行為、ストーキング、つきまとい</li>\n<li>写真撮影や録音によるいやがらせ</li>\n<li>トークやその他の会議イベントに対して繰り返して中断しようとする行為</li>\n<li>望まれない性的な注意を引きつける行為</li>\n<li>知識の共有および、参加者同士の交流を目的（ ex. 飲食や勧誘）としないような行為</li>\n</ul>\n<p>ハラスメント行為に遭った、目撃した場合には、スタッフの誰かに連絡していただくようお願いします。\nハラスメント行為を止めるように言われた参加者は、直ちに従ってください。</p>\n<h2>プライバシーポリシー</h2>\n<p>本イベントで取得する個人情報のお取り扱い方針は、以下のポリシーを参照願います</p>\n<p><a href=\"https://andpad.jp/privacy\" rel=\"nofollow\">https://andpad.jp/privacy</a></p>\n<h1>予備LT</h1>\n<h3>1. VitestでMC/DCカバレッジを取るまで</h3>\n<h3>2. Content Mapper系</h3>\n<h3>3. 最近、DependabotのJS/TS解析がスゴイ</h3>",
+      "description": "<h1 style=\"text-align:center;\">この冬はTypeScriptがアツい！</h1>\n\n<h1>LT募集中</h1>\n<p>エントリーするにはconnpassのLT枠を選択し、登壇タイトル、プロフィールを入力してください。</p>\n<p>募集は先着順となります。</p>\n<h2>LTについて</h2>\n<p>LTは5分で収まるようお願いします。</p>\n<h3>テーマ例：</h3>\n<ul>\n<li>TypeScript 7.1 Betaリリースに関連する話</li>\n<li>tsrs関連の話</li>\n<li>TypeScriptを中心としたフロントエンド・バックエンドの話</li>\n<li>海、または港にまつわるエンジニアリング話について</li>\n</ul>\n<p><strong>※海、または港関連のLTを行う場合、登壇中に「海/Sea/Ocean」か「港/Port/Harbor」と発言することが条件です</strong></p>\n<h1>Minato.devとは</h1>\n\n<p>Minato.devとは、港周辺に住む、または働くエンジニアが交流するためのコミュニティです！</p>\n<p>主に品川区、港区、江東区を中心としたエリアで活動していますが、在住・勤務地外であっても </p>\n<p><strong>「海や港が好きなら誰でも参加OK！🌊」</strong></p>\n<p>最近気になっていたり触っている技術について互いに学び、交流しましょう！🙌</p>\n<h1>こんな人におすすめ</h1>\n<ul>\n<li>海が好きなエンジニア</li>\n<li>品川や大井町、高輪周辺で働いている・住んでいるエンジニア</li>\n<li>これから開発について学んでいきたいと思っている人</li>\n</ul>\n<h1>開催日時・場所</h1>\n<h2>日時：12/18(金) 19:30</h2>\n<h2>場所：ANDPAD STADIUM (ANDPAD三田オフィス)</h2>\n<p>東京都港区三田三丁目5番19号</p>\n<p>JR山手線「浜松町」駅から徒歩10分\n都営三田線「三田」駅から徒歩10分</p>\n<p>※詳細なアクセス・入館方法は参加者向けにご案内いたします。</p>\n<h1>タイムテーブル</h1>\n\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>所用時間</th>\n<th>テーマ</th>\n<th>発表者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>19:00</td>\n<td></td>\n<td>開場</td>\n<td></td>\n</tr>\n<tr>\n<td>19:30</td>\n<td>5分</td>\n<td>オープニング</td>\n<td>Hal</td>\n</tr>\n<tr>\n<td>19:35</td>\n<td>10分</td>\n<td><strong>主催セッション：海を越える時、PWAが大活躍した話</strong></td>\n<td>Hal</td>\n</tr>\n<tr>\n<td>19:45</td>\n<td>5分</td>\n<td><strong>LT1：TypeScriptアンチが転生したらTypeScriptエンジニアだった件</strong></td>\n<td>ささぴよ</td>\n</tr>\n<tr>\n<td>19:50</td>\n<td>5分</td>\n<td><strong>LT2：TypeScript 7.1 が出たよ</strong></td>\n<td>Hal</td>\n</tr>\n<tr>\n<td>19:55</td>\n<td>5分</td>\n<td><strong>LT3：5分でContent Mappersを完全に理解する</strong></td>\n<td>yamanoku</td>\n</tr>\n<tr>\n<td>20:00</td>\n<td>5分</td>\n<td><strong>LT4：useState()でもなく、Signalでもなく、handleという考え方</strong></td>\n<td>L4Ph</td>\n</tr>\n<tr>\n<td>20:05</td>\n<td>5分</td>\n<td>クロージング</td>\n<td></td>\n</tr>\n<tr>\n<td>20:10</td>\n<td></td>\n<td>懇親会</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h1>登壇者プロフィール</h1>\n\n<h2>主催セッション：海を越える時、PWAが大活躍した話</h2>\n<h4><a href=\"https://hal-spidernight.void.app/\" rel=\"nofollow\">Hal</a></h4>\n<p><img src=\"https://pbs.twimg.com/profile_images/1940785403545427968/hzaKjiA7_400x400.jpg\" height=\"200\" alt=\"halアイコン\"></p>\n<p>Minato.dev運営 / chibivue land 放火魔</p>\n<hr>\n<h2>LT紹介</h2>\n\n<hr>\n<h2>TypeScriptアンチが転生したらTypeScriptエンジニアだった件</h2>\n<h4><a href=\"https://x.com/sasagawaki\" rel=\"nofollow\">ささぴよ</a></h4>\n<p><img src=\"https://github.com/sasagar.png\" height=\"200\" alt=\"ささぴよアイコン\"></p>\n<p>LAPRAS株式会社 DevRel&amp;Marketing/SWE 15年超のフリーランスを超えて2026年4月に会社員に生まれ変わったところ。必要な理由はわかるけど型が嫌い。最近マーケティングに配置転換して脳みそおかしなってる。</p>\n<h2>TypeScript 7.1 が出たよ</h2>\n<h4><a href=\"https://hal-spidernight.void.app/\" rel=\"nofollow\">Hal</a></h4>\n<p>TypeScript 7.1の正式リリースが出たのでまとめました</p>\n<h2>5分でContent Mappersを完全に理解する</h2>\n<h4><a href=\"https://yamanoku.net/\" rel=\"nofollow\">yamanoku</a></h4>\n<p><img src=\"https://weblog.yamanoku.net/gyazo/c6448ef4958591138994a4b420590561.png\" height=\"200\" alt=\"yamanokuアイコン\"></p>\n<p>一児の父です。元・会社員です</p>\n<h2>useState()でもなく、Signalでもなく、handleという考え方</h2>\n<h4><a href=\"https://l4ph.moe\" rel=\"nofollow\">L4Ph</a></h4>\n<p>虚業</p>\n<h1>登壇者の方へ</h1>\n<ul>\n<li>会場ではWi-Fiが利用できます。</li>\n<li>プレゼンに使う端末はご持参ください。</li>\n<li>プロジェクターはUSB Type-C/HDML端子を利用できます。</li>\n</ul>\n<h1>飲食について</h1>\n<p>会場では軽食と飲料を用意しております。</p>\n<h1>当日の連絡方法</h1>\n<p>X（旧: Twitter）でハッシュタグ #minatodev をつけて投稿をお願いします。運営が対応いたします。</p>\n<p>開始時間より遅れて参加される場合は運営までご連絡ください。</p>\n<h1>注意事項</h1>\n<ol>\n<li>質問等はXアカウント(<a href=\"https://x.com/minato_dev1\" rel=\"nofollow\">https://x.com/minato_dev1</a> ) までDMでご連絡ください。</li>\n<li>参加目的が不適切だと判断される場合、運営側で参加をキャンセルする場合があります。</li>\n</ol>\n<p>詳細はDiscordサーバーの行動規範をご確認ください。</p>\n<p><a href=\"https://discord.gg/vbY5PjVTBE\" rel=\"nofollow\">https://discord.gg/vbY5PjVTBE</a></p>\n<h1>会場・飲食スポンサー</h1>\n<div style=\"text-align:center; padding:4em 1.5em;\"><img src=\"https://engineer.andpad.co.jp/assets/images/share/Secondary%20Logo_UI_RGB@5x.png\" width=\"300\"></div>\n\n<p>アンドパッドは、「幸せを築く人を、幸せに。」というミッションを掲げ、業界の人手不足解決、働き方改革を加速させる建設・建築業に特化した Vertical AI 「 ANDPAD 」を開発・提供しています。</p>\n<ul>\n<li><a href=\"https://andpad.co.jp/\" rel=\"nofollow\">会社情報</a></li>\n<li><a href=\"https://engineer.andpad.co.jp/\" rel=\"nofollow\">採用情報</a></li>\n<li><a href=\"https://tech.andpad.co.jp/\" rel=\"nofollow\">テックブログ</a></li>\n<li><a href=\"https://x.com/andpad_dev\" rel=\"nofollow\">X</a></li>\n</ul>\n<h1>行動規範・プライバシーポリシー</h1>\n<h2>行動規範</h2>\n<p>本イベントは、開催テーマやその他トピックスに関する情報交換や交流を行うための場所です。 そのため、参加者に対して以下のようなハラスメント行為は許容しません。</p>\n<ul>\n<li>言葉による性別、性的指向、障害の有無、外見、身体の大きさ、人種、宗教に関する攻撃的なコメント</li>\n<li>公的空間での性的な映像表現</li>\n<li>意図的な威力行為、ストーキング、つきまとい</li>\n<li>写真撮影や録音によるいやがらせ</li>\n<li>トークやその他の会議イベントに対して繰り返して中断しようとする行為</li>\n<li>望まれない性的な注意を引きつける行為</li>\n<li>知識の共有および、参加者同士の交流を目的（ ex. 飲食や勧誘）としないような行為</li>\n</ul>\n<p>ハラスメント行為に遭った、目撃した場合には、スタッフの誰かに連絡していただくようお願いします。\nハラスメント行為を止めるように言われた参加者は、直ちに従ってください。</p>\n<h2>プライバシーポリシー</h2>\n<p>本イベントで取得する個人情報のお取り扱い方針は、以下のポリシーを参照願います</p>\n<p><a href=\"https://andpad.jp/privacy\" rel=\"nofollow\">https://andpad.jp/privacy</a></p>\n<h1>予備LT</h1>\n<h3>1. VitestでMC/DCカバレッジを取るまで</h3>\n<h3>2. Content Mapper系</h3>\n<h3>3. 最近、DependabotのJS/TS解析がスゴイ</h3>",
       "url": "https://minato-dev.connpass.com/event/413954/",
       "image_url": "https://media.connpass.com/thumbs/ce/52/ce5276a2ac81a9c2627a448d79032dc7.png",
       "hash_tag": "minatodev",
@@ -118,9 +118,9 @@
       "owner_id": 718043,
       "owner_nickname": "Hal_Spidernight",
       "owner_display_name": "Hal",
-      "accepted": 12,
+      "accepted": 13,
       "waiting": 0,
-      "updated_at": "2026-12-18T00:31:04+09:00"
+      "updated_at": "2026-12-18T12:56:29+09:00"
     },
     {
       "id": 414157,
@@ -149,7 +149,7 @@
       "owner_id": 906747,
       "owner_nickname": "Watanabe_s5",
       "owner_display_name": "渡邉",
-      "accepted": 115,
+      "accepted": 118,
       "waiting": 0,
       "updated_at": "2026-12-16T19:44:15+09:00"
     },
@@ -180,9 +180,9 @@
       "owner_id": 566009,
       "owner_nickname": "Eri-0910",
       "owner_display_name": "Erina Yamakawa",
-      "accepted": 38,
-      "waiting": 2,
-      "updated_at": "2026-12-17T10:58:27+09:00"
+      "accepted": 39,
+      "waiting": 0,
+      "updated_at": "2026-12-18T14:54:34+09:00"
     },
     {
       "id": 414454,
@@ -299,7 +299,7 @@
       "owner_id": 389698,
       "owner_nickname": "_shn_hsn_",
       "owner_display_name": "hoshino",
-      "accepted": 44,
+      "accepted": 51,
       "waiting": 0,
       "updated_at": "2026-11-30T17:14:49+09:00"
     },
@@ -307,7 +307,7 @@
       "id": 413391,
       "title": "Storage-JAWS #10 re:Inventをre:Capしよう！",
       "catch": "AWS re:Invent 2026 re:Cap 大会！横浜支部とのコラボ！",
-      "description": "<h2>イベント概要</h2>\n<p>ラスベガスで毎年開催される「AWS re:Invent」のふりかえり勉強会を開催します！オフラインの会場は30名程度の会場を押さえていますので、席が限られています。お申し込みはお早めに！オンライン配信も行う予定ですので、現地参加できない方も是非オンラインでのご参加をお願いします。</p>\n<p>今回は宇宙一長い！？宇宙一早い！re:Capシリーズの横浜支部とのコラボ回です！</p>\n<p>ストレージに関するアップデートを中心に理解を深めていきましょう！</p>\n<p>※現地での学び、体験でもOKです！コミュニティ初参加の方の登壇も歓迎です！</p>\n<p>現地参加した人は、是非、現地参加できなかった人に「熱」を伝えてください！</p>\n<h3>こんな方におすすめ</h3>\n<ul>\n<li>re:Invent 2026 のアップデートを短時間でキャッチアップしたい方</li>\n<li>re:Invent 2026 に参加された方、参加した方の話を聞きたい方</li>\n<li>AWS コミュニティの方々と交流したい方</li>\n</ul>\n<h2>開催日時と場所</h2>\n<ul>\n<li>日時：2026年12月18日（金）19:00～21:00</li>\n<li>\n<p>受付開始：18:30</p>\n</li>\n<li>\n<p>場所：麻布台ヒルズ 森JPタワー 35F 35.201（受付は36F）</p>\n</li>\n<li>AWS麻布台オフィス</li>\n<li>※目黒ではなく麻布台ヒルズですので、お間違えのないようご注意ください。</li>\n</ul>\n<h2>宣伝とお願い</h2>\n<p>ぜひ、SNSでイベントの宣伝や、当日の投稿・レポートをお願いします！</p>\n<p>ハッシュタグは以下です。</p>\n<p><code>#storagejaws</code> <code>#jawsug</code></p>\n<p>また、運営メンバー（コントリビューター）を募集しています。</p>\n<p>Storage-JAWSの活動コンセプトなどにご賛同いただき、一緒にコミュニティを盛り上げていただける方がいれば、ぜひご連絡ください。</p>\n<p>一緒に盛り上げていきましょう！</p>\n<h2>タイムテーブル(仮)</h2>\n<table>\n<thead>\n<tr>\n<th>Timeline</th>\n<th>Title</th>\n<th>Speaker</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:30-19:00</td>\n<td>開場</td>\n<td></td>\n</tr>\n<tr>\n<td>19:00-19:05</td>\n<td>Opening</td>\n<td>Storage-JAWS 運営</td>\n</tr>\n<tr>\n<td>19:05 - 19:40 (30min+QA5min)</td>\n<td>AWS re:Invent2026 Storage サービス関連 Recap</td>\n<td>AWS 焼尾さん</td>\n</tr>\n<tr>\n<td>19:40 - 19:55 (10min+QA5min)</td>\n<td>EBSのマルチAZ対応に合わせて現場が考えないといけないこと</td>\n<td>shawn_muramatsuさん</td>\n</tr>\n<tr>\n<td>19:55 - 20:10 (10min+QA5min)</td>\n<td>IAMを制するモノVPCの外からもお仕事を制する</td>\n<td>おーつき さん</td>\n</tr>\n<tr>\n<td>20:10 - 20:25 (10min+QA5min)</td>\n<td>Aurora → S3 Tables の連携は実用的？ 分析基盤としての性能・コストを検証してみた</td>\n<td>須藤 路真 さん</td>\n</tr>\n<tr>\n<td>20:25 - 20:40 (10min+QA5min)</td>\n<td>gp3a の何が嬉しい？ 損益分岐点と TRIM の話</td>\n<td>suzryo さん</td>\n</tr>\n<tr>\n<td>20:40 - 20:50 スピーカー＆運営メンバー振り返り</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>20:50 - 20:55 (5min)</td>\n<td>Closing &amp; 現地写真撮影</td>\n<td>全員</td>\n</tr>\n</tbody>\n</table>\n<h1>セッション</h1>\n<h2>AWS re:Invent2026 Storage サービス関連 Recap</h2>\n<p><strong>焼尾 徹 WWSO Storage Specialist Solutions Architect</strong><br>\nAWSで、きこりって言われています。本業と副業間違えてません？とも言われることがあります。どうしてでしょうね！\nこんにちは。<br>\n<img src=\"https://yakio-san.s3-ap-northeast-1.amazonaws.com/toryakio_forest_quip.png\" width=\"250\"></p>\n<h2>EBSのマルチAZ対応に合わせて現場が考えないといけないこと</h2>\n<p><strong>shawn_muramatsu</strong><br>\nTISI(旧:TIS)に入社して6年目になるインフラエンジニア。<br>\n今年2回目のre:Inventに参加してきました。<br>\n<img src=\"https://storage-jaws.s3.ap-northeast-1.amazonaws.com/shawn_muramatsu.jpg\" width=\"250\"></p>\n<h2>IAMを制するモノVPCの外からもお仕事を制する</h2>\n<p><strong>おーつき（o-tsuki）<a href=\"https://x.com/plustick\" rel=\"nofollow\">(@plustick）</a></strong><br>\n趣味はキャンプ、サウナ、AWS！<br>\n好きなAWSサービス：AWS CloudFormation / AWS Fargate<br>\n<img src=\"https://media.connpass.com/thumbs/c2/17/c217f531a6c665def2799a73d7e9056a.png\" width=\"250\"></p>\n<h2>Aurora → S3 Tables の連携は実用的？ 分析基盤としての性能・コストを検証してみた</h2>\n<p><strong>須藤 路真</strong><br>\n・PKSHA Technology に Software Engineerとして、2025年新卒入社（2年目）<br>\n・今年 re:Invent に初参加しました<br>\n<img src=\"https://storage-jaws.s3.ap-northeast-1.amazonaws.com/%E9%A0%88%E8%97%A4+%E8%B7%AF%E7%9C%9F.JPG\" width=\"250\"></p>\n<h2>gp3a の何が嬉しい？ 損益分岐点と TRIM の話</h2>\n<p><strong>suzryo</strong><br>\n・ブログの会社で12年、AWS関連記事1000件超を投稿\n・南武線 ※非公式 (ビール) メンバー\n<img src=\"https://storage-jaws.s3.ap-northeast-1.amazonaws.com/suzryo.jpeg\" width=\"250\"></p>\n<h2>懇親会について</h2>\n<p>会の終了後、懇親会を予定しています。サブイベントを公開していますので、そちらもお申し込みください。<br>\n- <a href=\"https://connpass.com/event/414423/\" rel=\"nofollow\">懇親会: Storage-JAWS #10 re:Inventをre:Capしよう！</a></p>\n<ul>\n<li><a href=\"https://tabelog.com/tokyo/A1307/A130704/13106233/\" rel=\"nofollow\">鍛冶屋 文蔵 神谷町店</a></li>\n</ul>\n<p>※年末のため枠が取れない可能性があります。</p>\n<h2>参加のルール・マナー</h2>\n<p>勉強会に参加される方は、JAWS-UGが定める以下のルール・マナーに則って行動するようお願いします。</p>\n<h3>ルール</h3>\n<ul>\n<li>関係者の人種、性別、性的指向、身体的特徴、見た目、政治、宗教または無宗教などに関する表現は、いかなる場合も適切ではありません。</li>\n<li>JAWS-UGは「No sell, No Job」です。</li>\n<li>イベントの趣旨と関係のない宣伝行為、採用活動、ネットワーキングのみを目的とした参加はご遠慮ください。</li>\n</ul>\n<p>ルールに違反する方は、参加をお断りする場合があります。</p>\n<h3>マナー</h3>\n<ul>\n<li>あなたのクリエイティブで前向きな発言が、イベントをより楽しくします。発表者や質問者に対して疑問や意見がある場合は、批判や罵り、嘲りではなく、提案と課題解決の態度でポジティブな発言を心がけましょう。</li>\n<li>すべてのイベントは、有志のボランティアにより非営利目的で運営され、いつでもあなたの手助けを必要としています。お気付きの点があれば、ぜひご協力をお願いします。</li>\n<li>私たちは、コミュニティへの貢献を通じて社会からの信頼を得ることが、より良いビジネスにつながり、より自分らしい働き方を見つける手段になると信じています。</li>\n<li>AWSのユーザーグループは、日本中、世界中に存在し、あなたの参加を待っています。ぜひコミュニティを通じて、世界中の仲間とつながりましょう。</li>\n</ul>\n<p><a href=\"https://jaws-ug.jp/for-participant/\" rel=\"nofollow\">https://jaws-ug.jp/for-participant/</a></p>\n<p>以上、会場でお会いしましょう！</p>",
+      "description": "<h2>イベント概要</h2>\n<p>ラスベガスで毎年開催される「AWS re:Invent」のふりかえり勉強会を開催します！オフラインの会場は30名程度の会場を押さえていますので、席が限られています。お申し込みはお早めに！オンライン配信も行う予定ですので、現地参加できない方も是非オンラインでのご参加をお願いします。</p>\n<p>今回は宇宙一長い！？宇宙一早い！re:Capシリーズの横浜支部とのコラボ回です！</p>\n<p>ストレージに関するアップデートを中心に理解を深めていきましょう！</p>\n<p>※現地での学び、体験でもOKです！コミュニティ初参加の方の登壇も歓迎です！</p>\n<p>現地参加した人は、是非、現地参加できなかった人に「熱」を伝えてください！</p>\n<h3>こんな方におすすめ</h3>\n<ul>\n<li>re:Invent 2026 のアップデートを短時間でキャッチアップしたい方</li>\n<li>re:Invent 2026 に参加された方、参加した方の話を聞きたい方</li>\n<li>AWS コミュニティの方々と交流したい方</li>\n</ul>\n<h2>開催日時と場所</h2>\n<ul>\n<li>日時：2026年12月18日（金）19:00～21:00</li>\n<li>\n<p>受付開始：18:30</p>\n</li>\n<li>\n<p>場所：麻布台ヒルズ 森JPタワー 35F 35.201（受付は36F）</p>\n</li>\n<li>AWS麻布台オフィス</li>\n<li>※目黒ではなく麻布台ヒルズですので、お間違えのないようご注意ください。</li>\n</ul>\n<h2>宣伝とお願い</h2>\n<p>ぜひ、SNSでイベントの宣伝や、当日の投稿・レポートをお願いします！</p>\n<p>ハッシュタグは以下です。</p>\n<p><code>#jawsugyokohama</code> <code>#storagejaws</code> <code>#jawsug</code></p>\n<p>また、運営メンバー（コントリビューター）を募集しています。</p>\n<p>Storage-JAWSの活動コンセプトなどにご賛同いただき、一緒にコミュニティを盛り上げていただける方がいれば、ぜひご連絡ください。</p>\n<p>一緒に盛り上げていきましょう！</p>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th>Timeline</th>\n<th>Title</th>\n<th>Speaker</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:30-19:00</td>\n<td>開場</td>\n<td></td>\n</tr>\n<tr>\n<td>19:00-19:05</td>\n<td>Opening</td>\n<td>Storage-JAWS 運営</td>\n</tr>\n<tr>\n<td>19:05 - 19:40 (30min+QA5min)</td>\n<td>AWS re:Invent2026 Storage サービス関連 Recap</td>\n<td>AWS 焼尾さん</td>\n</tr>\n<tr>\n<td>19:40 - 19:55 (10min+QA5min)</td>\n<td>EBSのマルチAZ対応に合わせて現場が考えないといけないこと</td>\n<td>shawn_muramatsuさん</td>\n</tr>\n<tr>\n<td>19:55 - 20:10 (10min+QA5min)</td>\n<td>IAMを制するモノVPCの外からもお仕事を制する</td>\n<td>おーつき さん</td>\n</tr>\n<tr>\n<td>20:10 - 20:25 (10min+QA5min)</td>\n<td>Aurora → S3 Tables の連携は実用的？ 分析基盤としての性能・コストを検証してみた</td>\n<td>須藤 路真 さん</td>\n</tr>\n<tr>\n<td>20:25 - 20:40 (10min+QA5min)</td>\n<td>gp3a の何が嬉しい？ 損益分岐点と TRIM の話</td>\n<td>suzryo さん</td>\n</tr>\n<tr>\n<td>20:40 - 20:50 スピーカー＆運営メンバー振り返り</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>20:50 - 20:55 (5min)</td>\n<td>Closing &amp; 現地写真撮影</td>\n<td>全員</td>\n</tr>\n</tbody>\n</table>\n<h1>セッション</h1>\n<h2>AWS re:Invent2026 Storage サービス関連 Recap</h2>\n<p><strong>焼尾 徹 WWSO Storage Specialist Solutions Architect</strong><br>\nAWSで、きこりって言われています。本業と副業間違えてません？とも言われることがあります。どうしてでしょうね！\nこんにちは。<br>\n<img src=\"https://yakio-san.s3-ap-northeast-1.amazonaws.com/toryakio_forest_quip.png\" width=\"250\"></p>\n<h2>EBSのマルチAZ対応に合わせて現場が考えないといけないこと</h2>\n<p><strong>shawn_muramatsu</strong><br>\nTISI(旧:TIS)に入社して6年目になるインフラエンジニア。<br>\n今年2回目のre:Inventに参加してきました。<br>\n<img src=\"https://storage-jaws.s3.ap-northeast-1.amazonaws.com/shawn_muramatsu.jpg\" width=\"250\"></p>\n<h2>IAMを制するモノVPCの外からもお仕事を制する</h2>\n<p><strong>おーつき（o-tsuki）<a href=\"https://x.com/plustick\" rel=\"nofollow\">(@plustick）</a></strong><br>\n趣味はキャンプ、サウナ、AWS！<br>\n好きなAWSサービス：AWS CloudFormation / AWS Fargate<br>\n<img src=\"https://media.connpass.com/thumbs/c2/17/c217f531a6c665def2799a73d7e9056a.png\" width=\"250\"></p>\n<h2>Aurora → S3 Tables の連携は実用的？ 分析基盤としての性能・コストを検証してみた</h2>\n<p><strong>須藤 路真</strong><br>\n・PKSHA Technology に Software Engineerとして、2025年新卒入社（2年目）<br>\n・今年 re:Invent に初参加しました<br>\n<img src=\"https://storage-jaws.s3.ap-northeast-1.amazonaws.com/%E9%A0%88%E8%97%A4+%E8%B7%AF%E7%9C%9F.JPG\" width=\"250\"></p>\n<h2>gp3a の何が嬉しい？ 損益分岐点と TRIM の話</h2>\n<p><strong>suzryo</strong><br>\n・ブログの会社で12年、AWS関連記事1000件超を投稿\n・南武線 ※非公式 (ビール) メンバー\n<img src=\"https://storage-jaws.s3.ap-northeast-1.amazonaws.com/suzryo.jpeg\" width=\"250\"></p>\n<h2>懇親会について</h2>\n<p>会の終了後、懇親会を予定しています。サブイベントを公開していますので、そちらもお申し込みください。<br>\n- <a href=\"https://connpass.com/event/414423/\" rel=\"nofollow\">懇親会: Storage-JAWS #10 re:Inventをre:Capしよう！</a></p>\n<ul>\n<li><a href=\"https://tabelog.com/tokyo/A1307/A130704/13106233/\" rel=\"nofollow\">鍛冶屋 文蔵 神谷町店</a></li>\n</ul>\n<p>※年末のため枠が取れない可能性があります。</p>\n<h2>参加のルール・マナー</h2>\n<p>勉強会に参加される方は、JAWS-UGが定める以下のルール・マナーに則って行動するようお願いします。</p>\n<h3>ルール</h3>\n<ul>\n<li>関係者の人種、性別、性的指向、身体的特徴、見た目、政治、宗教または無宗教などに関する表現は、いかなる場合も適切ではありません。</li>\n<li>JAWS-UGは「No sell, No Job」です。</li>\n<li>イベントの趣旨と関係のない宣伝行為、採用活動、ネットワーキングのみを目的とした参加はご遠慮ください。</li>\n</ul>\n<p>ルールに違反する方は、参加をお断りする場合があります。</p>\n<h3>マナー</h3>\n<ul>\n<li>あなたのクリエイティブで前向きな発言が、イベントをより楽しくします。発表者や質問者に対して疑問や意見がある場合は、批判や罵り、嘲りではなく、提案と課題解決の態度でポジティブな発言を心がけましょう。</li>\n<li>すべてのイベントは、有志のボランティアにより非営利目的で運営され、いつでもあなたの手助けを必要としています。お気付きの点があれば、ぜひご協力をお願いします。</li>\n<li>私たちは、コミュニティへの貢献を通じて社会からの信頼を得ることが、より良いビジネスにつながり、より自分らしい働き方を見つける手段になると信じています。</li>\n<li>AWSのユーザーグループは、日本中、世界中に存在し、あなたの参加を待っています。ぜひコミュニティを通じて、世界中の仲間とつながりましょう。</li>\n</ul>\n<p><a href=\"https://jaws-ug.jp/for-participant/\" rel=\"nofollow\">https://jaws-ug.jp/for-participant/</a></p>\n<p>以上、会場でお会いしましょう！</p>",
       "url": "https://storage-jaws.connpass.com/event/413391/",
       "image_url": "https://media.connpass.com/thumbs/13/20/1320f46d38ba37916ee2976ff68348a3.png",
       "hash_tag": "storagejaws",
@@ -330,9 +330,9 @@
       "owner_id": 817112,
       "owner_nickname": "ishizuka-s",
       "owner_display_name": "ishizuka-s",
-      "accepted": 58,
+      "accepted": 62,
       "waiting": 0,
-      "updated_at": "2026-12-17T23:44:11+09:00"
+      "updated_at": "2026-12-18T14:31:11+09:00"
     },
     {
       "id": 413664,
@@ -361,7 +361,7 @@
       "owner_id": 763815,
       "owner_nickname": "mu7889yoon",
       "owner_display_name": "mu7889yoon / Yuta Nakamura",
-      "accepted": 15,
+      "accepted": 18,
       "waiting": 0,
       "updated_at": "2026-12-10T10:10:27+09:00"
     },
@@ -392,40 +392,9 @@
       "owner_id": 25205,
       "owner_nickname": "stenyan",
       "owner_display_name": "すてにゃん",
-      "accepted": 26,
+      "accepted": 27,
       "waiting": 0,
       "updated_at": "2026-10-03T16:55:34+09:00"
-    },
-    {
-      "id": 413510,
-      "title": "【12/18秋葉原】現役エンジニア社長×元開発者営業と語る！商流・単価・技術リアル座談会",
-      "catch": "定員10名・参加無料｜エンド直のリアルや適正単価の考え方、最新技術トレンドを少人数で本音トーク！",
-      "description": "<p><strong>「技術スタックや開発現場のニュアンスを深く理解した上で案件を探したい」</strong>\n<strong>「窓口一つで、スピーディかつ納得感を持って契約を進めたい」</strong>\n<strong>「商流の仕組みや、自分のスキルの適正単価をもっとクリアに知りたい」</strong></p>\n<p>フリーランスエンジニアとして活動する中で、案件選びや契約の進め方について、こんな風に感じたことはありませんか？</p>\n<p>本イベントは、<strong>「現場のリアルを知る人間同士で、フラットに本音で情報交換ができる場を作りたい」</strong>という想いから企画した、定員10名の少人数座談会です。</p>\n<p>当日は、<strong>今も現場でコードを書く「現役エンジニアの代表取締役」</strong>と、<strong>元エンジニア歴14年・SES営業歴9年の「技術がわかる営業責任者」</strong>の2名がファシリテーターとして参加！\n発注側（受け入れ側）の本音から、エンド直・SIer直請け案件の単価相場、納得感を持って働くためのエージェントの賢い活用法まで、普段は表に出ないリアルな話をフラットにお話しします。</p>\n<p>金曜の仕事終わりに、ドリンクやお菓子を片手にリラックスして語り合いましょう！</p>\n<blockquote>\n<p>⚠️ <strong>お申し込みに関するご注意</strong>\n* 他媒体でも募集を行っており、<strong>定員（10名）に達し次第、予告なく募集を終了</strong>いたします。</p>\n</blockquote>\n<hr>\n<h2>💡 当日のトークテーマ例（リクエストも大歓迎！）</h2>\n<p>堅苦しいスライド発表ではなく、参加者のみなさんの疑問にその場でお答えする座談会スタイルです。</p>\n<ul>\n<li><strong>発注側の本音：</strong> 現役エンジニア社長が「実際にフリーランスを採用する時」に見ているポイント</li>\n<li><strong>お金と商流のリアル：</strong> 浅い商流（エンド直・SIer直）の案件はどう見つける？適正単価の考え方</li>\n<li><strong>エージェントの活用術：</strong> 自分の強みを正しく伝え、ミスマッチを防ぐためのコミュニケーション法</li>\n<li><strong>技術・トレンド：</strong> Go / TypeScript / React / AWS 領域の最新案件動向、開発業務での生成AI活用法</li>\n</ul>\n<hr>\n<h2>🎙️ 運営・ファシリテーター紹介</h2>\n<p><strong>代表取締役（現役エンジニア）</strong>\n現在も開発現場にプレイヤーとして立ちながら、自身のチームに複数のフリーランスエンジニアを受け入れている。技術選定から契約・単価決定まで関わるため、「現場目線」と「発注者・お金のリアル」の双方に精通。</p>\n<p><strong>SES事業部 責任者（元エンジニア歴14年 × SES営業歴9年）</strong>\n14年間のエンジニア経験を経て営業へ転身し、これまで累計400名以上のエンジニアのキャリア・案件を支援。技術背景と商流の仕組みを深く理解した上で、一人ひとりに寄り添う「即レス・窓口一つの伴走型サポート」を信条とするファシリテーター。</p>\n<hr>\n<h2>🎯 このような方におすすめです</h2>\n<ul>\n<li>20代後半〜40代のITフリーランスエンジニア（または独立を検討中の方）</li>\n<li>Web系・クラウド系の開発経験がある方（Go / TypeScript / React / AWS など）</li>\n<li>PM・PL・テックリードとして現場を牽引されている方</li>\n<li>商流や単価の仕組み、発注側のリアルな視点を知りたい方</li>\n<li>技術の話が通じる横のつながり・相談相手が欲しい方</li>\n</ul>\n<hr>\n<h2>🌱 交流会に慣れていない方・お一人で参加される方へ</h2>\n<ul>\n<li>「交流会に参加しても、うまく話しかけられるか不安…」</li>\n<li>「大人数のパーティー形式は少し苦手…」</li>\n</ul>\n<p>そんな方もどうぞご安心ください！<strong>ほとんどの方がお一人で参加されます</strong>し、少人数制ですので、技術や現場の共通の話題ですぐに打ち解けられます。\n<strong>ソフトドリンク（お茶・ジュース等）とお菓子</strong>を用意してお待ちしていますので、手ぶらで気軽にお越しください。</p>\n<hr>\n<h2>📆 開催概要</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">項目</th>\n<th style=\"text-align: left;\">詳細</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\"><strong>開催日</strong></td>\n<td style=\"text-align: left;\"><strong>2026年12月18日（金）</strong></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>時間</strong></td>\n<td style=\"text-align: left;\"><strong>18:00〜20:00</strong>（受付開始 17:45）<br>※お仕事終わりの<strong>途中参加・途中退室も大歓迎</strong>です！</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>形式</strong></td>\n<td style=\"text-align: left;\">少人数座談会＆自由交流（着席形式）</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>会場</strong></td>\n<td style=\"text-align: left;\">IMC岩本町駅前会議室（秋葉原駅 徒歩3分 / 岩本町駅 徒歩1分）<br>※会場名は「会議室」ですが、当日はお菓子やドリンクを囲んでリラックスして話す座談会スタイルです。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>定員</strong></td>\n<td style=\"text-align: left;\"><strong>10名</strong>（先着順）</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>参加費</strong></td>\n<td style=\"text-align: left;\"><strong>無料</strong></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>持ち物</strong></td>\n<td style=\"text-align: left;\">特になし（PCや名刺は不要です。手ぶらでお越しください）</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2>📍 会場のご案内</h2>\n<p><strong>IMC岩本町駅前会議室</strong></p>\n<p>〒101-0032 東京都千代田区岩本町3-10-12 岩本町駅前ビル 4階 405号室</p>\n<ul>\n<li><strong>東京メトロ日比谷線「秋葉原駅」</strong> 徒歩3分</li>\n<li><strong>都営新宿線「岩本町駅」</strong> 徒歩1分</li>\n</ul>\n<hr>\n<h2>⚠️ お約束と注意事項（必ずお読みください）</h2>\n<ul>\n<li><strong>その場での強引な営業や案件の押し売りは一切いたしません。</strong> まずは純粋にエンジニア同士・現場を知る人間同士の交流を楽しんでいただく場です。</li>\n<li>イベント終了後、ご希望の方には後日改めて「現在の単価の適正査定」や「非公開のエンド直・SIer直請け案件のご紹介」を個別にご案内することが可能です（アンケートでの完全希望制ですのでご安心ください）。</li>\n<li>ネットワークビジネス、宗教、保険、他社人材紹介等の勧誘・営業目的でのご参加は固くお断りいたします。</li>\n<li><strong>キャンセルについて：</strong> 無料開催のためキャンセル料はかかりませんが、少人数制のためご都合が悪くなった場合は<strong>前日まで</strong>にご連絡をお願いいたします。</li>\n<li><strong>荷物管理：</strong> 会場に鍵付きロッカーはありませんので、貴重品は各自で管理をお願いいたします。</li>\n</ul>",
-      "url": "https://rpf.connpass.com/event/413510/",
-      "image_url": "https://media.connpass.com/thumbs/ac/7e/ac7e02ae4f4b5e5d2afc88643570e64b.png",
-      "hash_tag": "",
-      "started_at": "2026-12-18T18:00:00+09:00",
-      "ended_at": "2026-12-18T20:00:00+09:00",
-      "published_at": "2026-11-17T17:50:36+09:00",
-      "limit": 10,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 18332,
-        "subdomain": "rpf",
-        "title": "RP Freelance",
-        "url": "https://rpf.connpass.com/"
-      },
-      "address": "東京都千代田区岩本町3-10-12 岩本町駅前ビル4階405号室",
-      "place": "IMC岩本町駅前会議室",
-      "lat": "35.696307500000",
-      "lon": "139.776274400000",
-      "owner_id": 1061475,
-      "owner_nickname": "rp_freelance",
-      "owner_display_name": "rp_freelance",
-      "accepted": 2,
-      "waiting": 0,
-      "updated_at": "2026-12-07T09:25:49+09:00"
     },
     {
       "id": 415510,
@@ -454,6 +423,37 @@
       "updated_at": "2026-12-14T09:04:15+09:00"
     },
     {
+      "id": 413510,
+      "title": "【12/18秋葉原】現役エンジニア社長×元開発者営業と語る！商流・単価・技術リアル座談会",
+      "catch": "定員10名・参加無料｜エンド直のリアルや適正単価の考え方、最新技術トレンドを少人数で本音トーク！",
+      "description": "<p><strong>「技術スタックや開発現場のニュアンスを深く理解した上で案件を探したい」</strong>\n<strong>「窓口一つで、スピーディかつ納得感を持って契約を進めたい」</strong>\n<strong>「商流の仕組みや、自分のスキルの適正単価をもっとクリアに知りたい」</strong></p>\n<p>フリーランスエンジニアとして活動する中で、案件選びや契約の進め方について、こんな風に感じたことはありませんか？</p>\n<p>本イベントは、<strong>「現場のリアルを知る人間同士で、フラットに本音で情報交換ができる場を作りたい」</strong>という想いから企画した、定員10名の少人数座談会です。</p>\n<p>当日は、<strong>今も現場でコードを書く「現役エンジニアの代表取締役」</strong>と、<strong>元エンジニア歴14年・SES営業歴9年の「技術がわかる営業責任者」</strong>の2名がファシリテーターとして参加！\n発注側（受け入れ側）の本音から、エンド直・SIer直請け案件の単価相場、納得感を持って働くためのエージェントの賢い活用法まで、普段は表に出ないリアルな話をフラットにお話しします。</p>\n<p>金曜の仕事終わりに、ドリンクやお菓子を片手にリラックスして語り合いましょう！</p>\n<blockquote>\n<p>⚠️ <strong>お申し込みに関するご注意</strong>\n* 他媒体でも募集を行っており、<strong>定員（10名）に達し次第、予告なく募集を終了</strong>いたします。</p>\n</blockquote>\n<hr>\n<h2>💡 当日のトークテーマ例（リクエストも大歓迎！）</h2>\n<p>堅苦しいスライド発表ではなく、参加者のみなさんの疑問にその場でお答えする座談会スタイルです。</p>\n<ul>\n<li><strong>発注側の本音：</strong> 現役エンジニア社長が「実際にフリーランスを採用する時」に見ているポイント</li>\n<li><strong>お金と商流のリアル：</strong> 浅い商流（エンド直・SIer直）の案件はどう見つける？適正単価の考え方</li>\n<li><strong>エージェントの活用術：</strong> 自分の強みを正しく伝え、ミスマッチを防ぐためのコミュニケーション法</li>\n<li><strong>技術・トレンド：</strong> Go / TypeScript / React / AWS 領域の最新案件動向、開発業務での生成AI活用法</li>\n</ul>\n<hr>\n<h2>🎙️ 運営・ファシリテーター紹介</h2>\n<p><strong>代表取締役（現役エンジニア）</strong>\n現在も開発現場にプレイヤーとして立ちながら、自身のチームに複数のフリーランスエンジニアを受け入れている。技術選定から契約・単価決定まで関わるため、「現場目線」と「発注者・お金のリアル」の双方に精通。</p>\n<p><strong>SES事業部 責任者（元エンジニア歴14年 × SES営業歴9年）</strong>\n14年間のエンジニア経験を経て営業へ転身し、これまで累計400名以上のエンジニアのキャリア・案件を支援。技術背景と商流の仕組みを深く理解した上で、一人ひとりに寄り添う「即レス・窓口一つの伴走型サポート」を信条とするファシリテーター。</p>\n<hr>\n<h2>🎯 このような方におすすめです</h2>\n<ul>\n<li>20代後半〜40代のITフリーランスエンジニア（または独立を検討中の方）</li>\n<li>Web系・クラウド系の開発経験がある方（Go / TypeScript / React / AWS など）</li>\n<li>PM・PL・テックリードとして現場を牽引されている方</li>\n<li>商流や単価の仕組み、発注側のリアルな視点を知りたい方</li>\n<li>技術の話が通じる横のつながり・相談相手が欲しい方</li>\n</ul>\n<hr>\n<h2>🌱 交流会に慣れていない方・お一人で参加される方へ</h2>\n<ul>\n<li>「交流会に参加しても、うまく話しかけられるか不安…」</li>\n<li>「大人数のパーティー形式は少し苦手…」</li>\n</ul>\n<p>そんな方もどうぞご安心ください！<strong>ほとんどの方がお一人で参加されます</strong>し、少人数制ですので、技術や現場の共通の話題ですぐに打ち解けられます。\n<strong>ソフトドリンク（お茶・ジュース等）とお菓子</strong>を用意してお待ちしていますので、手ぶらで気軽にお越しください。</p>\n<hr>\n<h2>📆 開催概要</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">項目</th>\n<th style=\"text-align: left;\">詳細</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\"><strong>開催日</strong></td>\n<td style=\"text-align: left;\"><strong>2026年12月18日（金）</strong></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>時間</strong></td>\n<td style=\"text-align: left;\"><strong>18:00〜20:00</strong>（受付開始 17:45）<br>※お仕事終わりの<strong>途中参加・途中退室も大歓迎</strong>です！</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>形式</strong></td>\n<td style=\"text-align: left;\">少人数座談会＆自由交流（着席形式）</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>会場</strong></td>\n<td style=\"text-align: left;\">IMC岩本町駅前会議室（秋葉原駅 徒歩3分 / 岩本町駅 徒歩1分）<br>※会場名は「会議室」ですが、当日はお菓子やドリンクを囲んでリラックスして話す座談会スタイルです。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>定員</strong></td>\n<td style=\"text-align: left;\"><strong>10名</strong>（先着順）</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>参加費</strong></td>\n<td style=\"text-align: left;\"><strong>無料</strong></td>\n</tr>\n<tr>\n<td style=\"text-align: left;\"><strong>持ち物</strong></td>\n<td style=\"text-align: left;\">特になし（PCや名刺は不要です。手ぶらでお越しください）</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2>📍 会場のご案内</h2>\n<p><strong>IMC岩本町駅前会議室</strong></p>\n<p>〒101-0032 東京都千代田区岩本町3-10-12 岩本町駅前ビル 4階 405号室</p>\n<ul>\n<li><strong>東京メトロ日比谷線「秋葉原駅」</strong> 徒歩3分</li>\n<li><strong>都営新宿線「岩本町駅」</strong> 徒歩1分</li>\n</ul>\n<hr>\n<h2>⚠️ お約束と注意事項（必ずお読みください）</h2>\n<ul>\n<li><strong>その場での強引な営業や案件の押し売りは一切いたしません。</strong> まずは純粋にエンジニア同士・現場を知る人間同士の交流を楽しんでいただく場です。</li>\n<li>イベント終了後、ご希望の方には後日改めて「現在の単価の適正査定」や「非公開のエンド直・SIer直請け案件のご紹介」を個別にご案内することが可能です（アンケートでの完全希望制ですのでご安心ください）。</li>\n<li>ネットワークビジネス、宗教、保険、他社人材紹介等の勧誘・営業目的でのご参加は固くお断りいたします。</li>\n<li><strong>キャンセルについて：</strong> 無料開催のためキャンセル料はかかりませんが、少人数制のためご都合が悪くなった場合は<strong>前日まで</strong>にご連絡をお願いいたします。</li>\n<li><strong>荷物管理：</strong> 会場に鍵付きロッカーはありませんので、貴重品は各自で管理をお願いいたします。</li>\n</ul>",
+      "url": "https://rpf.connpass.com/event/413510/",
+      "image_url": "https://media.connpass.com/thumbs/ac/7e/ac7e02ae4f4b5e5d2afc88643570e64b.png",
+      "hash_tag": "",
+      "started_at": "2026-12-18T18:00:00+09:00",
+      "ended_at": "2026-12-18T20:00:00+09:00",
+      "published_at": "2026-11-17T17:50:36+09:00",
+      "limit": 10,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 18332,
+        "subdomain": "rpf",
+        "title": "RP Freelance",
+        "url": "https://rpf.connpass.com/"
+      },
+      "address": "東京都千代田区岩本町3-10-12 岩本町駅前ビル4階405号室",
+      "place": "IMC岩本町駅前会議室",
+      "lat": "35.696307500000",
+      "lon": "139.776274400000",
+      "owner_id": 1061475,
+      "owner_nickname": "rp_freelance",
+      "owner_display_name": "rp_freelance",
+      "accepted": 1,
+      "waiting": 0,
+      "updated_at": "2026-12-07T09:25:49+09:00"
+    },
+    {
       "id": 415179,
       "title": "TLUG Bonenkai 2026 (End of Year Party)",
       "catch": "",
@@ -464,7 +464,7 @@
       "started_at": "2026-12-18T18:00:00+09:00",
       "ended_at": "2026-12-18T20:00:00+09:00",
       "published_at": "2025-12-08T17:00:00+09:00",
-      "limit": 12,
+      "limit": 14,
       "event_type": "participation",
       "open_status": "preopen",
       "group": {
@@ -480,9 +480,9 @@
       "owner_id": 326832,
       "owner_nickname": "bc",
       "owner_display_name": "Brian",
-      "accepted": 12,
+      "accepted": 13,
       "waiting": 0,
-      "updated_at": "2026-12-17T14:38:56+09:00"
+      "updated_at": "2026-12-18T12:48:47+09:00"
     },
     {
       "id": 413004,
@@ -495,7 +495,7 @@
       "started_at": "2026-12-18T17:30:00+09:00",
       "ended_at": "2026-12-18T19:30:00+09:00",
       "published_at": "2026-12-01T13:45:08+09:00",
-      "limit": 127,
+      "limit": 128,
       "event_type": "participation",
       "open_status": "preopen",
       "group": {
@@ -511,9 +511,9 @@
       "owner_id": 144323,
       "owner_nickname": "yamathcy",
       "owner_display_name": "yamathcy",
-      "accepted": 36,
+      "accepted": 40,
       "waiting": 0,
-      "updated_at": "2026-12-17T18:03:35+09:00"
+      "updated_at": "2026-12-18T12:22:21+09:00"
     }
   ]
 }
