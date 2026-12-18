@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T04:23:42.084689+09:00",
+  "fetched_at": "2026-12-19T08:15:14.568125+09:00",
   "date": "20261219",
   "count": 26,
   "events": [
@@ -62,7 +62,7 @@
       "owner_nickname": "akireskawarina",
       "owner_display_name": "Kawakami Rina",
       "accepted": 27,
-      "waiting": 2,
+      "waiting": 1,
       "updated_at": "2026-12-17T01:01:25+09:00"
     },
     {
@@ -262,7 +262,7 @@
       "started_at": "2026-12-19T13:30:00+09:00",
       "ended_at": "2026-12-19T17:00:00+09:00",
       "published_at": "2026-12-15T00:52:42+09:00",
-      "limit": 153,
+      "limit": 155,
       "event_type": "participation",
       "open_status": "preopen",
       "group": null,
@@ -275,7 +275,7 @@
       "owner_display_name": "FileMaker Pro 東京ユーザーズミーティング",
       "accepted": 18,
       "waiting": 0,
-      "updated_at": "2026-12-18T20:21:34+09:00"
+      "updated_at": "2026-12-19T07:28:44+09:00"
     },
     {
       "id": 408209,
@@ -495,37 +495,6 @@
       "updated_at": "2026-12-18T10:31:50+09:00"
     },
     {
-      "id": 415718,
-      "title": "きたく.dev #2.5 〜オフレコトーク&LT〜",
-      "catch": "",
-      "description": "<h2>イベント概要</h2>\n<p>みなさま、いつもお仕事おつかれさまです。🙇‍♂️</p>\n<p>帰宅のついでに、東京都北区にゆる〜く集まって <br>\n10分トーク/5分LT形式で発表したり、みんなの発表を聴いて交流しませんか。</p>\n<p>今回はきたく.devサイドイベントとして、<strong>オフレコLT会</strong>を開催します。 <br>\nスライドの撮影・内容に関するSNS投稿は禁止。オフレコでしか話せない攻めた発表で盛り上がりましょう。</p>\n<p>開催地は前回に引き続き、<strong>北区のランドマーク・\"北とぴあ\"</strong> (王子駅)です！🎉</p>\n<p>北区民の方も、そうでない方も、帰宅ついでの方も、そうでない方も<strong>みんな大歓迎</strong>でございます。🙌 <br>\n<strong>なんなら主催者からして都民ですらありません。</strong></p>\n<h2>きたく.devとは</h2>\n<p>きたく.dev は、 <br>\n帰宅導線で、ふらっと立ち寄れることをコンセプトとしたエンジニア向けコミュニティです。 <br>\n東京都北区ゆかりの方はもちろん、そうでない方も歓迎します。</p>\n<p>立場や経験は関係なく、それぞれのペースを尊重します。</p>\n<h2>発表形式</h2>\n<ul>\n<li>トーク枠(10分)</li>\n<li>LT枠(5分)</li>\n</ul>\n<p><strong>どちらも制限時間内</strong>でお願いします(司会・タイムキーパーが止めます！)🙏</p>\n<p>また、今回は <strong>飛び入り登壇</strong> も可能です。 <br>\n交流タイム（15:40〜）の最初に発表いただきますので、Discordにてご連絡いただくか、当日運営者にお申し出ください。</p>\n<h3>オフレコについて</h3>\n<p>今回は <strong>オフレコLT</strong> となっています。参加者の皆さんは以下のルールを守るようお願いします。</p>\n<ul>\n<li><strong>スライドの撮影は禁止</strong>です。</li>\n<li><strong>内容のSNSへの投稿は禁止</strong>です。参加したこと自体の投稿や、内容に触れない感想はOKです。</li>\n<li>登壇者が明示的に許可した場合は、撮影・投稿しても大丈夫です。</li>\n</ul>\n<h3>登壇に関するお願い</h3>\n<ul>\n<li>スライドの投影用PCは <strong>各自ご用意</strong> ください</li>\n<li>USB Type-C → HDMIの変換アダプタは運営側で用意いたします。</li>\n<li>施設の規約上、 <strong>発表時はPCから音が鳴らないようにしてください。</strong> BGMも使用不可です。</li>\n</ul>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>13:00〜13:30</td>\n<td>設営・受付・登壇者の接続確認</td>\n</tr>\n<tr>\n<td>13:30〜13:40</td>\n<td>オープニング（オフレコルール説明）</td>\n</tr>\n<tr>\n<td>13:40〜14:10</td>\n<td>トーク10分×3</td>\n</tr>\n<tr>\n<td>14:10〜14:20</td>\n<td>休憩</td>\n</tr>\n<tr>\n<td>14:20〜14:40</td>\n<td>トーク10分×2</td>\n</tr>\n<tr>\n<td>14:40〜14:50</td>\n<td>休憩</td>\n</tr>\n<tr>\n<td>14:50〜15:10</td>\n<td>LT5分×4</td>\n</tr>\n<tr>\n<td>15:10〜16:35</td>\n<td>飛び入りLT・交流タイム</td>\n</tr>\n<tr>\n<td>16:35〜16:45</td>\n<td>クロージング</td>\n</tr>\n<tr>\n<td>16:45〜17:00</td>\n<td>完全撤収・懇親会へ</td>\n</tr>\n</tbody>\n</table>\n<p>※タイムテーブルは、登壇者の募集状況や当日の進行状況により調整する場合があります。</p>\n<h3>飲食について</h3>\n<p>施設規約上、 <strong>アルコールも含め、飲食は可能</strong> となっております。\n運営でお菓子や飲み物を簡単に用意します。持ち込みも可能です。</p>\n<p>ゴミは運営で回収いたしますので、 <strong>飲み残し・食べ残しがないよう</strong> ご協力ください。</p>\n<h3>懇親会</h3>\n<p>会場内で45分程度、交流タイムを設けます。 <br>\n登壇の感想戦や雑談など、ゆるく話しましょう！</p>\n<p>懇親会後の2次会についてはもちろん任意です。 <br>\n17:30〜てけてけ（王子北口駅前店）、20名まで。 <br>\n懇親会だけの参加もOKです。Discordで募集しますので、参加を希望される場合はDiscordにご参加ください。 <br>\n会費は当日割り勘の予定です。</p>\n<h2>会場</h2>\n<h3>北とぴあ(ほくとぴあ)</h3>\n<p><strong>王子駅(JR京浜東北線・東京メトロ南北線・都電荒川線(さくらトラム))</strong> が最寄り駅です。 <br>\nアクセスは<a href=\"https://www.hokutopia.jp/access/\" rel=\"nofollow\">こちら</a>。</p>\n<p>今回は<strong>6Fの601会議室</strong>が会場となります。</p>\n<h3>施設利用について</h3>\n<ul>\n<li>楽器など、 <strong>音の出るものの使用は基本禁止</strong> となっております(拍手はOK)。</li>\n<li>アルコールを含めて飲食はOKです。</li>\n<li>ゴミが出た場合は、分別にご協力ください。</li>\n<li>室内は禁煙となっております。</li>\n<li>PayPayや電子マネー含め、<strong>施設内での金銭の授受は一切禁止されております。</strong></li>\n</ul>\n<h2>Discordについて</h2>\n<p>きたく.devでは、イベントの無い日でも交流ができるようDiscordサーバーを用意しております。 <br>\nページ上部の「参加者への情報」欄に招待リンクを掲載しておりますので、そちらからご参加ください。</p>\n<h2>行動規範(Code of Conduct)</h2>\n<p>参加者全員が安心して過ごせるよう、 <strong><a href=\"https://kitaku.dev/code_of_conduct.pdf\" rel=\"nofollow\">行動規範</a>をご確認ください。</strong></p>\n<h2>注意事項</h2>\n<ul>\n<li>当イベントの内容およびスケジュールは予告なく変更となる場合があります。</li>\n<li>体調不良時は参加をご遠慮ください。</li>\n</ul>\n\n\n<ul>\n<li>保険、宗教、ネットワークビジネス等の勧誘目的の参加はお断りします。</li>\n<li>運営が不適切と判断した場合、ご退席をお願いすることがあります。</li>\n</ul>",
-      "url": "https://kitaku.connpass.com/event/415718/",
-      "image_url": "https://media.connpass.com/thumbs/36/17/3617eae061a61b683201c05965989924.png",
-      "hash_tag": "kitakudev",
-      "started_at": "2026-12-19T13:00:00+09:00",
-      "ended_at": "2026-12-19T17:00:00+09:00",
-      "published_at": "2026-12-09T12:32:37+09:00",
-      "limit": 18,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 17179,
-        "subdomain": "kitaku",
-        "title": "きたく.dev",
-        "url": "https://kitaku.connpass.com/"
-      },
-      "address": "東京都北区王子1丁目11−1",
-      "place": "北とぴあ 6F 601会議室",
-      "lat": "35.754914400000",
-      "lon": "139.736565200000",
-      "owner_id": 353155,
-      "owner_nickname": "RyoheiHashimoto",
-      "owner_display_name": "hashimo2",
-      "accepted": 18,
-      "waiting": 0,
-      "updated_at": "2026-12-15T16:10:22+09:00"
-    },
-    {
       "id": 415751,
       "title": "【AWS×Linux】Vim実践ハンズオンでnginx設定ファイルの編集を学ぶ！",
       "catch": "",
@@ -555,6 +524,37 @@
       "accepted": 1,
       "waiting": 0,
       "updated_at": "2026-12-16T10:09:23+09:00"
+    },
+    {
+      "id": 415718,
+      "title": "きたく.dev #2.5 〜オフレコトーク&LT〜",
+      "catch": "",
+      "description": "<h2>イベント概要</h2>\n<p>みなさま、いつもお仕事おつかれさまです。🙇‍♂️</p>\n<p>帰宅のついでに、東京都北区にゆる〜く集まって <br>\n10分トーク/5分LT形式で発表したり、みんなの発表を聴いて交流しませんか。</p>\n<p>今回はきたく.devサイドイベントとして、<strong>オフレコLT会</strong>を開催します。 <br>\nスライドの撮影・内容に関するSNS投稿は禁止。オフレコでしか話せない攻めた発表で盛り上がりましょう。</p>\n<p>開催地は前回に引き続き、<strong>北区のランドマーク・\"北とぴあ\"</strong> (王子駅)です！🎉</p>\n<p>北区民の方も、そうでない方も、帰宅ついでの方も、そうでない方も<strong>みんな大歓迎</strong>でございます。🙌 <br>\n<strong>なんなら主催者からして都民ですらありません。</strong></p>\n<h2>きたく.devとは</h2>\n<p>きたく.dev は、 <br>\n帰宅導線で、ふらっと立ち寄れることをコンセプトとしたエンジニア向けコミュニティです。 <br>\n東京都北区ゆかりの方はもちろん、そうでない方も歓迎します。</p>\n<p>立場や経験は関係なく、それぞれのペースを尊重します。</p>\n<h2>発表形式</h2>\n<ul>\n<li>トーク枠(10分)</li>\n<li>LT枠(5分)</li>\n</ul>\n<p><strong>どちらも制限時間内</strong>でお願いします(司会・タイムキーパーが止めます！)🙏</p>\n<p>また、今回は <strong>飛び入り登壇</strong> も可能です。 <br>\n交流タイム（15:40〜）の最初に発表いただきますので、Discordにてご連絡いただくか、当日運営者にお申し出ください。</p>\n<h3>オフレコについて</h3>\n<p>今回は <strong>オフレコLT</strong> となっています。参加者の皆さんは以下のルールを守るようお願いします。</p>\n<ul>\n<li><strong>スライドの撮影は禁止</strong>です。</li>\n<li><strong>内容のSNSへの投稿は禁止</strong>です。参加したこと自体の投稿や、内容に触れない感想はOKです。</li>\n<li>登壇者が明示的に許可した場合は、撮影・投稿しても大丈夫です。</li>\n</ul>\n<h3>登壇に関するお願い</h3>\n<ul>\n<li>スライドの投影用PCは <strong>各自ご用意</strong> ください</li>\n<li>USB Type-C → HDMIの変換アダプタは運営側で用意いたします。</li>\n<li>施設の規約上、 <strong>発表時はPCから音が鳴らないようにしてください。</strong> BGMも使用不可です。</li>\n</ul>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>13:00〜13:30</td>\n<td>設営・受付・登壇者の接続確認</td>\n</tr>\n<tr>\n<td>13:30〜13:40</td>\n<td>オープニング（オフレコルール説明）</td>\n</tr>\n<tr>\n<td>13:40〜14:10</td>\n<td>トーク10分×3</td>\n</tr>\n<tr>\n<td>14:10〜14:20</td>\n<td>休憩</td>\n</tr>\n<tr>\n<td>14:20〜14:40</td>\n<td>トーク10分×2</td>\n</tr>\n<tr>\n<td>14:40〜14:50</td>\n<td>休憩</td>\n</tr>\n<tr>\n<td>14:50〜15:10</td>\n<td>LT5分×4</td>\n</tr>\n<tr>\n<td>15:10〜16:35</td>\n<td>飛び入りLT・交流タイム</td>\n</tr>\n<tr>\n<td>16:35〜16:45</td>\n<td>クロージング</td>\n</tr>\n<tr>\n<td>16:45〜17:00</td>\n<td>完全撤収・懇親会へ</td>\n</tr>\n</tbody>\n</table>\n<p>※タイムテーブルは、登壇者の募集状況や当日の進行状況により調整する場合があります。</p>\n<h3>飲食について</h3>\n<p>施設規約上、 <strong>アルコールも含め、飲食は可能</strong> となっております。\n運営でお菓子や飲み物を簡単に用意します。持ち込みも可能です。</p>\n<p>ゴミは運営で回収いたしますので、 <strong>飲み残し・食べ残しがないよう</strong> ご協力ください。</p>\n<h3>懇親会</h3>\n<p>会場内で45分程度、交流タイムを設けます。 <br>\n登壇の感想戦や雑談など、ゆるく話しましょう！</p>\n<p>懇親会後の2次会についてはもちろん任意です。 <br>\n17:30〜てけてけ（王子北口駅前店）、20名まで。 <br>\n懇親会だけの参加もOKです。Discordで募集しますので、参加を希望される場合はDiscordにご参加ください。 <br>\n会費は当日割り勘の予定です。</p>\n<h2>会場</h2>\n<h3>北とぴあ(ほくとぴあ)</h3>\n<p><strong>王子駅(JR京浜東北線・東京メトロ南北線・都電荒川線(さくらトラム))</strong> が最寄り駅です。 <br>\nアクセスは<a href=\"https://www.hokutopia.jp/access/\" rel=\"nofollow\">こちら</a>。</p>\n<p>今回は<strong>6Fの601会議室</strong>が会場となります。</p>\n<h3>施設利用について</h3>\n<ul>\n<li>楽器など、 <strong>音の出るものの使用は基本禁止</strong> となっております(拍手はOK)。</li>\n<li>アルコールを含めて飲食はOKです。</li>\n<li>ゴミが出た場合は、分別にご協力ください。</li>\n<li>室内は禁煙となっております。</li>\n<li>PayPayや電子マネー含め、<strong>施設内での金銭の授受は一切禁止されております。</strong></li>\n</ul>\n<h2>Discordについて</h2>\n<p>きたく.devでは、イベントの無い日でも交流ができるようDiscordサーバーを用意しております。 <br>\nページ上部の「参加者への情報」欄に招待リンクを掲載しておりますので、そちらからご参加ください。</p>\n<h2>行動規範(Code of Conduct)</h2>\n<p>参加者全員が安心して過ごせるよう、 <strong><a href=\"https://kitaku.dev/code_of_conduct.pdf\" rel=\"nofollow\">行動規範</a>をご確認ください。</strong></p>\n<h2>注意事項</h2>\n<ul>\n<li>当イベントの内容およびスケジュールは予告なく変更となる場合があります。</li>\n<li>体調不良時は参加をご遠慮ください。</li>\n</ul>\n\n\n<ul>\n<li>保険、宗教、ネットワークビジネス等の勧誘目的の参加はお断りします。</li>\n<li>運営が不適切と判断した場合、ご退席をお願いすることがあります。</li>\n</ul>",
+      "url": "https://kitaku.connpass.com/event/415718/",
+      "image_url": "https://media.connpass.com/thumbs/36/17/3617eae061a61b683201c05965989924.png",
+      "hash_tag": "kitakudev",
+      "started_at": "2026-12-19T13:00:00+09:00",
+      "ended_at": "2026-12-19T17:00:00+09:00",
+      "published_at": "2026-12-09T12:32:37+09:00",
+      "limit": 18,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 17179,
+        "subdomain": "kitaku",
+        "title": "きたく.dev",
+        "url": "https://kitaku.connpass.com/"
+      },
+      "address": "東京都北区王子1丁目11−1",
+      "place": "北とぴあ 6F 601会議室",
+      "lat": "35.754914400000",
+      "lon": "139.736565200000",
+      "owner_id": 353155,
+      "owner_nickname": "RyoheiHashimoto",
+      "owner_display_name": "hashimo2",
+      "accepted": 17,
+      "waiting": 0,
+      "updated_at": "2026-12-15T16:10:22+09:00"
     },
     {
       "id": 401200,
@@ -614,7 +614,7 @@
       "owner_id": 753647,
       "owner_nickname": "okazu_ojii3",
       "owner_display_name": "OJII3",
-      "accepted": 26,
+      "accepted": 25,
       "waiting": 0,
       "updated_at": "2026-12-18T15:02:16+09:00"
     },
@@ -648,37 +648,6 @@
       "accepted": 0,
       "waiting": 0,
       "updated_at": "2026-12-18T23:21:43+09:00"
-    },
-    {
-      "id": 413668,
-      "title": "SABERA 1 DAY HACKATHON",
-      "catch": "鯖江生まれのスマート眼鏡「SABERA」のアプリを作ろう！",
-      "description": "<h1>SABERA 1 DAY HACKATHON</h1>\n<p>鯖江生まれのスマート眼鏡「<strong>SABERA</strong>」のアプリを作る1日限りのハッカソンを開催します！</p>\n<h2>SABERAとは?</h2>\n<p>SABERAは、クラウドファウンディング「Makuake」で応援購入総額1.9億円に達した鯖江生まれのスマート眼鏡です。</p>\n<p><a href=\"https://www.makuake.com/project/sabera_smartglass/\" rel=\"nofollow\">https://www.makuake.com/project/sabera_smartglass/</a></p>\n<p>福井県鯖江市に開発センターのあるjig.jpが開発を主導し、鯖江市の老舗眼鏡メーカーのボストンクラブがかけ心地を監修、そして国内随一のCellidのAR光学技術を掛け合わせた、日常利用を前提とした、\"正統派\"のスマート眼鏡です。</p>\n<p><a href=\"https://sabera.glass/\" rel=\"nofollow\">https://sabera.glass/</a><br>\n<a href=\"https://x.com/sabera_official\" rel=\"nofollow\">https://x.com/sabera_official</a></p>\n<p>家具と家電のレンタル ・サブスク CLAS (クラス) で1か月単位のレンタルも可能です。</p>\n<p><a href=\"https://clas.style/12968\" rel=\"nofollow\">https://clas.style/12968</a></p>\n<h2>ハッカソン概要</h2>\n<p>参加者1名1チームとしてSABERA実機を1台ずつ貸与します。<br>\nこのSABERAで動作するアプリを開発し、プレゼンとデモ会を実施します。<br>\n<strong>最優秀賞には豪華賞品を予定しています。</strong></p>\n<h3>日時</h3>\n<p>2026年12月19日 (土) 09:30 開場 10:00 開始 18:00 終了</p>\n<h3>会場</h3>\n<p>LODGEヤフー株式会社 紀尾井町オフィス18F セミナールーム</p>\n<p>東京都千代田区紀尾井町1-3 ガーデンテラス紀尾井町/永田町駅直結</p>\n<p>※ 受付は2Fロビーです。\n※ LODGE と同じフロアの別スペースです。</p>\n<h3>参加枠</h3>\n<ul>\n<li><strong>AI駆動開発を推奨します</strong>。</li>\n<li>いずれの参加枠も開発用のPCやMac、開発に必要なAIエージェントやハーネス、周辺機器等はご持参ください。</li>\n<li>会場ではWi-Fiネットワークと電源のみ提供します。</li>\n<li>事前に下記の関連ドキュメントに目を通しておくことを推奨します。<ul>\n<li><a href=\"https://sdk.sabera.glass/\" rel=\"nofollow\">Sabera App SDK</a></li>\n<li><a href=\"https://github.com/jig-SABERA/sabera-sdk\" rel=\"nofollow\">Sabera App SDK Samples</a></li>\n</ul>\n</li>\n</ul>\n<h4>参加枠 (デバイス貸与あり)</h4>\n<p>抽選制です。SABERA実機を1台貸与します。イベント終了時に返却が必要です。<br>\n※デバイスの調達状況に応じて人数が増減する可能性があります。</p>\n<h4>参加枠 (デバイス持ち込み)</h4>\n<p>先着順です。参加者自身でSABERA実機を持ち込み必要があります。現地での貸与はありません。</p>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">09:30</td>\n<td>開場</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">10:00-10:30</td>\n<td>イベント概要、ルール説明</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">10:30-15:00</td>\n<td>開発タイム</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">15:00-16:00</td>\n<td>プレゼンタイム</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">16:00-16:40</td>\n<td>体験会</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">16:40-17:00</td>\n<td>結果発表、クロージング</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">17:00-18:00</td>\n<td>懇親会</td>\n</tr>\n</tbody>\n</table>\n<p>※ 当日までにタイムテーブルが変更になる可能性があります。<br>\n※ 会場内は飲食可能です。昼食はご持参いただくか、会場ビル内の店舗をご利用ください。</p>\n<h2>審査員</h2>\n<h3>電電猫猫/ Naoki</h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1703281006667780096/MCgGyqll_400x400.jpg\" width=\"200\"></p>\n<p><a href=\"https://x.com/nya3_neko2\" rel=\"nofollow\">https://x.com/nya3_neko2</a></p>\n<p><a href=\"https://www.youtube.com/watch?v=io9HhOSoZFo\" rel=\"nofollow\">SABERAレビュー。約38gの軽さとかけ心地で選ぶ国産スマートグラス</a></p>\n<h3>SABERA 開発担当者</h3>\n<p>https://sabera.glass/</p>\n<h2>注意事項</h2>\n<p>会場内では運営スタッフによる写真や動画撮影が行われる予定です。<br>\n撮影された写真や動画はSABERA公式SNSアカウントや株式会社jig.jpの活動報告資料などで掲載される場合がありますので、あらかじめご了承ください。SNS等への顔出しがNGな方は、受付時にお申し出ください。<br>\nセクシュアルハラスメント・パワーハラスメント・ストーカー等の他人への迷惑行為を行うことは禁止します。<br>\nネットワークビジネス等、その対象を問わず販売、勧誘、あっせん等を行うこと。また、宗教活動または政治活動をすることは禁止します。<br>\nその他、イベントの趣旨・目的と逸脱した行為、イベント内容に積極的に参加されてないと見受けられる行為など、本来のイベント趣旨とは異なる行為があった場合、次回以降のイベント参加をお断りさせて頂きます。</p>",
-      "url": "https://vrtokyo.connpass.com/event/413668/",
-      "image_url": "https://media.connpass.com/thumbs/e7/6a/e76a42edfc13a5f31632d998a79e1f98.png",
-      "hash_tag": "saberadev",
-      "started_at": "2026-12-19T10:00:00+09:00",
-      "ended_at": "2026-12-19T18:00:00+09:00",
-      "published_at": "2026-11-19T20:30:30+09:00",
-      "limit": 30,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 2049,
-        "subdomain": "vrtokyo",
-        "title": "xR Tech Tokyo",
-        "url": "https://vrtokyo.connpass.com/"
-      },
-      "address": "東京都千代田区紀尾井町１−２ 東京ガーデンテラス 18F",
-      "place": "LINEヤフー株式会社 紀尾井町オフィス 18F",
-      "lat": "35.679992600000",
-      "lon": "139.737936300000",
-      "owner_id": 13779,
-      "owner_nickname": "ikkou",
-      "owner_display_name": "ikkou",
-      "accepted": 23,
-      "waiting": 1,
-      "updated_at": "2026-12-13T13:12:48+09:00"
     },
     {
       "id": 413980,
@@ -741,6 +710,37 @@
       "accepted": 117,
       "waiting": 0,
       "updated_at": "2026-12-18T10:39:35+09:00"
+    },
+    {
+      "id": 413668,
+      "title": "SABERA 1 DAY HACKATHON",
+      "catch": "鯖江生まれのスマート眼鏡「SABERA」のアプリを作ろう！",
+      "description": "<h1>SABERA 1 DAY HACKATHON</h1>\n<p>鯖江生まれのスマート眼鏡「<strong>SABERA</strong>」のアプリを作る1日限りのハッカソンを開催します！</p>\n<h2>SABERAとは?</h2>\n<p>SABERAは、クラウドファウンディング「Makuake」で応援購入総額1.9億円に達した鯖江生まれのスマート眼鏡です。</p>\n<p><a href=\"https://www.makuake.com/project/sabera_smartglass/\" rel=\"nofollow\">https://www.makuake.com/project/sabera_smartglass/</a></p>\n<p>福井県鯖江市に開発センターのあるjig.jpが開発を主導し、鯖江市の老舗眼鏡メーカーのボストンクラブがかけ心地を監修、そして国内随一のCellidのAR光学技術を掛け合わせた、日常利用を前提とした、\"正統派\"のスマート眼鏡です。</p>\n<p><a href=\"https://sabera.glass/\" rel=\"nofollow\">https://sabera.glass/</a><br>\n<a href=\"https://x.com/sabera_official\" rel=\"nofollow\">https://x.com/sabera_official</a></p>\n<p>家具と家電のレンタル ・サブスク CLAS (クラス) で1か月単位のレンタルも可能です。</p>\n<p><a href=\"https://clas.style/12968\" rel=\"nofollow\">https://clas.style/12968</a></p>\n<h2>ハッカソン概要</h2>\n<p>参加者1名1チームとしてSABERA実機を1台ずつ貸与します。<br>\nこのSABERAで動作するアプリを開発し、プレゼンとデモ会を実施します。<br>\n<strong>最優秀賞には豪華賞品を予定しています。</strong></p>\n<h3>日時</h3>\n<p>2026年12月19日 (土) 09:30 開場 10:00 開始 18:00 終了</p>\n<h3>会場</h3>\n<p>LODGEヤフー株式会社 紀尾井町オフィス18F セミナールーム</p>\n<p>東京都千代田区紀尾井町1-3 ガーデンテラス紀尾井町/永田町駅直結</p>\n<p>※ 受付は2Fロビーです。\n※ LODGE と同じフロアの別スペースです。</p>\n<h3>参加枠</h3>\n<ul>\n<li><strong>AI駆動開発を推奨します</strong>。</li>\n<li>いずれの参加枠も開発用のPCやMac、開発に必要なAIエージェントやハーネス、周辺機器等はご持参ください。</li>\n<li>会場ではWi-Fiネットワークと電源のみ提供します。</li>\n<li>事前に下記の関連ドキュメントに目を通しておくことを推奨します。<ul>\n<li><a href=\"https://sdk.sabera.glass/\" rel=\"nofollow\">Sabera App SDK</a></li>\n<li><a href=\"https://github.com/jig-SABERA/sabera-sdk\" rel=\"nofollow\">Sabera App SDK Samples</a></li>\n</ul>\n</li>\n</ul>\n<h4>参加枠 (デバイス貸与あり)</h4>\n<p>抽選制です。SABERA実機を1台貸与します。イベント終了時に返却が必要です。<br>\n※デバイスの調達状況に応じて人数が増減する可能性があります。</p>\n<h4>参加枠 (デバイス持ち込み)</h4>\n<p>先着順です。参加者自身でSABERA実機を持ち込み必要があります。現地での貸与はありません。</p>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">09:30</td>\n<td>開場</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">10:00-10:30</td>\n<td>イベント概要、ルール説明</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">10:30-15:00</td>\n<td>開発タイム</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">15:00-16:00</td>\n<td>プレゼンタイム</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">16:00-16:40</td>\n<td>体験会</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">16:40-17:00</td>\n<td>結果発表、クロージング</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">17:00-18:00</td>\n<td>懇親会</td>\n</tr>\n</tbody>\n</table>\n<p>※ 当日までにタイムテーブルが変更になる可能性があります。<br>\n※ 会場内は飲食可能です。昼食はご持参いただくか、会場ビル内の店舗をご利用ください。</p>\n<h2>審査員</h2>\n<h3>電電猫猫/ Naoki</h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1703281006667780096/MCgGyqll_400x400.jpg\" width=\"200\"></p>\n<p><a href=\"https://x.com/nya3_neko2\" rel=\"nofollow\">https://x.com/nya3_neko2</a></p>\n<p><a href=\"https://www.youtube.com/watch?v=io9HhOSoZFo\" rel=\"nofollow\">SABERAレビュー。約38gの軽さとかけ心地で選ぶ国産スマートグラス</a></p>\n<h3>SABERA 開発担当者</h3>\n<p>https://sabera.glass/</p>\n<h2>注意事項</h2>\n<p>会場内では運営スタッフによる写真や動画撮影が行われる予定です。<br>\n撮影された写真や動画はSABERA公式SNSアカウントや株式会社jig.jpの活動報告資料などで掲載される場合がありますので、あらかじめご了承ください。SNS等への顔出しがNGな方は、受付時にお申し出ください。<br>\nセクシュアルハラスメント・パワーハラスメント・ストーカー等の他人への迷惑行為を行うことは禁止します。<br>\nネットワークビジネス等、その対象を問わず販売、勧誘、あっせん等を行うこと。また、宗教活動または政治活動をすることは禁止します。<br>\nその他、イベントの趣旨・目的と逸脱した行為、イベント内容に積極的に参加されてないと見受けられる行為など、本来のイベント趣旨とは異なる行為があった場合、次回以降のイベント参加をお断りさせて頂きます。</p>",
+      "url": "https://vrtokyo.connpass.com/event/413668/",
+      "image_url": "https://media.connpass.com/thumbs/e7/6a/e76a42edfc13a5f31632d998a79e1f98.png",
+      "hash_tag": "saberadev",
+      "started_at": "2026-12-19T10:00:00+09:00",
+      "ended_at": "2026-12-19T18:00:00+09:00",
+      "published_at": "2026-11-19T20:30:30+09:00",
+      "limit": 30,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 2049,
+        "subdomain": "vrtokyo",
+        "title": "xR Tech Tokyo",
+        "url": "https://vrtokyo.connpass.com/"
+      },
+      "address": "東京都千代田区紀尾井町１−２ 東京ガーデンテラス 18F",
+      "place": "LINEヤフー株式会社 紀尾井町オフィス 18F",
+      "lat": "35.679992600000",
+      "lon": "139.737936300000",
+      "owner_id": 13779,
+      "owner_nickname": "ikkou",
+      "owner_display_name": "ikkou",
+      "accepted": 23,
+      "waiting": 0,
+      "updated_at": "2026-12-13T13:12:48+09:00"
     },
     {
       "id": 411740,
