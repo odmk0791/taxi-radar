@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T00:16:44.292371+09:00",
+  "fetched_at": "2026-12-20T04:27:00.416134+09:00",
   "date": "20261220",
   "count": 12,
   "events": [
@@ -159,6 +159,37 @@
       "updated_at": "2026-12-09T18:07:09+09:00"
     },
     {
+      "id": 414144,
+      "title": "【AI駆動開発】AIDDもくもく会（東京） #9 〜AI駆動開発で作業・相談・知見共有〜",
+      "catch": "AI駆動ツールで作業・相談・知見共有（オフライン）",
+      "description": "<h3><strong>会場は前回（#8）と同じ、御茶ノ水（燈株式会社）です。#7 までの紀尾井町とは別の会場です</strong></h3>\n<p><strong>最寄駅</strong></p>\n<ul>\n<li>東京メトロ千代田線「新御茶ノ水駅」直結（B2出口から徒歩約1分）</li>\n<li>JR中央線・総武線「御茶ノ水駅」聖橋口から徒歩1分</li>\n</ul>\n<h3>地図</h3>\n<p><a href=\"https://maps.app.goo.gl/iE3Ddi9GbcZtH9S16\" rel=\"nofollow\">https://maps.app.goo.gl/iE3Ddi9GbcZtH9S16</a></p>\n<h3><span style=\"color:red;\">入館後は運営への断り無しに指示のあるエリア以外へ立ち入ることはおやめください</span></h3>\n<h2>🪑 今回は試験的に席は運営が決めます</h2>\n<p>前回（#8）のアンケートで「誰かと座るルールがあってもよい」という声をいただいたので、今回は試験的に運営が席を決めます。</p>\n<ul>\n<li>受付で、数字のカードとアルファベットのカードを1枚ずつお渡しします</li>\n<li>前半（もくもくタイム①）は数字のテーブル、後半（もくもくタイム②）はアルファベットのテーブルに座ります</li>\n<li>空いている席を自分で探す必要はありません。ひとりで参加する方も、カードのテーブルへ向かうだけです</li>\n<li>1テーブル4人ほどです</li>\n</ul>\n<hr>\n<h2>イベント概要</h2>\n<p>AI駆動開発（AIDD）をテーマにした、オフラインのもくもく会です。</p>\n<p>講義形式ではなく、参加者それぞれが手を動かして作業する会です。</p>\n<p>当日は、次のことをします。</p>\n<ul>\n<li>各々が持ち寄った課題に、AIツールを使って取り組む（もくもく作業）</li>\n<li>実践で得た知見やプロンプトを<strong>対面で</strong>共有する</li>\n<li>作業で詰まった点を、その場で質問・相談する</li>\n</ul>\n<p>「AIツールを試してみた感想」「うまくいったプロンプト」「困ったこと」を、テーブルや LT で共有します。</p>\n<hr>\n<h2>🎯 このイベントの特徴</h2>\n<ul>\n<li><strong>実践ベースの情報共有</strong>: 「実際にやってみた」工夫・プロンプト・成果物を共有します</li>\n<li><strong>もくもく + 相談</strong>: 作業の時間と、相談・共有の時間を分けています</li>\n<li><strong>レベルは不問</strong>: 初心者から上級者まで参加できます（ツール・経験は問いません）</li>\n<li><strong>席は運営が決めます</strong>: 受付でお渡しするカードで、前半と後半のテーブルが決まります（自分で席を探す必要はありません）</li>\n</ul>\n<hr>\n<h2>開催概要</h2>\n<ul>\n<li><strong>日時</strong>: 2026年12月20日（日） 13:00 - 17:15</li>\n<li><strong>場所</strong>: 燈株式会社（御茶ノ水ソラシティ21階）</li>\n<li>〒101-0062 東京都千代田区神田駿河台四丁目6番地 御茶ノ水ソラシティ21階</li>\n<li><strong>参加費</strong>: 無料</li>\n<li><strong>定員</strong>: 60名（先着順）</li>\n<li><strong>参加資格</strong>: AIツールを使って作業・開発をしたい方（ツールの種類・習熟度は問いません）</li>\n<li><strong>持ち物</strong>: AI開発ができるPC環境、電源アダプタ</li>\n</ul>\n<hr>\n<h2>オフライン開催の特徴</h2>\n<ul>\n<li><strong>対面での相談</strong>: 困ったときにその場で隣の人や運営に相談できます</li>\n<li><strong>リアルタイム共有</strong>: 画面を見せ合いながらのディスカッションが可能</li>\n<li><strong>ネットワーキング</strong>: 他社・他部署のエンジニアとの交流機会</li>\n</ul>\n<hr>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時間</th>\n<th style=\"text-align: left;\">内容</th>\n<th style=\"text-align: left;\">詳細</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">12:45 - 13:10</td>\n<td style=\"text-align: left;\"><strong>受付</strong></td>\n<td style=\"text-align: left;\">13:00 のオープニング開始後も、13:10 まで受付します。<br>受付で、数字のカードとアルファベットのカードを1枚ずつ、名札と一緒にお渡しします（来た順にお渡しします）。<br>前半は数字のテーブル、後半はアルファベットのテーブルに座ります。<br>名札には、呼んでほしい名前を書いてください。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">13:00 - 13:15</td>\n<td style=\"text-align: left;\"><strong>オープニング &amp; 自己紹介</strong></td>\n<td style=\"text-align: left;\">趣旨説明、参加者同士の自己紹介。<br>「今日やること &amp; 使うAIツール」を共有。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">13:15 - 14:45</td>\n<td style=\"text-align: left;\"><strong>もくもくタイム①</strong></td>\n<td style=\"text-align: left;\">集中作業時間（90分）<br>各自の課題に取り組みます。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">14:45 - 15:15</td>\n<td style=\"text-align: left;\"><strong>ディスカッション・休憩</strong></td>\n<td style=\"text-align: left;\">お悩み相談・知見共有（30分）<br>作業で詰まっている点や、他の人に聞いてみたいことを相談。<br>フリートーク。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">15:15 - 16:30</td>\n<td style=\"text-align: left;\"><strong>もくもくタイム②</strong></td>\n<td style=\"text-align: left;\">はじめに席替えをします。アルファベットのカードのテーブルへ移動してください。<br>集中作業時間（席替えを含めて75分）<br>前半の相談を踏まえて作業再開、または追い込み。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">16:30 - 17:15</td>\n<td style=\"text-align: left;\"><strong>AIDD LT会 &amp; クロージング</strong></td>\n<td style=\"text-align: left;\">はじめに、各テーブルで取り組んだ作業内容を、1テーブル1分ほどで共有します。<br>そのあと、希望者による3分LT（Lightning Talk）や、試してみたこと・困ったことの共有。<br>聞くだけの参加もできます。</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2>こんな方におすすめ</h2>\n<ul>\n<li>ChatGPT / Claude / Gemini などのAIツールを使った開発に興味がある方</li>\n<li>GitHub Copilot / Cursor などのコーディング支援ツールを試してみたい方</li>\n<li>AIツールを使っているけど、もっと活用したい方</li>\n<li>AIツールを使った開発の進め方を、対面で話したい方</li>\n<li>もくもくと作業しながら、他の参加者との交流も楽しみたい方</li>\n<li>他社・他部署のエンジニアとネットワーキングしたい方</li>\n</ul>\n<hr>\n<h2>推奨ツール（例）</h2>\n<p>以下のようなツールを使用した開発を想定していますが、これ以外のツールでも問題ありません。</p>\n<ul>\n<li><strong>対話型AI</strong>: ChatGPT / Claude / Gemini など</li>\n<li><strong>コーディング支援</strong>: GitHub Copilot / Cursor / Claude Code / Codex など</li>\n<li><strong>コード生成</strong>: v0.dev / Bolt.new / Replit Agent など</li>\n<li><strong>その他</strong>: 画像生成AI、ドキュメント作成AI など</li>\n</ul>\n<hr>\n<h2>参加ルール</h2>\n<ul>\n<li><strong>必ずAIツールを使用すること</strong>（種類は問いません）</li>\n<li>作業内容は自由。自分のペースで進めてOK</li>\n<li>作業中に困ったときは、周りの人や運営に声をかけてください</li>\n<li>もくもく中の進捗は、X でハッシュタグ <code>#aidd_mokumoku</code> を付けた投稿も歓迎です（任意）。他の参加者の作業が見えるようになります</li>\n<li>未完成のものや、うまくいかなかった試行の共有も歓迎します</li>\n<li>他の参加者の集中を妨げないよう配慮をお願いします</li>\n<li>「今ごろそれやってるの？」などのネガティブな言葉はNG。改善案や代替案を添えて伝えてください</li>\n</ul>\n<hr>\n<h2>参加にあたって</h2>\n<p>お申し込み後、イベントページの「参加者への情報」に、次の案内と URL が表示されます。</p>\n<ol>\n<li><strong>事前アンケート（Google フォーム）</strong>: 開催前日までに回答をお願いします。ニックネーム、当日の作業テーマ、使う予定のAIツールなどをお聞きします。回答は参加者に共有し、当日の自己紹介で使います</li>\n<li><strong>作業報告ボード（Canva）</strong>: 当日、やること・やったことを書くボードです。過去回の参加者の報告も見られます</li>\n<li><strong>Discord サーバー「AIDDもくもく会」</strong>: オフライン参加者限定の招待制で、参加は任意です。運営からの連絡と、終了後の交流に使います。すでに参加している方は、再度の参加は不要です。招待リンクは、SNS などへの掲載や他の方への共有をお控えください</li>\n</ol>\n<hr>\n<h2>会場アクセス</h2>\n<p><strong>燈株式会社（御茶ノ水ソラシティ21階）</strong></p>\n<p>〒101-0062 東京都千代田区神田駿河台四丁目6番地 御茶ノ水ソラシティ21階</p>\n<p><strong>最寄駅</strong>\n- 東京メトロ千代田線「新御茶ノ水駅」直結（B2出口から徒歩約1分）\n- JR中央線・総武線「御茶ノ水駅」聖橋口から徒歩1分</p>\n<h3>地図</h3>\n<p><a href=\"https://www.google.com/maps?cid=14542924879517563420\" rel=\"nofollow\">https://www.google.com/maps?cid=14542924879517563420</a></p>\n<p><strong>入館方法</strong>\n- 詳細は参加者の方に別途ご案内いたします</p>\n<hr>\n<h2>注意事項</h2>\n<ul>\n<li>会場の電源・Wi-Fiは利用可能です</li>\n<li>作業中の画面共有・写真撮影は任意です（見せたい方のみ）</li>\n<li>イベント中の写真撮影・SNS投稿については、参加者のプライバシーに配慮してください</li>\n<li>体調不良時は参加をお控えください</li>\n<li>定員に達し次第、申込を締め切らせていただきます</li>\n</ul>\n<hr>\n<h2>お問い合わせ</h2>\n<p>connpass のメッセージ機能、またはイベントページのコメント欄からお問い合わせください。</p>\n<hr>\n<h3>主催者情報</h3>\n<p>主催：<a href=\"https://www.ai-driven.dev/\" rel=\"nofollow\">AI駆動開発勉強会</a><br>\n会場協力：<a href=\"https://akariinc.co.jp/\" rel=\"nofollow\">燈株式会社</a><br>\n協力：<a href=\"https://www.ai-driven.dev/ai%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%82%B7%E3%82%A2%E3%83%A0/\" rel=\"nofollow\">AI駆動開発コンソーシアム</a>、<a href=\"https://gais.jp/\" rel=\"nofollow\">一般社団法人 生成ＡＩ協会（GAIS）</a>、ULSコンサルティング株式会社、株式会社ログラス、クラスメソッド株式会社、KDDIアジャイル開発センター株式会社<br>\n後援：さくらインターネット株式会社、株式会社ラック、Autify, Inc.、</p>",
+      "url": "https://aid.connpass.com/event/414144/",
+      "image_url": "https://media.connpass.com/thumbs/98/eb/98eba6beeae79aedb8565f6fef5e0798.png",
+      "hash_tag": "aidd_mokumoku",
+      "started_at": "2026-12-20T13:00:00+09:00",
+      "ended_at": "2026-12-20T17:30:00+09:00",
+      "published_at": "2026-11-24T16:15:20+09:00",
+      "limit": 80,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 14543,
+        "subdomain": "aid",
+        "title": "AI駆動開発(AI-Driven Development)",
+        "url": "https://aid.connpass.com/"
+      },
+      "address": "東京都千代田区神田駿河台４丁目６ 御茶ノ水ソラシティ21階",
+      "place": "燈株式会社",
+      "lat": "35.698783900000",
+      "lon": "139.766785300000",
+      "owner_id": 916825,
+      "owner_nickname": "sunagaku",
+      "owner_display_name": "sunagaku",
+      "accepted": 73,
+      "waiting": 0,
+      "updated_at": "2026-12-19T14:15:34+09:00"
+    },
+    {
       "id": 415001,
       "title": "もくもく＆LT会＠中野 #14",
       "catch": "",
@@ -252,37 +283,6 @@
       "updated_at": "2026-12-17T14:17:38+09:00"
     },
     {
-      "id": 414144,
-      "title": "【AI駆動開発】AIDDもくもく会（東京） #9 〜AI駆動開発で作業・相談・知見共有〜",
-      "catch": "AI駆動ツールで作業・相談・知見共有（オフライン）",
-      "description": "<h3><strong>会場は前回（#8）と同じ、御茶ノ水（燈株式会社）です。#7 までの紀尾井町とは別の会場です</strong></h3>\n<p><strong>最寄駅</strong></p>\n<ul>\n<li>東京メトロ千代田線「新御茶ノ水駅」直結（B2出口から徒歩約1分）</li>\n<li>JR中央線・総武線「御茶ノ水駅」聖橋口から徒歩1分</li>\n</ul>\n<h3>地図</h3>\n<p><a href=\"https://maps.app.goo.gl/iE3Ddi9GbcZtH9S16\" rel=\"nofollow\">https://maps.app.goo.gl/iE3Ddi9GbcZtH9S16</a></p>\n<h3><span style=\"color:red;\">入館後は運営への断り無しに指示のあるエリア以外へ立ち入ることはおやめください</span></h3>\n<h2>🪑 今回は試験的に席は運営が決めます</h2>\n<p>前回（#8）のアンケートで「誰かと座るルールがあってもよい」という声をいただいたので、今回は試験的に運営が席を決めます。</p>\n<ul>\n<li>受付で、数字のカードとアルファベットのカードを1枚ずつお渡しします</li>\n<li>前半（もくもくタイム①）は数字のテーブル、後半（もくもくタイム②）はアルファベットのテーブルに座ります</li>\n<li>空いている席を自分で探す必要はありません。ひとりで参加する方も、カードのテーブルへ向かうだけです</li>\n<li>1テーブル4人ほどです</li>\n</ul>\n<hr>\n<h2>イベント概要</h2>\n<p>AI駆動開発（AIDD）をテーマにした、オフラインのもくもく会です。</p>\n<p>講義形式ではなく、参加者それぞれが手を動かして作業する会です。</p>\n<p>当日は、次のことをします。</p>\n<ul>\n<li>各々が持ち寄った課題に、AIツールを使って取り組む（もくもく作業）</li>\n<li>実践で得た知見やプロンプトを<strong>対面で</strong>共有する</li>\n<li>作業で詰まった点を、その場で質問・相談する</li>\n</ul>\n<p>「AIツールを試してみた感想」「うまくいったプロンプト」「困ったこと」を、テーブルや LT で共有します。</p>\n<hr>\n<h2>🎯 このイベントの特徴</h2>\n<ul>\n<li><strong>実践ベースの情報共有</strong>: 「実際にやってみた」工夫・プロンプト・成果物を共有します</li>\n<li><strong>もくもく + 相談</strong>: 作業の時間と、相談・共有の時間を分けています</li>\n<li><strong>レベルは不問</strong>: 初心者から上級者まで参加できます（ツール・経験は問いません）</li>\n<li><strong>席は運営が決めます</strong>: 受付でお渡しするカードで、前半と後半のテーブルが決まります（自分で席を探す必要はありません）</li>\n</ul>\n<hr>\n<h2>開催概要</h2>\n<ul>\n<li><strong>日時</strong>: 2026年12月20日（日） 13:00 - 17:15</li>\n<li><strong>場所</strong>: 燈株式会社（御茶ノ水ソラシティ21階）</li>\n<li>〒101-0062 東京都千代田区神田駿河台四丁目6番地 御茶ノ水ソラシティ21階</li>\n<li><strong>参加費</strong>: 無料</li>\n<li><strong>定員</strong>: 60名（先着順）</li>\n<li><strong>参加資格</strong>: AIツールを使って作業・開発をしたい方（ツールの種類・習熟度は問いません）</li>\n<li><strong>持ち物</strong>: AI開発ができるPC環境、電源アダプタ</li>\n</ul>\n<hr>\n<h2>オフライン開催の特徴</h2>\n<ul>\n<li><strong>対面での相談</strong>: 困ったときにその場で隣の人や運営に相談できます</li>\n<li><strong>リアルタイム共有</strong>: 画面を見せ合いながらのディスカッションが可能</li>\n<li><strong>ネットワーキング</strong>: 他社・他部署のエンジニアとの交流機会</li>\n</ul>\n<hr>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">時間</th>\n<th style=\"text-align: left;\">内容</th>\n<th style=\"text-align: left;\">詳細</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">12:45 - 13:10</td>\n<td style=\"text-align: left;\"><strong>受付</strong></td>\n<td style=\"text-align: left;\">13:00 のオープニング開始後も、13:10 まで受付します。<br>受付で、数字のカードとアルファベットのカードを1枚ずつ、名札と一緒にお渡しします（来た順にお渡しします）。<br>前半は数字のテーブル、後半はアルファベットのテーブルに座ります。<br>名札には、呼んでほしい名前を書いてください。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">13:00 - 13:15</td>\n<td style=\"text-align: left;\"><strong>オープニング &amp; 自己紹介</strong></td>\n<td style=\"text-align: left;\">趣旨説明、参加者同士の自己紹介。<br>「今日やること &amp; 使うAIツール」を共有。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">13:15 - 14:45</td>\n<td style=\"text-align: left;\"><strong>もくもくタイム①</strong></td>\n<td style=\"text-align: left;\">集中作業時間（90分）<br>各自の課題に取り組みます。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">14:45 - 15:15</td>\n<td style=\"text-align: left;\"><strong>ディスカッション・休憩</strong></td>\n<td style=\"text-align: left;\">お悩み相談・知見共有（30分）<br>作業で詰まっている点や、他の人に聞いてみたいことを相談。<br>フリートーク。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">15:15 - 16:30</td>\n<td style=\"text-align: left;\"><strong>もくもくタイム②</strong></td>\n<td style=\"text-align: left;\">はじめに席替えをします。アルファベットのカードのテーブルへ移動してください。<br>集中作業時間（席替えを含めて75分）<br>前半の相談を踏まえて作業再開、または追い込み。</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">16:30 - 17:15</td>\n<td style=\"text-align: left;\"><strong>AIDD LT会 &amp; クロージング</strong></td>\n<td style=\"text-align: left;\">はじめに、各テーブルで取り組んだ作業内容を、1テーブル1分ほどで共有します。<br>そのあと、希望者による3分LT（Lightning Talk）や、試してみたこと・困ったことの共有。<br>聞くだけの参加もできます。</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2>こんな方におすすめ</h2>\n<ul>\n<li>ChatGPT / Claude / Gemini などのAIツールを使った開発に興味がある方</li>\n<li>GitHub Copilot / Cursor などのコーディング支援ツールを試してみたい方</li>\n<li>AIツールを使っているけど、もっと活用したい方</li>\n<li>AIツールを使った開発の進め方を、対面で話したい方</li>\n<li>もくもくと作業しながら、他の参加者との交流も楽しみたい方</li>\n<li>他社・他部署のエンジニアとネットワーキングしたい方</li>\n</ul>\n<hr>\n<h2>推奨ツール（例）</h2>\n<p>以下のようなツールを使用した開発を想定していますが、これ以外のツールでも問題ありません。</p>\n<ul>\n<li><strong>対話型AI</strong>: ChatGPT / Claude / Gemini など</li>\n<li><strong>コーディング支援</strong>: GitHub Copilot / Cursor / Claude Code / Codex など</li>\n<li><strong>コード生成</strong>: v0.dev / Bolt.new / Replit Agent など</li>\n<li><strong>その他</strong>: 画像生成AI、ドキュメント作成AI など</li>\n</ul>\n<hr>\n<h2>参加ルール</h2>\n<ul>\n<li><strong>必ずAIツールを使用すること</strong>（種類は問いません）</li>\n<li>作業内容は自由。自分のペースで進めてOK</li>\n<li>作業中に困ったときは、周りの人や運営に声をかけてください</li>\n<li>もくもく中の進捗は、X でハッシュタグ <code>#aidd_mokumoku</code> を付けた投稿も歓迎です（任意）。他の参加者の作業が見えるようになります</li>\n<li>未完成のものや、うまくいかなかった試行の共有も歓迎します</li>\n<li>他の参加者の集中を妨げないよう配慮をお願いします</li>\n<li>「今ごろそれやってるの？」などのネガティブな言葉はNG。改善案や代替案を添えて伝えてください</li>\n</ul>\n<hr>\n<h2>参加にあたって</h2>\n<p>お申し込み後、イベントページの「参加者への情報」に、次の案内と URL が表示されます。</p>\n<ol>\n<li><strong>事前アンケート（Google フォーム）</strong>: 開催前日までに回答をお願いします。ニックネーム、当日の作業テーマ、使う予定のAIツールなどをお聞きします。回答は参加者に共有し、当日の自己紹介で使います</li>\n<li><strong>作業報告ボード（Canva）</strong>: 当日、やること・やったことを書くボードです。過去回の参加者の報告も見られます</li>\n<li><strong>Discord サーバー「AIDDもくもく会」</strong>: オフライン参加者限定の招待制で、参加は任意です。運営からの連絡と、終了後の交流に使います。すでに参加している方は、再度の参加は不要です。招待リンクは、SNS などへの掲載や他の方への共有をお控えください</li>\n</ol>\n<hr>\n<h2>会場アクセス</h2>\n<p><strong>燈株式会社（御茶ノ水ソラシティ21階）</strong></p>\n<p>〒101-0062 東京都千代田区神田駿河台四丁目6番地 御茶ノ水ソラシティ21階</p>\n<p><strong>最寄駅</strong>\n- 東京メトロ千代田線「新御茶ノ水駅」直結（B2出口から徒歩約1分）\n- JR中央線・総武線「御茶ノ水駅」聖橋口から徒歩1分</p>\n<h3>地図</h3>\n<p><a href=\"https://www.google.com/maps?cid=14542924879517563420\" rel=\"nofollow\">https://www.google.com/maps?cid=14542924879517563420</a></p>\n<p><strong>入館方法</strong>\n- 詳細は参加者の方に別途ご案内いたします</p>\n<hr>\n<h2>注意事項</h2>\n<ul>\n<li>会場の電源・Wi-Fiは利用可能です</li>\n<li>作業中の画面共有・写真撮影は任意です（見せたい方のみ）</li>\n<li>イベント中の写真撮影・SNS投稿については、参加者のプライバシーに配慮してください</li>\n<li>体調不良時は参加をお控えください</li>\n<li>定員に達し次第、申込を締め切らせていただきます</li>\n</ul>\n<hr>\n<h2>お問い合わせ</h2>\n<p>connpass のメッセージ機能、またはイベントページのコメント欄からお問い合わせください。</p>\n<hr>\n<h3>主催者情報</h3>\n<p>主催：<a href=\"https://www.ai-driven.dev/\" rel=\"nofollow\">AI駆動開発勉強会</a><br>\n会場協力：<a href=\"https://akariinc.co.jp/\" rel=\"nofollow\">燈株式会社</a><br>\n協力：<a href=\"https://www.ai-driven.dev/ai%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%82%B7%E3%82%A2%E3%83%A0/\" rel=\"nofollow\">AI駆動開発コンソーシアム</a>、<a href=\"https://gais.jp/\" rel=\"nofollow\">一般社団法人 生成ＡＩ協会（GAIS）</a>、ULSコンサルティング株式会社、株式会社ログラス、クラスメソッド株式会社、KDDIアジャイル開発センター株式会社<br>\n後援：さくらインターネット株式会社、株式会社ラック、Autify, Inc.、</p>",
-      "url": "https://aid.connpass.com/event/414144/",
-      "image_url": "https://media.connpass.com/thumbs/98/eb/98eba6beeae79aedb8565f6fef5e0798.png",
-      "hash_tag": "aidd_mokumoku",
-      "started_at": "2026-12-20T13:00:00+09:00",
-      "ended_at": "2026-12-20T17:30:00+09:00",
-      "published_at": "2026-11-24T16:15:20+09:00",
-      "limit": 80,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 14543,
-        "subdomain": "aid",
-        "title": "AI駆動開発(AI-Driven Development)",
-        "url": "https://aid.connpass.com/"
-      },
-      "address": "東京都千代田区神田駿河台４丁目６ 御茶ノ水ソラシティ21階",
-      "place": "燈株式会社",
-      "lat": "35.698783900000",
-      "lon": "139.766785300000",
-      "owner_id": 916825,
-      "owner_nickname": "sunagaku",
-      "owner_display_name": "sunagaku",
-      "accepted": 73,
-      "waiting": 0,
-      "updated_at": "2026-12-19T14:15:34+09:00"
-    },
-    {
       "id": 413497,
       "title": "第13回 半蔵門インディゲームもくもく会 | 協賛：株式会社ボーンデジタル",
       "catch": "参加費無料！みんなでもくもくゲーム開発しよう！",
@@ -309,8 +309,8 @@
       "owner_id": 123017,
       "owner_nickname": "iwski",
       "owner_display_name": "岩崎",
-      "accepted": 29,
-      "waiting": 0,
+      "accepted": 30,
+      "waiting": 1,
       "updated_at": "2026-12-17T19:17:18+09:00"
     },
     {
