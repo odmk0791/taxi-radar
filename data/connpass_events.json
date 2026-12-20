@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T03:09:33.310124+09:00",
+  "fetched_at": "2026-12-21T07:01:53.481214+09:00",
   "date": "20261221",
   "count": 11,
   "events": [
@@ -283,37 +283,6 @@
       "updated_at": "2026-12-15T01:01:25+09:00"
     },
     {
-      "id": 415633,
-      "title": "Microsoft Data Analytics Day(Online) 勉強会 2026/12",
-      "catch": "Microsoft Data Platform Community",
-      "description": "<h1><strong><font color=\"red\"> Microsoft Teamsの参加URLは当Connpassイベントページの<font color=\"dodgerblue\">[参加者への情報]</font>欄に記載しています。参加者と発表者のみに公開されるため、必ずConnpassイベント参加をお願いします。</font></strong></h1>\n<h1><strong>コミュニティ情報</strong></h1>\n<h1><strong>Japan Microsoft Data Platform User Group</strong></h1>\n<hr>\n<p><a href=\"https://sqlserver.connpass.com/\" rel=\"nofollow\">Japan Microsoft Data Platform User Group</a>は、SQL Server、Microsoft Fabric、Azure Data Platformに関する技術情報をテーマにした勉強会を開催しているコミュニティです。</p>\n<p><a href=\"https://qiita.com/yangjiayi/items/d74a576cd33bdc510392\" rel=\"nofollow\">コミュニティ名称変更のアナウンス(Qiita)</a></p>\n<h2><strong>Japan Microsoft Data Platform User Group Slack</strong></h2>\n<hr>\n<p>最新のSQL Server情報を一括で確認できるほか、勉強会の情報も優先的にお知らせします。\n<br><a href=\"https://join.slack.com/t/jssug-sqlserver/shared_invite/zt-n5r5n88h-JZgmtyYEaPErE1PxX5xxhQ\" rel=\"nofollow\">Join Japan Microsoft Data Platform User Group Slack</a><br></p>\n<h2><strong>Twitter</strong></h2>\n<hr>\n<p>Twitterに、必ず#MDPJPを付けて、投稿をお願い致します。\n<br><a href=\"https://twitter.com/intent/tweet?hashtags=MDPJP\" rel=\"nofollow\">ワンクリックで投稿</a><br></p>\n<h1><strong>Microsoft Data Analytics Day</strong></h1>\n<hr>\n<p>当イベントは、Microsoft Fabric 、Azure Databricks 、Microsoft Purview Data Governanceなどの Microsoft Data Analytics 製品を中心にデータ分析領域のテクノロジーについて学ぶ勉強会です。</p>\n<p>DWH、Big Dataの概念が登場して以降、昨今ではDXをキーワードにデータ分析はますます注目されるジャンルとなっています。</p>\n<p>そんな中、「データ分析基盤の構築プロジェクトが立ち上がった」、「分析のためのデータ処理ってどうすればいいの？」、「トレンドやベストプラクティスはあるの？」、「ツール、サービスをどう使ったらいいかわからない」など様々なお悩みをお持ちの方が多いかと思います。</p>\n<p>当イベントを通してビジネスに好影響を与えるためのデータ分析をどのように創り上げるか話し合い、みんなでスキルアップして課題を解決していきましょう。</p>\n<p>主なテーマ:</p>\n<ul>\n<li>最適なデータ基盤アーキテクチャの設計およびサービスの選定</li>\n<li>データ統合、分析処理や分析モデルの実装方法</li>\n<li>分析、AIなど、データ利活用システムの構築</li>\n</ul>\n<p>キーワード：</p>\n<p>データ管理、データウェアハウス、データマート、データレイク、ETL/ELT、</p>\n<p>データ分析、データ統合、BI（ビジネスインテリジェンス）、</p>\n<p>データサイエンス、ML、AI</p>\n<p><br><font color=\"red\">Microsoft社のコミュニティ運営側に、参加者の情報を提供するため、当イベントを申し込む際に、Connpassアンケートページに参加者の会社名とお名前のご入力をお願い致します。</font><br></p>\n<h2><strong>内容(タイムテーブル)</strong></h2>\n<table>\n<thead>\n<tr>\n<th>スケジュール<br>（QA、休憩等含む）</th>\n<th>セッション</th>\n<th>録画/SNSへのキャプチャ投稿</th>\n<th>スピーカー(敬称略)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>19:00</td>\n<td>オープニング</td>\n<td>-</td>\n<td><a href=\"https://connpass.com/user/zdh_nagata1640/\" rel=\"nofollow\">MVP Nagata</a></td>\n</tr>\n<tr>\n<td>20 min</td>\n<td>Azure Databricks Excel アドインを試してみた！</td>\n<td>OK</td>\n<td><a href=\"https://connpass.com/user/Enomoto-S/\" rel=\"nofollow\">Enomoto Satoshi</a></td>\n</tr>\n<tr>\n<td>20 min</td>\n<td>AI SearchのIndexedとRemoteの比較検証</td>\n<td>OK</td>\n<td><a href=\"https://connpass.com/user/katsuki_hyodo/\" rel=\"nofollow\">Hyodo Katsuki</a></td>\n</tr>\n<tr>\n<td>残り時間</td>\n<td>現在の OneLake Catalog でのメタデータ管理と展開・検出について</td>\n<td>OK</td>\n<td><a href=\"https://connpass.com/user/zdh_nagata1640/\" rel=\"nofollow\">MVP Nagata</a></td>\n</tr>\n<tr>\n<td>21:30</td>\n<td>クロージング</td>\n<td>-</td>\n<td><a href=\"https://connpass.com/user/zdh_nagata1640/\" rel=\"nofollow\">MVP Nagata</a></td>\n</tr>\n</tbody>\n</table>\n<p>以降残ってディスカッションOK</p>\n<p>※都合により変更する場合があります。あらかじめご了承ください。</p>\n<h2><strong>会場</strong></h2>\n<hr>\n<p>Teams オンライン開催\n※参加状況により変更する場合があります。あらかじめご了承ください。</p>\n<h1><strong>ご相談窓口</strong></h1>\n<hr>\n<p>Microsoft Analytics Day 勉強会は登壇のご希望や参加者からの取り扱い希望トピックに対応し、今後のイベントの改善を図っています。\n「この製品の～が知りたい」、「～を10分程度で登壇してみたい」など、ぜひご要望をご記載ください</p>\n<p><a href=\"https://twitter.com/ryomaru0825\" rel=\"nofollow\">イベント主催者連絡先：永田@X.com</a></p>",
-      "url": "https://sqlserver.connpass.com/event/415633/",
-      "image_url": "https://media.connpass.com/thumbs/8b/89/8b894bdb6cf78259680f26c4ec4b3986.png",
-      "hash_tag": "MDPJP",
-      "started_at": "2026-12-21T19:00:00+09:00",
-      "ended_at": "2026-12-21T21:00:00+09:00",
-      "published_at": "2026-11-30T19:00:00+09:00",
-      "limit": 200,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 4845,
-        "subdomain": "sqlserver",
-        "title": "MDPJP (Japan Microsoft Data Platform User Group)",
-        "url": "https://sqlserver.connpass.com/"
-      },
-      "address": "",
-      "place": "Teams Online Meeting",
-      "lat": "35.626610400000",
-      "lon": "139.740987400000",
-      "owner_id": 132797,
-      "owner_nickname": "yangjiayi",
-      "owner_display_name": "Jiayi Yang",
-      "accepted": 13,
-      "waiting": 0,
-      "updated_at": "2026-12-20T13:49:15+09:00"
-    },
-    {
       "id": 413786,
       "title": "忘年会だよ！Swift愛好会 vol.102 / Kotlin愛好会 vol.67 合同会",
       "catch": "もう少しで2026年が終わる…だと！今年最後の愛好会だよ！",
@@ -343,6 +312,37 @@
       "accepted": 63,
       "waiting": 0,
       "updated_at": "2026-12-20T00:35:07+09:00"
+    },
+    {
+      "id": 415633,
+      "title": "Microsoft Data Analytics Day(Online) 勉強会 2026/12",
+      "catch": "Microsoft Data Platform Community",
+      "description": "<h1><strong><font color=\"red\"> Microsoft Teamsの参加URLは当Connpassイベントページの<font color=\"dodgerblue\">[参加者への情報]</font>欄に記載しています。参加者と発表者のみに公開されるため、必ずConnpassイベント参加をお願いします。</font></strong></h1>\n<h1><strong>コミュニティ情報</strong></h1>\n<h1><strong>Japan Microsoft Data Platform User Group</strong></h1>\n<hr>\n<p><a href=\"https://sqlserver.connpass.com/\" rel=\"nofollow\">Japan Microsoft Data Platform User Group</a>は、SQL Server、Microsoft Fabric、Azure Data Platformに関する技術情報をテーマにした勉強会を開催しているコミュニティです。</p>\n<p><a href=\"https://qiita.com/yangjiayi/items/d74a576cd33bdc510392\" rel=\"nofollow\">コミュニティ名称変更のアナウンス(Qiita)</a></p>\n<h2><strong>Japan Microsoft Data Platform User Group Slack</strong></h2>\n<hr>\n<p>最新のSQL Server情報を一括で確認できるほか、勉強会の情報も優先的にお知らせします。\n<br><a href=\"https://join.slack.com/t/jssug-sqlserver/shared_invite/zt-n5r5n88h-JZgmtyYEaPErE1PxX5xxhQ\" rel=\"nofollow\">Join Japan Microsoft Data Platform User Group Slack</a><br></p>\n<h2><strong>Twitter</strong></h2>\n<hr>\n<p>Twitterに、必ず#MDPJPを付けて、投稿をお願い致します。\n<br><a href=\"https://twitter.com/intent/tweet?hashtags=MDPJP\" rel=\"nofollow\">ワンクリックで投稿</a><br></p>\n<h1><strong>Microsoft Data Analytics Day</strong></h1>\n<hr>\n<p>当イベントは、Microsoft Fabric 、Azure Databricks 、Microsoft Purview Data Governanceなどの Microsoft Data Analytics 製品を中心にデータ分析領域のテクノロジーについて学ぶ勉強会です。</p>\n<p>DWH、Big Dataの概念が登場して以降、昨今ではDXをキーワードにデータ分析はますます注目されるジャンルとなっています。</p>\n<p>そんな中、「データ分析基盤の構築プロジェクトが立ち上がった」、「分析のためのデータ処理ってどうすればいいの？」、「トレンドやベストプラクティスはあるの？」、「ツール、サービスをどう使ったらいいかわからない」など様々なお悩みをお持ちの方が多いかと思います。</p>\n<p>当イベントを通してビジネスに好影響を与えるためのデータ分析をどのように創り上げるか話し合い、みんなでスキルアップして課題を解決していきましょう。</p>\n<p>主なテーマ:</p>\n<ul>\n<li>最適なデータ基盤アーキテクチャの設計およびサービスの選定</li>\n<li>データ統合、分析処理や分析モデルの実装方法</li>\n<li>分析、AIなど、データ利活用システムの構築</li>\n</ul>\n<p>キーワード：</p>\n<p>データ管理、データウェアハウス、データマート、データレイク、ETL/ELT、</p>\n<p>データ分析、データ統合、BI（ビジネスインテリジェンス）、</p>\n<p>データサイエンス、ML、AI</p>\n<p><br><font color=\"red\">Microsoft社のコミュニティ運営側に、参加者の情報を提供するため、当イベントを申し込む際に、Connpassアンケートページに参加者の会社名とお名前のご入力をお願い致します。</font><br></p>\n<h2><strong>内容(タイムテーブル)</strong></h2>\n<table>\n<thead>\n<tr>\n<th>スケジュール<br>（QA、休憩等含む）</th>\n<th>セッション</th>\n<th>録画/SNSへのキャプチャ投稿</th>\n<th>スピーカー(敬称略)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>19:00</td>\n<td>オープニング</td>\n<td>-</td>\n<td><a href=\"https://connpass.com/user/zdh_nagata1640/\" rel=\"nofollow\">MVP Nagata</a></td>\n</tr>\n<tr>\n<td>20 min</td>\n<td>Azure Databricks Excel アドインを試してみた！</td>\n<td>OK</td>\n<td><a href=\"https://connpass.com/user/Enomoto-S/\" rel=\"nofollow\">Enomoto Satoshi</a></td>\n</tr>\n<tr>\n<td>20 min</td>\n<td>AI SearchのIndexedとRemoteの比較検証</td>\n<td>OK</td>\n<td><a href=\"https://connpass.com/user/katsuki_hyodo/\" rel=\"nofollow\">Hyodo Katsuki</a></td>\n</tr>\n<tr>\n<td>残り時間</td>\n<td>現在の OneLake Catalog でのメタデータ管理と展開・検出について</td>\n<td>OK</td>\n<td><a href=\"https://connpass.com/user/zdh_nagata1640/\" rel=\"nofollow\">MVP Nagata</a></td>\n</tr>\n<tr>\n<td>21:30</td>\n<td>クロージング</td>\n<td>-</td>\n<td><a href=\"https://connpass.com/user/zdh_nagata1640/\" rel=\"nofollow\">MVP Nagata</a></td>\n</tr>\n</tbody>\n</table>\n<p>以降残ってディスカッションOK</p>\n<p>※都合により変更する場合があります。あらかじめご了承ください。</p>\n<h2><strong>会場</strong></h2>\n<hr>\n<p>Teams オンライン開催\n※参加状況により変更する場合があります。あらかじめご了承ください。</p>\n<h1><strong>ご相談窓口</strong></h1>\n<hr>\n<p>Microsoft Analytics Day 勉強会は登壇のご希望や参加者からの取り扱い希望トピックに対応し、今後のイベントの改善を図っています。\n「この製品の～が知りたい」、「～を10分程度で登壇してみたい」など、ぜひご要望をご記載ください</p>\n<p><a href=\"https://twitter.com/ryomaru0825\" rel=\"nofollow\">イベント主催者連絡先：永田@X.com</a></p>",
+      "url": "https://sqlserver.connpass.com/event/415633/",
+      "image_url": "https://media.connpass.com/thumbs/8b/89/8b894bdb6cf78259680f26c4ec4b3986.png",
+      "hash_tag": "MDPJP",
+      "started_at": "2026-12-21T19:00:00+09:00",
+      "ended_at": "2026-12-21T21:00:00+09:00",
+      "published_at": "2026-11-30T19:00:00+09:00",
+      "limit": 200,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 4845,
+        "subdomain": "sqlserver",
+        "title": "MDPJP (Japan Microsoft Data Platform User Group)",
+        "url": "https://sqlserver.connpass.com/"
+      },
+      "address": "",
+      "place": "Teams Online Meeting",
+      "lat": "35.626610400000",
+      "lon": "139.740987400000",
+      "owner_id": 132797,
+      "owner_nickname": "yangjiayi",
+      "owner_display_name": "Jiayi Yang",
+      "accepted": 14,
+      "waiting": 0,
+      "updated_at": "2026-12-20T13:49:15+09:00"
     }
   ]
 }
