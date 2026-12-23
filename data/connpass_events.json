@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T06:45:56.267229+09:00",
+  "fetched_at": "2026-12-23T10:53:57.405430+09:00",
   "date": "20261223",
   "count": 18,
   "events": [
@@ -61,7 +61,7 @@
       "owner_id": 852824,
       "owner_nickname": "d-plus",
       "owner_display_name": "D-Plus運営事務局",
-      "accepted": 22,
+      "accepted": 23,
       "waiting": 0,
       "updated_at": "2026-12-15T11:46:41+09:00"
     },
@@ -92,7 +92,7 @@
       "owner_id": 31138,
       "owner_nickname": "mitsuhiro_yamashita",
       "owner_display_name": "mitsuhiro yamashita",
-      "accepted": 50,
+      "accepted": 51,
       "waiting": 0,
       "updated_at": "2026-12-22T17:52:05+09:00"
     },
@@ -216,37 +216,6 @@
       "updated_at": "2026-12-22T20:17:27+09:00"
     },
     {
-      "id": 414802,
-      "title": "【ラストイベント】ありがとう！LINE Developer Community！【LT枠再増枠！】",
-      "catch": "来年からは名前が L-Developer Community に変わります",
-      "description": "<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 0 0 16px;\">✨ イベント概要</h2>\n\n<p>2019年に始まった LINE Developer Community（LINE DC）は、2026年末で LINEヤフー株式会社による運営支援を終え（<a href=\"https://developers.line.biz/ja/news/2026/11/18/line-developer-community-support-in-japan-will-end/\" rel=\"nofollow\">発表はこちら</a>）、2027年からは有志による独立したコミュニティ「L-Developer Community」として再出発します。</p>\n<p>本イベントは、LINE DC として開催する最後のイベントです。これまでの歩みを皆さんと一緒に振り返りながら、新しいコミュニティが大切にする「Learn・Level up・Launch」の考え方と、来年の活動についてお話しします。</p>\n<p>これまで参加・登壇してくださった方も、初めての方も、どなたでもお気軽にご参加ください。</p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">📣 LT登壇者を募集します</h2>\n\n<p>テーマは <strong>「LINE」や「LINE DC」に関係することなら、なんでもOK</strong> です。</p>\n<ul>\n<li>🛠️ LINEのAPI、LINEミニアプリ、LINE公式アカウントで作ったもの、作ってみてハマったこと</li>\n<li>💬 LINE DCでの思い出、コミュニティで出会った人や学んだこと</li>\n<li>🚀 これからLINEで作りたいものの構想も歓迎</li>\n<li>⏱️ 発表は <strong>5分</strong>。オンラインからの登壇もOK</li>\n<li>🌱 初登壇も歓迎！運営がサポートします</li>\n</ul>\n<p>「LT枠公募（オンラインも可）」からお申し込みください。</p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">📆 開催概要</h2>\n\n<ul>\n<li>📅 <strong>日時</strong>：2026年12月23日（水）19:00〜21:00（開場18:30）</li>\n<li>📍 <strong>会場</strong>：ユニークビジョン株式会社 ＋ オンライン（ハイブリッド開催）</li>\n<li>💴 <strong>参加費</strong>：無料</li>\n<li>👥 <strong>主催</strong>：<a href=\"https://linedevelopercommunity.connpass.com/\" rel=\"nofollow\">LINE Developer Community</a></li>\n<li>🏢 <strong>会場提供</strong>：ユニークビジョン株式会社</li>\n</ul>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">🕖 タイムテーブル</h2>\n\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n<th>登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:30</td>\n<td>開場</td>\n<td></td>\n</tr>\n<tr>\n<td>19:00 - 19:05</td>\n<td>オープニング</td>\n<td>山本一将</td>\n</tr>\n<tr>\n<td>19:05 - 20:20</td>\n<td>LT</td>\n<td>公募・LINE API Expert</td>\n</tr>\n<tr>\n<td>20:20 - 20:30</td>\n<td>クロージング・集合写真</td>\n<td>山本一将</td>\n</tr>\n<tr>\n<td>20:30 - 21:00</td>\n<td>フリートーク</td>\n<td>全員</td>\n</tr>\n</tbody>\n</table>\n<h2>⚡ LT登壇者（申込順・敬称略）</h2>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>登壇者</th>\n<th>タイトル</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>4geru</td>\n<td>2026年挑戦したこと。来年も頑張りたい。</td>\n</tr>\n<tr>\n<td>2</td>\n<td>uezochan</td>\n<td>調整中</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Junichi Katsu</td>\n<td>ハッカソンでLINEミニアプリを作りまくった結果</td>\n</tr>\n<tr>\n<td>4</td>\n<td>りゆ</td>\n<td>ものづくり最初がLINE Botだった！子育てサポートLINE Botもつくったよ！</td>\n</tr>\n<tr>\n<td>5</td>\n<td>n0bisuke</td>\n<td>地方でLINEハンズオン色々やってみた</td>\n</tr>\n<tr>\n<td>6</td>\n<td>harinezumi</td>\n<td>オントロジーの話</td>\n</tr>\n<tr>\n<td>7</td>\n<td>njn0te</td>\n<td>YouTubeを真剣にはじめるきっかけをくれたLINE Messaging API</td>\n</tr>\n<tr>\n<td>8</td>\n<td>KMiura</td>\n<td>LINE API Expertで歩んだエンジニア人生</td>\n</tr>\n<tr>\n<td>9</td>\n<td>ひらりん</td>\n<td>LINE API は、組み合わせるともっと楽しい</td>\n</tr>\n</tbody>\n</table>\n<p>※ 発表順・タイトルは変更になる場合があります\n※ 「LT枠公募（オンラインも可）」からお申し込みください</p>\n<p>※ タイムテーブルは変更の可能性があります</p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">🎤 登壇者</h2>\n\n<h3><a href=\"https://x.com/kyamamoto9120\" rel=\"nofollow\">山本一将｜焚き火を愛するエンジニア</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1521284561040150528/O_RFOjxz_400x400.jpg\" width=\"200\">\n<br></p>\n<blockquote>\n<p>MOSH株式会社。2025年の参画以来、開発組織の強化や採用を主導するEM領域と、技術広報を兼務。個人活動としてコンピュータ将棋開発（2015年世界9位）や、LINE API Expert（2024年〜）としても活動中。</p>\n</blockquote>\n<h3><a href=\"https://x.com/himarin269\" rel=\"nofollow\">ひらりん (Takumasa Hirabayashi)</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1197827378220683268/KhJXS0cq_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>技術を組み合わせて「こんなこともできる」を考え、作るのが好き。Azure / サーバーレス / LINE API / 開発基盤づくり｜イタリア語勉強中｜Microsoft MVP for Azure (2019.11〜) / LINE API Expert (2020.3〜)\n<a href=\"http://himanago.hatenablog.com\" rel=\"nofollow\">http://himanago.hatenablog.com</a></p>\n</blockquote>\n<h3>しげる</h3>\n<p><img src=\"https://images.microcms-assets.io/assets/d555c40dbfad4758bc4d01c5619d1c19/127e097dbdd44d0295bc7965f0f9d1f6/IMG_2378.png\" width=\"200px\"></p>\n<blockquote>\n<p>学生時代にハッカソンに参加していたら、気づいたらLINE API Expertになっていました。LINE APIの面白いところを知ってもらおうと日々活動しています。<br>\nTwitter : <a href=\"https://twitter.com/_4geru\" rel=\"nofollow\">@_4geru</a></p>\n</blockquote>\n<h3><a href=\"https://x.com/jksoft913\" rel=\"nofollow\">じぇーけーそふと</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1445939105292972039/MxyOoIDV_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>Raspberry Pi Picoの電子書籍のシリーズを書いてます。 本職ではIoT向けアプリ開発実行基盤のenebularや地図アプリのelcompathの開発、株式会社ウフルの自社サービス開発に携わっています。 最近はReactとかNode-REDを仕事でいじってます。 🐘🐘</p>\n</blockquote>\n<h3><a href=\"https://x.com/uezochan\" rel=\"nofollow\">うえぞう@うな技研代表</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1766454933803638785/MvWB81lp_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>お蕎麦が好きなホビープログラマー。町田市デジタル化推進アドバイザー / 総務省地方公共団体経営・財務マネジメント強化事業アドバイザー / LINE API Expert / 著書 <a href=\"http://goo.gl/UWMHZP\" rel=\"nofollow\">http://goo.gl/UWMHZP</a> 発言は個人の見解です。各種ご依頼はDMまたは✉️ uezo@uezo.net まで</p>\n</blockquote>\n<h3><a href=\"https://x.com/riyu__li\" rel=\"nofollow\">りゆ</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/2007358665272242178/VfSc74GP_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>保育×ITプロトタイピング講師｜保育・子育てイベント運営｜キッズシッター｜元幼稚園の先生｜幼稚園ナレッジをもとにした子どもへの声掛け提案プロダクト「ことばの冒険」「保育ｽﾀｯｸﾁｬﾝ」を個人開発してます🙂</p>\n</blockquote>\n<h3><a href=\"https://x.com/n0bisuke\" rel=\"nofollow\">菅原のびすけ</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1165566424699457537/IYBnJ1i5_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>プロトタイピングスクール「プロトアウトスタジオ」の運営。 #protoout 医療者向けの #もいせん / 研修設計 / 大学院教員 / デブサミ2025ベストスピーカー1位 / 国内最大のIoTコミュニティ #iotlt / LINE API Experts / IBM Champion / 宮城生まれ岩手育ち</p>\n</blockquote>\n<h3><a href=\"https://x.com/HedgehogPython\" rel=\"nofollow\">aki.ts🦔</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1821774596514738176/h9K3HlYs_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>デザイン苦手、typescript,python 使い(´⊙ω⊙`)エンジニアやプログラミング学習してる方基本フォロー返します #React #python #Nextjs #typescript #AWS #Bedrock #CBs #LINE #キミガタリ #Mastra #AISDK #リアコエ</p>\n</blockquote>\n<h3><a href=\"https://x.com/njn0te\" rel=\"nofollow\">仲条高幸 Nakajo Takayuki</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1917520358355456000/Zo-jmyX7_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>12,000+ Udemy students / 4,200+ YouTube subscribers/ Graduated 42 Berlin (Software Engineering) / CEO of TeaBreak, Inc.<br>Tea &amp; Code<br>✉️ t.nakajo@tea-break.co.jp</p>\n</blockquote>\n<h3><a href=\"https://twitter.com/k_miura_io\" rel=\"nofollow\">KMiura</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1794768171976777728/i0Yb0LEF_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>Engineer / AWS Community Builder / JAWS UG名古屋・神戸 運営 / 鯱.py運営 / 俺の勉強会運営\nGIthub: <a href=\"https://t.co/GHIHBh0wzf\" rel=\"nofollow\">https://t.co/GHIHBh0wzf</a>\nBlog: <a href=\"https://t.co/c9t6gEriHW\" rel=\"nofollow\">https://t.co/c9t6gEriHW</a>\n<a href=\"https://my.prairie.cards/u/k_miura_io\" rel=\"nofollow\">https://my.prairie.cards/u/k_miura_io</a></p>\n</blockquote>\n<p>※ 発表順・タイトルは変更になる場合があります</p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">🏢 会場スポンサー</h2>\n\n<h2><a href=\"https://www.uniquevision.co.jp/\" rel=\"nofollow\">ユニークビジョン株式会社</a></h2>\n<div style=\"text-align: center;\">\n  <p>\n    <a href=\"https://www.uniquevision.co.jp\" rel=\"nofollow\">\n      <img src=\"https://i.imgur.com/m9kvCGy.png\" alt=\"ユニークビジョン株式会社\" width=\"50%\" height=\"50%\">\n    </a>\n  </p>\n</div>\n\n<p>ユニークビジョンはソーシャルメディアを活用して、企業の幅広いマーケティング施策で、ブランド体験をつくるテクノロジーカンパニーです。</p>\n<p>ユニークビジョンは、ソーシャルメディアを通じて企業のブランド体験を創出するテクノロジーカンパニーです。自社開発のSNSマーケティングツール<a href=\"https://www.uniquevision.co.jp/service/beluga-series/\" rel=\"nofollow\">『Belugaシリーズ』</a>は、年間800件以上の施策を実施しています。 </p>\n<p>これまでの取り組みは<a href=\"https://www.uniquevision.co.jp/case\" rel=\"nofollow\">事例集</a>をご覧ください。</p>\n<h3>アクセス</h3>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR25oMfL-K6SC4z4ailPoyJVTqo4JXRILZ3Rk1AvqR1AQ&amp;s=10\"></p>\n<ul>\n<li>東京都渋谷区千駄ヶ谷5丁目34-7 NX新宿ビル 2F</li>\n<li>JR「新宿駅」新南口より徒歩２分</li>\n<li>東京メトロ副都心線「新宿三丁目駅」E7、E8出口より徒歩１分</li>\n<li>新宿高島屋から明治通りを挟んで向かい側</li>\n<li>準備や片付けのできる範囲でのお手伝い、会場でのマナー遵守等、ご協力下さいますようお願い申し上げます。</li>\n<li>写真撮影および撮影した写真を公開する可能性がありますのでご了承ください。</li>\n</ul>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">🎥 配信・撮影について</h2>\n\n<p>当日の様子はYouTube Liveで配信し、アーカイブを公開します。会場では写真撮影を行います。写りたくない方は受付でお声がけください。</p>\n<p>YouTubeチャンネルへの登録もよろしくおねがいします。</p>\n<p><a href=\"http://www.youtube.com/channel/UCZkYYwmvSA6y7WWLxM5x9IA\" rel=\"nofollow\">http://www.youtube.com/channel/UCZkYYwmvSA6y7WWLxM5x9IA</a></p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">💬 コミュニティへの参加方法</h2>\n\n<p>普段のやり取りはDiscordで行っています。イベントの感想や、作ったものの相談もお気軽にどうぞ。</p>\n<p><a href=\"https://discord.gg/kVTwqkb22W\" rel=\"nofollow\">https://discord.gg/kVTwqkb22W</a></p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">🤝 コミュニティ行動規範(Code of Conduct)について</h2>\n\n<p>本コミュニティは参加する全ての方が不快な思いをすることなく、楽しんでいただくことを目的としております。 そのために、以下のような行為は禁止されております。</p>\n<ul>\n<li>ヘイトスピーチ</li>\n<li>性的な言葉や画像、性別に言及したり、性別により受け取り方の変わる言葉や画像の使用</li>\n<li>侮辱や軽蔑的、中傷や他者を貶めるような発言</li>\n<li>他者のプライバシーや私的な情報の無許可での公開</li>\n<li>その他多様性への配慮を著しく欠く発言や行動</li>\n<li>食事のみを目的とした参加</li>\n</ul>\n<p>運営サイドで参加にふさわしくないと判断させて頂いた方は、イベント中ご退席をお願いすることがございます。</p>\n<p>ハラスメントを受けた、と感じた方は以下までご連絡下さい。 X @linedc_jp E-mail: linedevcom@gmail.com</p>",
-      "url": "https://linedevelopercommunity.connpass.com/event/414802/",
-      "image_url": "https://media.connpass.com/thumbs/0d/c8/0dc862d451d07abdb54e53778307a57d.png",
-      "hash_tag": "LINEDC",
-      "started_at": "2026-12-23T19:00:00+09:00",
-      "ended_at": "2026-12-23T21:00:00+09:00",
-      "published_at": "2026-12-03T07:01:42+09:00",
-      "limit": null,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 7348,
-        "subdomain": "linedevelopercommunity",
-        "title": "LINE Developer Community",
-        "url": "https://linedevelopercommunity.connpass.com/"
-      },
-      "address": "東京都渋谷区千駄ヶ谷5-34-7",
-      "place": "ユニークビジョン株式会社",
-      "lat": "35.687840900000",
-      "lon": "139.703343100000",
-      "owner_id": 330395,
-      "owner_nickname": "specialman",
-      "owner_display_name": "スペシャルマン",
-      "accepted": 29,
-      "waiting": 0,
-      "updated_at": "2026-12-16T19:32:09+09:00"
-    },
-    {
       "id": 414888,
       "title": "フロントエンド忘年会2026 ~推しセッション語り会~",
       "catch": "",
@@ -304,9 +273,40 @@
       "owner_id": 1007965,
       "owner_nickname": "levtech-meetup",
       "owner_display_name": "レバテックMeetup運営",
-      "accepted": 51,
+      "accepted": 50,
       "waiting": 0,
       "updated_at": "2026-12-18T13:34:16+09:00"
+    },
+    {
+      "id": 414802,
+      "title": "【ラストイベント】ありがとう！LINE Developer Community！【LT枠再増枠！】",
+      "catch": "来年からは名前が L-Developer Community に変わります",
+      "description": "<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 0 0 16px;\">✨ イベント概要</h2>\n\n<p>2019年に始まった LINE Developer Community（LINE DC）は、2026年末で LINEヤフー株式会社による運営支援を終え（<a href=\"https://developers.line.biz/ja/news/2026/11/18/line-developer-community-support-in-japan-will-end/\" rel=\"nofollow\">発表はこちら</a>）、2027年からは有志による独立したコミュニティ「L-Developer Community」として再出発します。</p>\n<p>本イベントは、LINE DC として開催する最後のイベントです。これまでの歩みを皆さんと一緒に振り返りながら、新しいコミュニティが大切にする「Learn・Level up・Launch」の考え方と、来年の活動についてお話しします。</p>\n<p>これまで参加・登壇してくださった方も、初めての方も、どなたでもお気軽にご参加ください。</p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">📣 LT登壇者を募集します</h2>\n\n<p>テーマは <strong>「LINE」や「LINE DC」に関係することなら、なんでもOK</strong> です。</p>\n<ul>\n<li>🛠️ LINEのAPI、LINEミニアプリ、LINE公式アカウントで作ったもの、作ってみてハマったこと</li>\n<li>💬 LINE DCでの思い出、コミュニティで出会った人や学んだこと</li>\n<li>🚀 これからLINEで作りたいものの構想も歓迎</li>\n<li>⏱️ 発表は <strong>5分</strong>。オンラインからの登壇もOK</li>\n<li>🌱 初登壇も歓迎！運営がサポートします</li>\n</ul>\n<p>「LT枠公募（オンラインも可）」からお申し込みください。</p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">📆 開催概要</h2>\n\n<ul>\n<li>📅 <strong>日時</strong>：2026年12月23日（水）19:00〜21:00（開場18:30）</li>\n<li>📍 <strong>会場</strong>：ユニークビジョン株式会社 ＋ オンライン（ハイブリッド開催）</li>\n<li>💴 <strong>参加費</strong>：無料</li>\n<li>👥 <strong>主催</strong>：<a href=\"https://linedevelopercommunity.connpass.com/\" rel=\"nofollow\">LINE Developer Community</a></li>\n<li>🏢 <strong>会場提供</strong>：ユニークビジョン株式会社</li>\n</ul>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">🕖 タイムテーブル</h2>\n\n<table>\n<thead>\n<tr>\n<th><em>時間</em></th>\n<th><em>内容</em></th>\n<th><em>登壇者</em></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:30</td>\n<td>開場</td>\n<td></td>\n</tr>\n<tr>\n<td>19:00 - 19:10</td>\n<td>オープニング</td>\n<td>山本一将</td>\n</tr>\n<tr>\n<td>19:10 - 20:10</td>\n<td>LT（1人5分）</td>\n<td>公募・LINE API Expert</td>\n</tr>\n<tr>\n<td>20:10 - 20:20</td>\n<td>クロージング・集合写真</td>\n<td>山本一将</td>\n</tr>\n<tr>\n<td>20:20 - 21:00</td>\n<td>フリートーク</td>\n<td>全員</td>\n</tr>\n</tbody>\n</table>\n<h2>⚡ LT登壇者（申込順・敬称略）</h2>\n<table>\n<thead>\n<tr>\n<th>#</th>\n<th>登壇者</th>\n<th>タイトル</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>4geru</td>\n<td>2026年挑戦したこと。来年も頑張りたい。</td>\n</tr>\n<tr>\n<td>2</td>\n<td>uezochan</td>\n<td>調整中</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Junichi Katsu</td>\n<td>ハッカソンでLINEミニアプリを作りまくった結果</td>\n</tr>\n<tr>\n<td>4</td>\n<td>りゆ</td>\n<td>ものづくり最初がLINE Botだった！子育てサポートLINE Botもつくったよ！</td>\n</tr>\n<tr>\n<td>5</td>\n<td>n0bisuke</td>\n<td>地方でLINEハンズオン色々やってみた</td>\n</tr>\n<tr>\n<td>6</td>\n<td>njn0te</td>\n<td>YouTubeを真剣にはじめるきっかけをくれたLINE Messaging API</td>\n</tr>\n<tr>\n<td>7</td>\n<td>KMiura</td>\n<td>LINE API Expertで歩んだエンジニア人生</td>\n</tr>\n<tr>\n<td>8</td>\n<td>ひらりん</td>\n<td>LINE API は、組み合わせるともっと楽しい</td>\n</tr>\n</tbody>\n</table>\n<p>※ 発表順・タイトルは変更になる場合があります\n※ 「LT枠公募（オンラインも可）」からお申し込みください</p>\n<p>※ タイムテーブルは変更の可能性があります</p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">🎤 登壇者</h2>\n\n<h3><a href=\"https://x.com/kyamamoto9120\" rel=\"nofollow\">山本一将｜焚き火を愛するエンジニア</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1521284561040150528/O_RFOjxz_400x400.jpg\" width=\"200\">\n<br></p>\n<blockquote>\n<p>MOSH株式会社。2025年の参画以来、開発組織の強化や採用を主導するEM領域と、技術広報を兼務。個人活動としてコンピュータ将棋開発（2015年世界9位）や、LINE API Expert（2024年〜）としても活動中。</p>\n</blockquote>\n<h3><a href=\"https://x.com/himarin269\" rel=\"nofollow\">ひらりん (Takumasa Hirabayashi)</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1197827378220683268/KhJXS0cq_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>技術を組み合わせて「こんなこともできる」を考え、作るのが好き。Azure / サーバーレス / LINE API / 開発基盤づくり｜イタリア語勉強中｜Microsoft MVP for Azure (2019.11〜) / LINE API Expert (2020.3〜)\n<a href=\"http://himanago.hatenablog.com\" rel=\"nofollow\">http://himanago.hatenablog.com</a></p>\n</blockquote>\n<h3>しげる</h3>\n<p><img src=\"https://images.microcms-assets.io/assets/d555c40dbfad4758bc4d01c5619d1c19/127e097dbdd44d0295bc7965f0f9d1f6/IMG_2378.png\" width=\"200px\"></p>\n<blockquote>\n<p>学生時代にハッカソンに参加していたら、気づいたらLINE API Expertになっていました。LINE APIの面白いところを知ってもらおうと日々活動しています。<br>\nTwitter : <a href=\"https://twitter.com/_4geru\" rel=\"nofollow\">@_4geru</a></p>\n</blockquote>\n<h3><a href=\"https://x.com/jksoft913\" rel=\"nofollow\">じぇーけーそふと</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1445939105292972039/MxyOoIDV_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>Raspberry Pi Picoの電子書籍のシリーズを書いてます。 本職ではIoT向けアプリ開発実行基盤のenebularや地図アプリのelcompathの開発、株式会社ウフルの自社サービス開発に携わっています。 最近はReactとかNode-REDを仕事でいじってます。 🐘🐘</p>\n</blockquote>\n<h3><a href=\"https://x.com/uezochan\" rel=\"nofollow\">うえぞう@うな技研代表</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1766454933803638785/MvWB81lp_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>お蕎麦が好きなホビープログラマー。町田市デジタル化推進アドバイザー / 総務省地方公共団体経営・財務マネジメント強化事業アドバイザー / LINE API Expert / 著書 <a href=\"http://goo.gl/UWMHZP\" rel=\"nofollow\">http://goo.gl/UWMHZP</a> 発言は個人の見解です。各種ご依頼はDMまたは✉️ uezo@uezo.net まで</p>\n</blockquote>\n<h3><a href=\"https://x.com/riyu__li\" rel=\"nofollow\">りゆ</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/2007358665272242178/VfSc74GP_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>保育×ITプロトタイピング講師｜保育・子育てイベント運営｜キッズシッター｜元幼稚園の先生｜幼稚園ナレッジをもとにした子どもへの声掛け提案プロダクト「ことばの冒険」「保育ｽﾀｯｸﾁｬﾝ」を個人開発してます🙂</p>\n</blockquote>\n<h3><a href=\"https://x.com/n0bisuke\" rel=\"nofollow\">菅原のびすけ</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1165566424699457537/IYBnJ1i5_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>プロトタイピングスクール「プロトアウトスタジオ」の運営。 #protoout 医療者向けの #もいせん / 研修設計 / 大学院教員 / デブサミ2025ベストスピーカー1位 / 国内最大のIoTコミュニティ #iotlt / LINE API Experts / IBM Champion / 宮城生まれ岩手育ち</p>\n</blockquote>\n<h3><a href=\"https://x.com/njn0te\" rel=\"nofollow\">仲条高幸 Nakajo Takayuki</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1917520358355456000/Zo-jmyX7_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>12,000+ Udemy students / 4,200+ YouTube subscribers/ Graduated 42 Berlin (Software Engineering) / CEO of TeaBreak, Inc.<br>Tea &amp; Code<br>✉️ t.nakajo@tea-break.co.jp</p>\n</blockquote>\n<h3><a href=\"https://twitter.com/k_miura_io\" rel=\"nofollow\">KMiura</a></h3>\n<p><img src=\"https://pbs.twimg.com/profile_images/1794768171976777728/i0Yb0LEF_400x400.jpg\" width=\"200\"><br></p>\n<blockquote>\n<p>Engineer / AWS Community Builder / JAWS UG名古屋・神戸 運営 / 鯱.py運営 / 俺の勉強会運営\nGIthub: <a href=\"https://t.co/GHIHBh0wzf\" rel=\"nofollow\">https://t.co/GHIHBh0wzf</a>\nBlog: <a href=\"https://t.co/c9t6gEriHW\" rel=\"nofollow\">https://t.co/c9t6gEriHW</a>\n<a href=\"https://my.prairie.cards/u/k_miura_io\" rel=\"nofollow\">https://my.prairie.cards/u/k_miura_io</a></p>\n</blockquote>\n<p>※ 発表順・タイトルは変更になる場合があります</p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">🏢 会場スポンサー</h2>\n\n<h2><a href=\"https://www.uniquevision.co.jp/\" rel=\"nofollow\">ユニークビジョン株式会社</a></h2>\n<div style=\"text-align: center;\">\n  <p>\n    <a href=\"https://www.uniquevision.co.jp\" rel=\"nofollow\">\n      <img src=\"https://i.imgur.com/m9kvCGy.png\" alt=\"ユニークビジョン株式会社\" width=\"50%\" height=\"50%\">\n    </a>\n  </p>\n</div>\n\n<p>ユニークビジョンはソーシャルメディアを活用して、企業の幅広いマーケティング施策で、ブランド体験をつくるテクノロジーカンパニーです。</p>\n<p>ユニークビジョンは、ソーシャルメディアを通じて企業のブランド体験を創出するテクノロジーカンパニーです。自社開発のSNSマーケティングツール<a href=\"https://www.uniquevision.co.jp/service/beluga-series/\" rel=\"nofollow\">『Belugaシリーズ』</a>は、年間800件以上の施策を実施しています。 </p>\n<p>これまでの取り組みは<a href=\"https://www.uniquevision.co.jp/case\" rel=\"nofollow\">事例集</a>をご覧ください。</p>\n<h3>アクセス</h3>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR25oMfL-K6SC4z4ailPoyJVTqo4JXRILZ3Rk1AvqR1AQ&amp;s=10\"></p>\n<ul>\n<li>東京都渋谷区千駄ヶ谷5丁目34-7 NX新宿ビル 2F</li>\n<li>JR「新宿駅」新南口より徒歩２分</li>\n<li>東京メトロ副都心線「新宿三丁目駅」E7、E8出口より徒歩１分</li>\n<li>新宿高島屋から明治通りを挟んで向かい側</li>\n<li>準備や片付けのできる範囲でのお手伝い、会場でのマナー遵守等、ご協力下さいますようお願い申し上げます。</li>\n<li>写真撮影および撮影した写真を公開する可能性がありますのでご了承ください。</li>\n</ul>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">🎥 配信・撮影について</h2>\n\n<p>当日の様子はYouTube Liveで配信し、アーカイブを公開します。会場では写真撮影を行います。写りたくない方は受付でお声がけください。</p>\n<p>YouTubeチャンネルへの登録もよろしくおねがいします。</p>\n<p><a href=\"http://www.youtube.com/channel/UCZkYYwmvSA6y7WWLxM5x9IA\" rel=\"nofollow\">http://www.youtube.com/channel/UCZkYYwmvSA6y7WWLxM5x9IA</a></p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">💬 コミュニティへの参加方法</h2>\n\n<p>普段のやり取りはDiscordで行っています。イベントの感想や、作ったものの相談もお気軽にどうぞ。</p>\n<p><a href=\"https://discord.gg/kVTwqkb22W\" rel=\"nofollow\">https://discord.gg/kVTwqkb22W</a></p>\n<h2 style=\"font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;\">🤝 コミュニティ行動規範(Code of Conduct)について</h2>\n\n<p>本コミュニティは参加する全ての方が不快な思いをすることなく、楽しんでいただくことを目的としております。 そのために、以下のような行為は禁止されております。</p>\n<ul>\n<li>ヘイトスピーチ</li>\n<li>性的な言葉や画像、性別に言及したり、性別により受け取り方の変わる言葉や画像の使用</li>\n<li>侮辱や軽蔑的、中傷や他者を貶めるような発言</li>\n<li>他者のプライバシーや私的な情報の無許可での公開</li>\n<li>その他多様性への配慮を著しく欠く発言や行動</li>\n<li>食事のみを目的とした参加</li>\n</ul>\n<p>運営サイドで参加にふさわしくないと判断させて頂いた方は、イベント中ご退席をお願いすることがございます。</p>\n<p>ハラスメントを受けた、と感じた方は以下までご連絡下さい。 X @linedc_jp E-mail: linedevcom@gmail.com</p>",
+      "url": "https://linedevelopercommunity.connpass.com/event/414802/",
+      "image_url": "https://media.connpass.com/thumbs/0d/c8/0dc862d451d07abdb54e53778307a57d.png",
+      "hash_tag": "LINEDC",
+      "started_at": "2026-12-23T19:00:00+09:00",
+      "ended_at": "2026-12-23T21:00:00+09:00",
+      "published_at": "2026-12-03T07:01:42+09:00",
+      "limit": null,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 7348,
+        "subdomain": "linedevelopercommunity",
+        "title": "LINE Developer Community",
+        "url": "https://linedevelopercommunity.connpass.com/"
+      },
+      "address": "東京都渋谷区千駄ヶ谷5-34-7",
+      "place": "ユニークビジョン株式会社",
+      "lat": "35.687840900000",
+      "lon": "139.703343100000",
+      "owner_id": 330395,
+      "owner_nickname": "specialman",
+      "owner_display_name": "スペシャルマン",
+      "accepted": 29,
+      "waiting": 0,
+      "updated_at": "2026-12-23T09:55:00+09:00"
     },
     {
       "id": 415100,
@@ -337,7 +337,7 @@
       "owner_display_name": "INTER-Mediator",
       "accepted": 8,
       "waiting": 0,
-      "updated_at": "2026-12-03T19:35:26+09:00"
+      "updated_at": "2026-12-23T08:32:39+09:00"
     },
     {
       "id": 415005,
@@ -376,7 +376,7 @@
       "started_at": "2026-12-23T17:20:00+09:00",
       "ended_at": "2026-12-23T21:00:00+09:00",
       "published_at": "2026-12-07T09:56:13+09:00",
-      "limit": 40,
+      "limit": 50,
       "event_type": "participation",
       "open_status": "preopen",
       "group": null,
@@ -387,9 +387,9 @@
       "owner_id": 686047,
       "owner_nickname": "Cocoda",
       "owner_display_name": "Cocoda",
-      "accepted": 37,
+      "accepted": 34,
       "waiting": 0,
-      "updated_at": "2026-12-21T16:08:27+09:00"
+      "updated_at": "2026-12-23T09:04:38+09:00"
     },
     {
       "id": 415310,
@@ -506,7 +506,7 @@
       "owner_id": 132797,
       "owner_nickname": "yangjiayi",
       "owner_display_name": "Jiayi Yang",
-      "accepted": 14,
+      "accepted": 16,
       "waiting": 0,
       "updated_at": "2026-12-10T19:55:16+09:00"
     },
