@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T01:57:01.297156+09:00",
+  "fetched_at": "2026-12-25T06:49:07.520046+09:00",
   "date": "20261225",
   "count": 4,
   "events": [
@@ -66,37 +66,6 @@
       "updated_at": "2026-12-09T19:04:21+09:00"
     },
     {
-      "id": 417232,
-      "title": "【データサイエンス好き】もくもく会",
-      "catch": "作業は何でも！但し、「データサイエンスに興味あってその話題に抵抗がない」方を対象とします！",
-      "description": "<h3>特に注意</h3>\n<p>（会場を一緒に利用する上での信用に大きく関わるため、）<br>\nご参加の際は、事前に下記「集合時間・場所について」を必ずお読みください。    </p>\n<h3>前提：グループ説明</h3>\n<p><a href=\"https://datamoku.connpass.com/\" rel=\"nofollow\">https://datamoku.connpass.com/</a></p>\n<h3>内容</h3>\n<p>作業対象は問わないもくもく会です。<br>\n但し、「データサイエンスに興味あってその話題に抵抗がない」方を対象とします！<br>\n※（★0）もくもく会といっても、「きっちり集中作業の時間を設ける」方針ではなく、（せっかく顔合わせる機会ですので、）会話が盛り上がれば交流会的な感じにするイメージのゆるめな感じでやっています。  </p>\n<p>静かで綺麗なコワーキングスペースで、情報交換等もしながら一緒に如何でしょうか！？<br>\n※電源やwifi、自販機、フリードリンクあります。   </p>\n<h3>集合時間・場所について</h3>\n<p>「開始時間からの15分間」（★1）の間に、会場の前（bizcomfortスペースのセキュリティドアの前）にお越しいただき、到着しましたら下記電話番号（主催）へお電話ください。<br>\n入室から会議室までをご案内します。   </p>\n<p>電話番号：※参加登録後に閲覧可能な「参加者への情報」に記載。  </p>\n<p>（※1）【道のり】<br>\n会場までの道のりは会場URLをご参照ください。  </p>\n<p>（※2）【遅れる場合】<br>\n遅れてのご参加になる際は、上記★1までにフィードにてその旨ご投稿いただき、到着の際は上記の通りお電話いただく形でお願いします。（上記ご投稿無しの場合、不参加と見なし、特別な事情が無ければお電話への反応もできかねます。また、フィードについて、基本的にすぐの反応は出来かねるので、上記投稿以外、特に到着のご連絡では利用しない形でお願いします）</p>\n<p>（※3）【建物が閉まってる場合】<br>\n建物入口が閉まってる場合は、建物の前に到着した際にお電話ください。  </p>\n<p>（※4）【不正に対する注意喚起】<br>\n主催の案内でなく、（誰かの入室のついで等で）お一人で勝手にbizcomfortスペースへ入室する事は不正行為のため絶対にやめてください。入室も含めて主催がご案内するため、必ず、上記場所に着いた際に主催へお電話をお願いします。 </p>\n<h3>お願い-参加前について</h3>\n<p>①(補欠を除き、)当日のキャンセルはなるべくお控え願います。<br>\n　そのような事が多い場合、今後の参加可否を検討させていただきます。   </p>\n<h3>タイムテーブル ※但し上記★0の通りであり、あくまでイメージです。</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">予定時間</th>\n<th style=\"text-align: center;\">内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">10分</td>\n<td style=\"text-align: center;\">自己紹介・勉強内容共有</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">40分</td>\n<td style=\"text-align: center;\">勉強（＋情報交換）</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">10分</td>\n<td style=\"text-align: center;\">休憩</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">40分</td>\n<td style=\"text-align: center;\">勉強（＋情報交換）</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">10分</td>\n<td style=\"text-align: center;\">進捗共有</td>\n</tr>\n</tbody>\n</table>\n<h3>主催</h3>\n<p>・フリーランス<br>\n・データエンジニア/ データサイエンティスト<br>\n・python/ SAS </p>\n<p>お待ちしております！</p>",
-      "url": "https://datamoku.connpass.com/event/417232/",
-      "image_url": "https://media.connpass.com/thumbs/78/bd/78bd7c29e6c7a29bd9fd33e47bafb7bc.png",
-      "hash_tag": "",
-      "started_at": "2026-12-25T19:00:00+09:00",
-      "ended_at": "2026-12-25T21:00:00+09:00",
-      "published_at": "2026-12-24T12:10:00+09:00",
-      "limit": 3,
-      "event_type": "participation",
-      "open_status": "cancelled",
-      "group": {
-        "id": 15508,
-        "subdomain": "datamoku",
-        "title": "データもくもく",
-        "url": "https://datamoku.connpass.com/"
-      },
-      "address": "〒169-0075 東京都新宿区高田馬場2-13-2 Primegate高田馬場5F",
-      "place": "BIZcomfort高田馬場",
-      "lat": "35.712255200000",
-      "lon": "139.707565200000",
-      "owner_id": 197714,
-      "owner_nickname": "clear_",
-      "owner_display_name": "clear_",
-      "accepted": 0,
-      "waiting": 0,
-      "updated_at": "2026-12-24T21:57:09+09:00"
-    },
-    {
       "id": 415768,
       "title": "みかんさんIgnite登壇体験談＆牛尾さんとAzure Functionsでわいがやする3周年イベ",
       "catch": "わいわい検証したい！",
@@ -126,6 +95,37 @@
       "accepted": 17,
       "waiting": 0,
       "updated_at": "2026-12-23T19:00:10+09:00"
+    },
+    {
+      "id": 417232,
+      "title": "【データサイエンス好き】もくもく会",
+      "catch": "作業は何でも！但し、「データサイエンスに興味あってその話題に抵抗がない」方を対象とします！",
+      "description": "<h3>特に注意</h3>\n<p>（会場を一緒に利用する上での信用に大きく関わるため、）<br>\nご参加の際は、事前に下記「集合時間・場所について」を必ずお読みください。    </p>\n<h3>前提：グループ説明</h3>\n<p><a href=\"https://datamoku.connpass.com/\" rel=\"nofollow\">https://datamoku.connpass.com/</a></p>\n<h3>内容</h3>\n<p>作業対象は問わないもくもく会です。<br>\n但し、「データサイエンスに興味あってその話題に抵抗がない」方を対象とします！<br>\n※（★0）もくもく会といっても、「きっちり集中作業の時間を設ける」方針ではなく、（せっかく顔合わせる機会ですので、）会話が盛り上がれば交流会的な感じにするイメージのゆるめな感じでやっています。  </p>\n<p>静かで綺麗なコワーキングスペースで、情報交換等もしながら一緒に如何でしょうか！？<br>\n※電源やwifi、自販機、フリードリンクあります。   </p>\n<h3>集合時間・場所について</h3>\n<p>「開始時間からの15分間」（★1）の間に、会場の前（bizcomfortスペースのセキュリティドアの前）にお越しいただき、到着しましたら下記電話番号（主催）へお電話ください。<br>\n入室から会議室までをご案内します。   </p>\n<p>電話番号：※参加登録後に閲覧可能な「参加者への情報」に記載。  </p>\n<p>（※1）【道のり】<br>\n会場までの道のりは会場URLをご参照ください。  </p>\n<p>（※2）【遅れる場合】<br>\n遅れてのご参加になる際は、上記★1までにフィードにてその旨ご投稿いただき、到着の際は上記の通りお電話いただく形でお願いします。（上記ご投稿無しの場合、不参加と見なし、特別な事情が無ければお電話への反応もできかねます。また、フィードについて、基本的にすぐの反応は出来かねるので、上記投稿以外、特に到着のご連絡では利用しない形でお願いします）</p>\n<p>（※3）【建物が閉まってる場合】<br>\n建物入口が閉まってる場合は、建物の前に到着した際にお電話ください。  </p>\n<p>（※4）【不正に対する注意喚起】<br>\n主催の案内でなく、（誰かの入室のついで等で）お一人で勝手にbizcomfortスペースへ入室する事は不正行為のため絶対にやめてください。入室も含めて主催がご案内するため、必ず、上記場所に着いた際に主催へお電話をお願いします。 </p>\n<h3>お願い-参加前について</h3>\n<p>①(補欠を除き、)当日のキャンセルはなるべくお控え願います。<br>\n　そのような事が多い場合、今後の参加可否を検討させていただきます。   </p>\n<h3>タイムテーブル ※但し上記★0の通りであり、あくまでイメージです。</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">予定時間</th>\n<th style=\"text-align: center;\">内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">10分</td>\n<td style=\"text-align: center;\">自己紹介・勉強内容共有</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">40分</td>\n<td style=\"text-align: center;\">勉強（＋情報交換）</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">10分</td>\n<td style=\"text-align: center;\">休憩</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">40分</td>\n<td style=\"text-align: center;\">勉強（＋情報交換）</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">10分</td>\n<td style=\"text-align: center;\">進捗共有</td>\n</tr>\n</tbody>\n</table>\n<h3>主催</h3>\n<p>・フリーランス<br>\n・データエンジニア/ データサイエンティスト<br>\n・python/ SAS </p>\n<p>お待ちしております！</p>",
+      "url": "https://datamoku.connpass.com/event/417232/",
+      "image_url": "https://media.connpass.com/thumbs/78/bd/78bd7c29e6c7a29bd9fd33e47bafb7bc.png",
+      "hash_tag": "",
+      "started_at": "2026-12-25T19:00:00+09:00",
+      "ended_at": "2026-12-25T21:00:00+09:00",
+      "published_at": "2026-12-24T12:10:00+09:00",
+      "limit": 3,
+      "event_type": "participation",
+      "open_status": "cancelled",
+      "group": {
+        "id": 15508,
+        "subdomain": "datamoku",
+        "title": "データもくもく",
+        "url": "https://datamoku.connpass.com/"
+      },
+      "address": "〒169-0075 東京都新宿区高田馬場2-13-2 Primegate高田馬場5F",
+      "place": "BIZcomfort高田馬場",
+      "lat": "35.712255200000",
+      "lon": "139.707565200000",
+      "owner_id": 197714,
+      "owner_nickname": "clear_",
+      "owner_display_name": "clear_",
+      "accepted": 0,
+      "waiting": 0,
+      "updated_at": "2026-12-24T21:57:09+09:00"
     }
   ]
 }
