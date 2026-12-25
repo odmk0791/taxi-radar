@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T11:01:14.510109+09:00",
+  "fetched_at": "2026-12-25T18:43:42.526693+09:00",
   "date": "20261225",
   "count": 4,
   "events": [
@@ -66,37 +66,6 @@
       "updated_at": "2026-12-09T19:04:21+09:00"
     },
     {
-      "id": 415768,
-      "title": "みかんさんIgnite登壇体験談＆牛尾さんとAzure Functionsでわいがやする3周年イベ",
-      "catch": "わいわい検証したい！",
-      "description": "<p>3年前の12月25日は、第1回Azureわいがや会が開催された日！</p>\n<p>Azureわいがや会3周年を記念して、現地参加オンリーイベントを開催します！\nなんと、Azure Functions チームの牛尾さんが登壇してくださることに…⁉️</p>\n<p>みんなで持ち寄ったものを飲み食いしながらわいがやしましょう！</p>\n<p>Azureわいがや会初参加の方も大歓迎です。</p>\n<h1>現地サンタ勢へ</h1>\n<p><strong>※ 遅刻した場合は一切入館できません！</strong></p>\n<h2>持ち物</h2>\n<ol>\n<li>名札（推奨）</li>\n<li>飲食物（できれば必須にしたい気持ち）</li>\n</ol>\n<h3>1. 名札（推奨）</h3>\n<p>何かのカンファレンスの参加証として配られたネームプレート・自作ネームプレートをできればお持ちください（名前が書いていないタイプのものでも話のタネになりそうなのでOK）。\nいい話のタネになってお互い話しかけやすくなるのでぜひ！</p>\n<p>今からでも遅くないので、イベントまでにネームプレートをもらえそうな大きめイベントに参加してみるものいいかもです！</p>\n<h3>2. 飲食物（できれば）</h3>\n<p><strong>「クリスマスに食べたい・飲みたいもの」</strong> をお持ちください！</p>\n<p>被りも何も気にせず、自分がクリスマスに食べたい・飲みたいものの持参をお願いいたします。</p>\n<p>それぞれ持ち寄ったものをシェアして食べる想定です。※全員分なくて大丈夫です。何となく適当な量でお願いします。</p>\n<p>メインでもデザートでもお酒でもなんでもOK。被りまくってもそれはそれで楽しいので、各々のクリスマス食欲を優先してください。  </p>\n<p>ケーキは準備しようと思っていますが、人数分大きいものは用意できないため絶対に食べたい方は持ってきてください。</p>\n<p>コップ・紙皿・箸・フォーク・タッパー・ウェットティッシュはこちらで準備します。</p>\n<h2>入館方法</h2>\n<p><strong>※ 18:30〜18:55 の間に受付をお願いします（時間厳守）。少人数で運営しているため、遅刻は申し訳ございませんが受け付けておりません。遅刻についての問い合わせも受け付けておりません。</strong></p>\n<ol>\n<li>高輪ゲートウェイ駅の北改札を出て、右側のビル（THE LINKPILLAR 1 NORTH）に入ります。</li>\n<li>ニコライ・バーグマン（花屋）の奥にあるエレベーター（緑が茂っていないほう）で、2階から6階へお上がりください。</li>\n<li>6階でconnpassの受付画面を見せて受付をしてください。</li>\n<li>受付で入館カードを受け取ったら、18階の会場へお上がりください。</li>\n</ol>\n<p>飲食物を現地で調達する場合は、6階受付横のLAWSONをご利用ください。17階にもLAWSONがありますが、専用アプリが必要なため購入できません。</p>\n<h2>特別ゲスト：Azure Functions チーム 牛尾さん</h2>\n<p>なんと、来日中の 米Microsoft  <strong>Azure Functions チームの<a href=\"https://x.com/sandayuu\" rel=\"nofollow\">牛尾剛</a>さん</strong> が登壇してくださることになりました…！</p>\n<p>Azure Functions を作っているチームの方から直接お話を聞ける＆フィードバックできるチャンスです！</p>\n<h1>わいがや本編の説明</h1>\n<h2>概要</h2>\n<p>「Azureわいがや会参加したことあるよ」\n「Azureわいがや会よくわからないけど気になる」\n「GitHub Vibe Ridersは見てるよ」\nな皆さんWelcome！</p>\n<p>どんなものか見てみたい人も、海外登壇に興味がある人も、普段からAzureやGitHubを使っている人も、12/25が偶然空いている人も大歓迎！</p>\n<h2>Microsoft Ignite 登壇者による、海外登壇体験談！</h2>\n<p>Ignite で現地登壇した <a href=\"https://x.com/ponponmikankan\" rel=\"nofollow\">🍊（@ponponmikankan）さん</a> に、Microsoft Ignite での登壇体験談をお話しいただきます。海外登壇に興味がある方必見です！</p>\n<h2>牛尾さんによる、取り組んでいるプロダクト＆ GitHub Copilot app からのAzure Functions 開発体験の紹介</h2>\n<p>Azure Functionsチームの牛尾さんから、今取り組んでいるプロダクトや <a href=\"https://techcommunity.microsoft.com/blog/appsonazureblog/azure-functions-canvas-preview-build-run-and-modernize-function-apps-with-github/4573929\" rel=\"nofollow\">Azure Functions Canvas</a>についてご紹介いただきます！</p>\n<h2>Azure Portal を開かずにアプリづくり</h2>\n<p>GitHub Copilot app（もしくはVS Code Agent Window）で、<a href=\"https://techcommunity.microsoft.com/blog/appsonazureblog/azure-functions-canvas-preview-build-run-and-modernize-function-apps-with-github/4573929\" rel=\"nofollow\">Azure Functions Canvas</a> やその他Canvasを使って、Azure Portal を一度も開かずにアプリの作成からデプロイまで、どこまでいけるのかチャレンジしてみましょう！</p>\n<p>私はこの会のアンケート収集アプリを作ります（予定）が、それを見ていてもよし、できれば皆さんも手元でFunctions Canvasなどを試してあとで感想を言い合いましょう！</p>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>やること</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:30-18:55</td>\n<td>受付</td>\n</tr>\n<tr>\n<td>19:00-19:10</td>\n<td>会の説明＆会場スポンサーLT</td>\n</tr>\n<tr>\n<td>19:10-19:25</td>\n<td>Ignite登壇体験談！</td>\n</tr>\n<tr>\n<td>19:25-19:50</td>\n<td>牛尾さんによる Azure Functions Canvas &amp; 取り組んでいるプロダクト紹介</td>\n</tr>\n<tr>\n<td>19:50-20:30</td>\n<td>Azure Functions Canvas でアプリづくり</td>\n</tr>\n<tr>\n<td>20:30-22:00</td>\n<td>わいわいもぐもぐタイム（22時撤収）</td>\n</tr>\n</tbody>\n</table>\n<p>※終了時間は目標です。途中退席自由です。</p>\n<h2>禁止事項</h2>\n<p>・勧誘活動</p>\n<p>・飲食目的での参加（飲食ばかりで会話をしないのはNG。必ず誰かと喋りましょう）</p>\n<p>・「わからない」を否定する言動</p>\n<p>・誰かが不快になる言動</p>\n<p>・内輪にしか伝わらない話で盛り上がりすぎる</p>\n<p>※迷惑行為の報告を受けていると事実確認ができた方、他コミュニティで警告や出禁扱いを受けている方は参加をお断りしています。運営判断により、参加をキャンセルさせていただくことがあります。</p>\n<h2>推奨事項</h2>\n<p>・わからないことを質問する</p>\n<p>・みんなで教え合う</p>\n<p>・とにかくわいがや楽しむ</p>",
-      "url": "https://azure-waigaya.connpass.com/event/415768/",
-      "image_url": "https://media.connpass.com/thumbs/07/ba/07ba6f87ae67ec56b30f859298bde6a5.png",
-      "hash_tag": "azurewaigaya",
-      "started_at": "2026-12-25T19:00:00+09:00",
-      "ended_at": "2026-12-25T22:00:00+09:00",
-      "published_at": "2026-12-09T19:11:55+09:00",
-      "limit": 20,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 14462,
-        "subdomain": "azure-waigaya",
-        "title": "Azureわいがや会",
-        "url": "https://azure-waigaya.connpass.com/"
-      },
-      "address": "東京都港区高輪2丁目21番1号",
-      "place": "THE LINKPILLAR 1 NORTH",
-      "lat": "35.636115900000",
-      "lon": "139.740582500000",
-      "owner_id": 458146,
-      "owner_nickname": "yu-ma22",
-      "owner_display_name": "yuma_prog",
-      "accepted": 17,
-      "waiting": 0,
-      "updated_at": "2026-12-23T19:00:10+09:00"
-    },
-    {
       "id": 417232,
       "title": "【データサイエンス好き】もくもく会",
       "catch": "作業は何でも！但し、「データサイエンスに興味あってその話題に抵抗がない」方を対象とします！",
@@ -126,6 +95,37 @@
       "accepted": 0,
       "waiting": 0,
       "updated_at": "2026-12-24T21:57:09+09:00"
+    },
+    {
+      "id": 415768,
+      "title": "みかんさんIgnite登壇体験談＆牛尾さんとAzure Functionsでわいがやする3周年イベ",
+      "catch": "わいわい検証したい！",
+      "description": "<p>3年前の12月25日は、第1回Azureわいがや会が開催された日！</p>\n<p>Azureわいがや会3周年を記念して、現地参加オンリーイベントを開催します！\nなんと、Azure Functions チームの牛尾さんが登壇してくださることに…⁉️</p>\n<p>みんなで持ち寄ったものを飲み食いしながらわいがやしましょう！</p>\n<p>Azureわいがや会初参加の方も大歓迎です。</p>\n<h1>現地サンタ勢へ</h1>\n<p><strong>※ 遅刻した場合は一切入館できません！</strong></p>\n<h2>持ち物</h2>\n<ol>\n<li>名札（推奨）</li>\n<li>飲食物（できれば必須にしたい気持ち）</li>\n</ol>\n<h3>1. 名札（推奨）</h3>\n<p>何かのカンファレンスの参加証として配られたネームプレート・自作ネームプレートをできればお持ちください（名前が書いていないタイプのものでも話のタネになりそうなのでOK）。\nいい話のタネになってお互い話しかけやすくなるのでぜひ！</p>\n<p>今からでも遅くないので、イベントまでにネームプレートをもらえそうな大きめイベントに参加してみるものいいかもです！</p>\n<h3>2. 飲食物（できれば）</h3>\n<p><strong>「クリスマスに食べたい・飲みたいもの」</strong> をお持ちください！</p>\n<p>被りも何も気にせず、自分がクリスマスに食べたい・飲みたいものの持参をお願いいたします。</p>\n<p>それぞれ持ち寄ったものをシェアして食べる想定です。※全員分なくて大丈夫です。何となく適当な量でお願いします。</p>\n<p>メインでもデザートでもお酒でもなんでもOK。被りまくってもそれはそれで楽しいので、各々のクリスマス食欲を優先してください。  </p>\n<p>ケーキは準備しようと思っていますが、人数分大きいものは用意できないため絶対に食べたい方は持ってきてください。</p>\n<p>コップ・紙皿・箸・フォーク・タッパー・ウェットティッシュはこちらで準備します。</p>\n<h2>入館方法</h2>\n<p><strong>※ 18:30〜18:55 の間に受付をお願いします（時間厳守）。少人数で運営しているため、遅刻は申し訳ございませんが受け付けておりません。遅刻についての問い合わせも受け付けておりません。</strong></p>\n<ol>\n<li>高輪ゲートウェイ駅の北改札を出て、右側のビル（THE LINKPILLAR 1 NORTH）に入ります。</li>\n<li>ニコライ・バーグマン（花屋）の奥にあるエレベーター（緑が茂っていないほう）で、2階から6階へお上がりください。</li>\n<li>6階でconnpassの受付画面を見せて受付をしてください。</li>\n<li>受付で入館カードを受け取ったら、18階の会場へお上がりください。</li>\n</ol>\n<p>飲食物を現地で調達する場合は、6階受付横のLAWSONをご利用ください。17階にもLAWSONがありますが、専用アプリが必要なため購入できません。</p>\n<h2>特別ゲスト：Azure Functions チーム 牛尾さん</h2>\n<p>なんと、来日中の 米Microsoft  <strong>Azure Functions チームの<a href=\"https://x.com/sandayuu\" rel=\"nofollow\">牛尾剛</a>さん</strong> が登壇してくださることになりました…！</p>\n<p>Azure Functions を作っているチームの方から直接お話を聞ける＆フィードバックできるチャンスです！</p>\n<h1>わいがや本編の説明</h1>\n<h2>概要</h2>\n<p>「Azureわいがや会参加したことあるよ」\n「Azureわいがや会よくわからないけど気になる」\n「GitHub Vibe Ridersは見てるよ」\nな皆さんWelcome！</p>\n<p>どんなものか見てみたい人も、海外登壇に興味がある人も、普段からAzureやGitHubを使っている人も、12/25が偶然空いている人も大歓迎！</p>\n<h2>Microsoft Ignite 登壇者による、海外登壇体験談！</h2>\n<p>Ignite で現地登壇した <a href=\"https://x.com/ponponmikankan\" rel=\"nofollow\">🍊（@ponponmikankan）さん</a> に、Microsoft Ignite での登壇体験談をお話しいただきます。海外登壇に興味がある方必見です！</p>\n<h2>牛尾さんによる、取り組んでいるプロダクト＆ GitHub Copilot app からのAzure Functions 開発体験の紹介</h2>\n<p>Azure Functionsチームの牛尾さんから、今取り組んでいるプロダクトや <a href=\"https://techcommunity.microsoft.com/blog/appsonazureblog/azure-functions-canvas-preview-build-run-and-modernize-function-apps-with-github/4573929\" rel=\"nofollow\">Azure Functions Canvas</a>についてご紹介いただきます！</p>\n<h2>Azure Portal を開かずにアプリづくり</h2>\n<p>GitHub Copilot app（もしくはVS Code Agent Window）で、<a href=\"https://techcommunity.microsoft.com/blog/appsonazureblog/azure-functions-canvas-preview-build-run-and-modernize-function-apps-with-github/4573929\" rel=\"nofollow\">Azure Functions Canvas</a> やその他Canvasを使って、Azure Portal を一度も開かずにアプリの作成からデプロイまで、どこまでいけるのかチャレンジしてみましょう！</p>\n<p>私はこの会のアンケート収集アプリを作ります（予定）が、それを見ていてもよし、できれば皆さんも手元でFunctions Canvasなどを試してあとで感想を言い合いましょう！</p>\n<h2>タイムテーブル</h2>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>やること</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>18:30-18:55</td>\n<td>受付</td>\n</tr>\n<tr>\n<td>19:00-19:10</td>\n<td>会の説明＆会場スポンサーLT</td>\n</tr>\n<tr>\n<td>19:10-19:25</td>\n<td>Ignite登壇体験談！</td>\n</tr>\n<tr>\n<td>19:25-19:50</td>\n<td>牛尾さんによる Azure Functions Canvas &amp; 取り組んでいるプロダクト紹介</td>\n</tr>\n<tr>\n<td>19:50-20:30</td>\n<td>Azure Functions Canvas でアプリづくり</td>\n</tr>\n<tr>\n<td>20:30-22:00</td>\n<td>わいわいもぐもぐタイム（22時撤収）</td>\n</tr>\n</tbody>\n</table>\n<p>※終了時間は目標です。途中退席自由です。</p>\n<h2>禁止事項</h2>\n<p>・勧誘活動</p>\n<p>・飲食目的での参加（飲食ばかりで会話をしないのはNG。必ず誰かと喋りましょう）</p>\n<p>・「わからない」を否定する言動</p>\n<p>・誰かが不快になる言動</p>\n<p>・内輪にしか伝わらない話で盛り上がりすぎる</p>\n<p>※迷惑行為の報告を受けていると事実確認ができた方、他コミュニティで警告や出禁扱いを受けている方は参加をお断りしています。運営判断により、参加をキャンセルさせていただくことがあります。</p>\n<h2>推奨事項</h2>\n<p>・わからないことを質問する</p>\n<p>・みんなで教え合う</p>\n<p>・とにかくわいがや楽しむ</p>",
+      "url": "https://azure-waigaya.connpass.com/event/415768/",
+      "image_url": "https://media.connpass.com/thumbs/07/ba/07ba6f87ae67ec56b30f859298bde6a5.png",
+      "hash_tag": "azurewaigaya",
+      "started_at": "2026-12-25T19:00:00+09:00",
+      "ended_at": "2026-12-25T22:00:00+09:00",
+      "published_at": "2026-12-09T19:11:55+09:00",
+      "limit": 20,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 14462,
+        "subdomain": "azure-waigaya",
+        "title": "Azureわいがや会",
+        "url": "https://azure-waigaya.connpass.com/"
+      },
+      "address": "東京都港区高輪2丁目21番1号",
+      "place": "THE LINKPILLAR 1 NORTH",
+      "lat": "35.636115900000",
+      "lon": "139.740582500000",
+      "owner_id": 458146,
+      "owner_nickname": "yu-ma22",
+      "owner_display_name": "yuma_prog",
+      "accepted": 15,
+      "waiting": 0,
+      "updated_at": "2026-12-23T19:00:10+09:00"
     }
   ]
 }
