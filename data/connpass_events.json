@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T10:57:12.830530+09:00",
+  "fetched_at": "2026-12-26T17:07:39.754025+09:00",
   "date": "20261226",
   "count": 17,
   "events": [
@@ -82,7 +82,7 @@
       "owner_id": 740828,
       "owner_nickname": "NagamineKeisuke",
       "owner_display_name": "NagamineKeisuke",
-      "accepted": 3,
+      "accepted": 4,
       "waiting": 0,
       "updated_at": "2026-12-25T16:13:47+09:00"
     },
@@ -125,7 +125,7 @@
       "published_at": "2026-12-03T16:43:03+09:00",
       "limit": 31,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 14540,
         "subdomain": "cud-frinds",
@@ -139,7 +139,7 @@
       "owner_id": 141389,
       "owner_nickname": "KatsuyoshiTanaka",
       "owner_display_name": "たのすけ",
-      "accepted": 25,
+      "accepted": 24,
       "waiting": 0,
       "updated_at": "2026-12-23T21:21:28+09:00"
     },
@@ -156,7 +156,7 @@
       "published_at": "2026-11-29T14:06:50+09:00",
       "limit": 8,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 13612,
         "subdomain": "akiba",
@@ -187,7 +187,7 @@
       "published_at": "2026-12-07T14:45:51+09:00",
       "limit": 30,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 1323,
         "subdomain": "proof-summit",
@@ -218,7 +218,7 @@
       "published_at": "2026-11-17T13:27:57+09:00",
       "limit": 16,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 17436,
         "subdomain": "akabane-yurumoku",
@@ -232,7 +232,7 @@
       "owner_id": 648156,
       "owner_nickname": "dimyasvariant",
       "owner_display_name": "Sei",
-      "accepted": 11,
+      "accepted": 8,
       "waiting": 0,
       "updated_at": "2026-11-17T13:27:57+09:00"
     },
@@ -249,7 +249,7 @@
       "published_at": "2026-11-19T16:32:48+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 14667,
         "subdomain": "shellgei",
@@ -263,7 +263,7 @@
       "owner_id": 841146,
       "owner_nickname": "shellgei",
       "owner_display_name": "シェル芸勉強会",
-      "accepted": 29,
+      "accepted": 32,
       "waiting": 0,
       "updated_at": "2026-12-05T14:08:51+09:00"
     },
@@ -280,7 +280,7 @@
       "published_at": "2026-12-04T14:15:16+09:00",
       "limit": 6,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 17422,
         "subdomain": "techbooklibrary",
@@ -311,7 +311,7 @@
       "published_at": "2026-11-25T14:19:59+09:00",
       "limit": 10,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 2728,
         "subdomain": "fm-mkmk",
@@ -325,7 +325,7 @@
       "owner_id": 19209,
       "owner_nickname": "MD5500",
       "owner_display_name": "MD5500",
-      "accepted": 2,
+      "accepted": 3,
       "waiting": 0,
       "updated_at": "2026-11-25T14:19:59+09:00"
     },
@@ -342,7 +342,7 @@
       "published_at": "2026-12-16T13:57:24+09:00",
       "limit": 32,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 2186,
         "subdomain": "ospn",
@@ -356,7 +356,7 @@
       "owner_id": 8653,
       "owner_nickname": "tmiyahar",
       "owner_display_name": "みやはらとおる",
-      "accepted": 30,
+      "accepted": 28,
       "waiting": 0,
       "updated_at": "2026-12-22T17:06:26+09:00"
     },
@@ -373,7 +373,7 @@
       "published_at": "2026-11-03T21:11:04+09:00",
       "limit": 12,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 17134,
         "subdomain": "tamadev",
@@ -435,7 +435,7 @@
       "published_at": "2026-12-01T12:23:36+09:00",
       "limit": 24,
       "event_type": "participation",
-      "open_status": "open",
+      "open_status": "close",
       "group": {
         "id": 8400,
         "subdomain": "coderdojosuehirocho",
@@ -466,7 +466,7 @@
       "published_at": "2026-12-19T13:24:11+09:00",
       "limit": 6,
       "event_type": "participation",
-      "open_status": "open",
+      "open_status": "close",
       "group": {
         "id": 11642,
         "subdomain": "techmokmok",
@@ -497,7 +497,7 @@
       "published_at": "2026-11-04T08:18:23+09:00",
       "limit": 12,
       "event_type": "participation",
-      "open_status": "open",
+      "open_status": "close",
       "group": {
         "id": 14409,
         "subdomain": "coderdojo-nihonbashi",
