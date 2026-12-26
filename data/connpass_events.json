@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T06:49:23.962223+09:00",
+  "fetched_at": "2026-12-26T10:57:12.830530+09:00",
   "date": "20261226",
   "count": 17,
   "events": [
@@ -42,7 +42,7 @@
       "published_at": "2026-11-30T13:08:38+09:00",
       "limit": 4,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "cancelled",
       "group": {
         "id": 16233,
         "subdomain": "numanuma",
@@ -58,7 +58,7 @@
       "owner_display_name": "nicozetsche",
       "accepted": 3,
       "waiting": 0,
-      "updated_at": "2026-12-14T17:26:02+09:00"
+      "updated_at": "2026-12-26T08:13:03+09:00"
     },
     {
       "id": 416944,
@@ -82,7 +82,7 @@
       "owner_id": 740828,
       "owner_nickname": "NagamineKeisuke",
       "owner_display_name": "NagamineKeisuke",
-      "accepted": 1,
+      "accepted": 3,
       "waiting": 0,
       "updated_at": "2026-12-25T16:13:47+09:00"
     },
@@ -142,37 +142,6 @@
       "accepted": 25,
       "waiting": 0,
       "updated_at": "2026-12-23T21:21:28+09:00"
-    },
-    {
-      "id": 413473,
-      "title": "【北区・赤羽】ゆるもく会 #12 忘年もくもく会｜初心者歓迎・作業/勉強/読書OK",
-      "catch": "2026年最後のゆるもく会。赤羽・北区周辺のゆるいもくもく会です。初心者歓迎・入退室自由。",
-      "description": "<h2>赤羽ゆるもく会 #12 忘年もくもく会｜初心者歓迎・作業/勉強/読書OK</h2>\n<p>2026年最後のゆるもく会です🎍\n今年やり残した作業を片付けたり、来年に向けて手を動かしたり、いつも通りゆるく作業しながら一年を締めくくりましょう。</p>\n<p>赤羽・北区周辺で「近所でふらっと来れる作業場所」があったらいいなと思い、ゆるいもくもく会を始めました。</p>\n<p>土日の昼に集まり、それぞれがやりたい作業や勉強をするシンプルな会です。\nエンジニアに限らず、学習・制作・読書など何でもOKです。</p>\n<p>「家だと集中できない」\n「近所で作業仲間がほしい」\n「ゆるく人と繋がれる場所がほしい」</p>\n<p>そんな方はぜひ気軽に参加してください。</p>\n<p>気軽に参加できるゆるい作業会です☕</p>\n<h3>💴 参加費</h3>\n<p>1000円（会場費・お菓子代込み）</p>\n<h3>🧑‍💻 この会について</h3>\n<ul>\n<li>作業ジャンル自由（プログラミング・資格勉強・個人開発・読書など）</li>\n<li>初心者歓迎</li>\n<li>入退室自由</li>\n<li>会話OK（作業優先・静かめな雰囲気）</li>\n<li>主催者も一参加者として作業しています</li>\n<li>Wi-Fiあり</li>\n<li>電源あり</li>\n<li>簡単なお菓子あり</li>\n</ul>\n<p>簡単な自己紹介はありますが、無理な交流はありません。</p>\n<h3>⏰ 当日の流れ（目安）</h3>\n<p>14:00〜18:00の4時間で開催します。途中参加・途中退出OKです。</p>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>13:30</td>\n<td>開場（準備でき次第入室可能）</td>\n</tr>\n<tr>\n<td>14:00</td>\n<td>開始</td>\n</tr>\n<tr>\n<td>14:10</td>\n<td>簡単な説明・軽い自己紹介 → 作業開始</td>\n</tr>\n<tr>\n<td>15:00</td>\n<td>休憩・雑談（任意）</td>\n</tr>\n<tr>\n<td>15:30</td>\n<td>作業再開</td>\n</tr>\n<tr>\n<td>17:00</td>\n<td>今日やったこと＋今年の振り返り・来年やりたいことを一言共有（任意）</td>\n</tr>\n<tr>\n<td>18:00</td>\n<td>完全撤収</td>\n</tr>\n</tbody>\n</table>\n<p>※途中参加・途中退出OKです。</p>\n<h3>👥 こんな人におすすめ</h3>\n<ul>\n<li>赤羽・北区周辺に住んでいる方</li>\n<li>休日に集中できる場所がほしい方</li>\n<li>ゆるく人と繋がりたい方</li>\n<li>もくもく会が初めての方</li>\n<li>作業習慣を作りたい方</li>\n<li>年末に今年の作業を片付けたい方</li>\n</ul>\n<p>北区以外の方の参加も歓迎です！</p>\n<h3>ℹ️ 参加方法について（重要）</h3>\n<p>参加登録後、Connpassの参加者向け情報にて Discordサーバーの招待リンクをお送りします。</p>\n<p>当日の連絡・お知らせはDiscordで行います。当日の連絡のために、Discordへの参加をお願いします。</p>\n<h3>⚠️ 注意事項</h3>\n<ul>\n<li>営業・勧誘・ナンパ目的での参加はご遠慮ください</li>\n<li>他の参加者の作業を妨げる行為はお控えください</li>\n<li>大きな音や通話を行う場合はイヤホンをご利用ください</li>\n<li>静かな作業環境づくりにご協力ください</li>\n<li>写真撮影を行う場合は、必ず本人の許可をお願いします</li>\n<li>貴重品の管理は各自でお願いいたします</li>\n<li>主催者の判断で参加をお断りする場合があります</li>\n</ul>\n<h3>👤 主催者について</h3>\n<p>赤羽在住のフロントエンドエンジニアです。</p>\n<p>普段はフロントエンド開発をしながら個人開発や技術学習をしています。</p>\n<p>「近所で気軽に作業できる場所があったらいいな」と思い、このもくもく会を始めました。</p>\n<p>主催者自身も参加者として作業していますので、初めての方も気軽にどうぞ。</p>\n<p>GitHub： <a href=\"https://github.com/illionillion\" rel=\"nofollow\">https://github.com/illionillion</a></p>\n<p>X： <a href=\"https://x.com/Sei_engineer\" rel=\"nofollow\">https://x.com/Sei_engineer</a></p>\n<h3>これまでの様子</h3>\n<p>前回（#10）は過去一の人数でぎっちり作業会。1時間延長で集中しやすく、プロポーザル作業も進められました。雑談では脆弱性・テックカンファ・キーボード・引っ越しの話など。</p>\n<p><a href=\"https://x.com/Sei_engineer/status/2116473952310845859\" rel=\"nofollow\">https://x.com/Sei_engineer/status/2116473952310845859</a></p>",
-      "url": "https://akabane-yurumoku.connpass.com/event/413473/",
-      "image_url": "https://media.connpass.com/thumbs/34/fa/34fa441b8ad50acaa6303dc3cd37fe1d.png",
-      "hash_tag": "",
-      "started_at": "2026-12-26T14:00:00+09:00",
-      "ended_at": "2026-12-26T18:00:00+09:00",
-      "published_at": "2026-11-17T13:27:57+09:00",
-      "limit": 16,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 17436,
-        "subdomain": "akabane-yurumoku",
-        "title": "北区・赤羽エンジニアゆるもく会",
-        "url": "https://akabane-yurumoku.connpass.com/"
-      },
-      "address": "東京都北区赤羽2-45-8",
-      "place": "ファーストビル赤羽 2０1号室 ルームA",
-      "lat": "35.781451600000",
-      "lon": "139.723336900000",
-      "owner_id": 648156,
-      "owner_nickname": "dimyasvariant",
-      "owner_display_name": "Sei",
-      "accepted": 12,
-      "waiting": 0,
-      "updated_at": "2026-11-17T13:27:57+09:00"
     },
     {
       "id": 414613,
@@ -237,6 +206,37 @@
       "updated_at": "2026-12-25T22:03:55+09:00"
     },
     {
+      "id": 413473,
+      "title": "【北区・赤羽】ゆるもく会 #12 忘年もくもく会｜初心者歓迎・作業/勉強/読書OK",
+      "catch": "2026年最後のゆるもく会。赤羽・北区周辺のゆるいもくもく会です。初心者歓迎・入退室自由。",
+      "description": "<h2>赤羽ゆるもく会 #12 忘年もくもく会｜初心者歓迎・作業/勉強/読書OK</h2>\n<p>2026年最後のゆるもく会です🎍\n今年やり残した作業を片付けたり、来年に向けて手を動かしたり、いつも通りゆるく作業しながら一年を締めくくりましょう。</p>\n<p>赤羽・北区周辺で「近所でふらっと来れる作業場所」があったらいいなと思い、ゆるいもくもく会を始めました。</p>\n<p>土日の昼に集まり、それぞれがやりたい作業や勉強をするシンプルな会です。\nエンジニアに限らず、学習・制作・読書など何でもOKです。</p>\n<p>「家だと集中できない」\n「近所で作業仲間がほしい」\n「ゆるく人と繋がれる場所がほしい」</p>\n<p>そんな方はぜひ気軽に参加してください。</p>\n<p>気軽に参加できるゆるい作業会です☕</p>\n<h3>💴 参加費</h3>\n<p>1000円（会場費・お菓子代込み）</p>\n<h3>🧑‍💻 この会について</h3>\n<ul>\n<li>作業ジャンル自由（プログラミング・資格勉強・個人開発・読書など）</li>\n<li>初心者歓迎</li>\n<li>入退室自由</li>\n<li>会話OK（作業優先・静かめな雰囲気）</li>\n<li>主催者も一参加者として作業しています</li>\n<li>Wi-Fiあり</li>\n<li>電源あり</li>\n<li>簡単なお菓子あり</li>\n</ul>\n<p>簡単な自己紹介はありますが、無理な交流はありません。</p>\n<h3>⏰ 当日の流れ（目安）</h3>\n<p>14:00〜18:00の4時間で開催します。途中参加・途中退出OKです。</p>\n<table>\n<thead>\n<tr>\n<th>時間</th>\n<th>内容</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>13:30</td>\n<td>開場（準備でき次第入室可能）</td>\n</tr>\n<tr>\n<td>14:00</td>\n<td>開始</td>\n</tr>\n<tr>\n<td>14:10</td>\n<td>簡単な説明・軽い自己紹介 → 作業開始</td>\n</tr>\n<tr>\n<td>15:00</td>\n<td>休憩・雑談（任意）</td>\n</tr>\n<tr>\n<td>15:30</td>\n<td>作業再開</td>\n</tr>\n<tr>\n<td>17:00</td>\n<td>今日やったこと＋今年の振り返り・来年やりたいことを一言共有（任意）</td>\n</tr>\n<tr>\n<td>18:00</td>\n<td>完全撤収</td>\n</tr>\n</tbody>\n</table>\n<p>※途中参加・途中退出OKです。</p>\n<h3>👥 こんな人におすすめ</h3>\n<ul>\n<li>赤羽・北区周辺に住んでいる方</li>\n<li>休日に集中できる場所がほしい方</li>\n<li>ゆるく人と繋がりたい方</li>\n<li>もくもく会が初めての方</li>\n<li>作業習慣を作りたい方</li>\n<li>年末に今年の作業を片付けたい方</li>\n</ul>\n<p>北区以外の方の参加も歓迎です！</p>\n<h3>ℹ️ 参加方法について（重要）</h3>\n<p>参加登録後、Connpassの参加者向け情報にて Discordサーバーの招待リンクをお送りします。</p>\n<p>当日の連絡・お知らせはDiscordで行います。当日の連絡のために、Discordへの参加をお願いします。</p>\n<h3>⚠️ 注意事項</h3>\n<ul>\n<li>営業・勧誘・ナンパ目的での参加はご遠慮ください</li>\n<li>他の参加者の作業を妨げる行為はお控えください</li>\n<li>大きな音や通話を行う場合はイヤホンをご利用ください</li>\n<li>静かな作業環境づくりにご協力ください</li>\n<li>写真撮影を行う場合は、必ず本人の許可をお願いします</li>\n<li>貴重品の管理は各自でお願いいたします</li>\n<li>主催者の判断で参加をお断りする場合があります</li>\n</ul>\n<h3>👤 主催者について</h3>\n<p>赤羽在住のフロントエンドエンジニアです。</p>\n<p>普段はフロントエンド開発をしながら個人開発や技術学習をしています。</p>\n<p>「近所で気軽に作業できる場所があったらいいな」と思い、このもくもく会を始めました。</p>\n<p>主催者自身も参加者として作業していますので、初めての方も気軽にどうぞ。</p>\n<p>GitHub： <a href=\"https://github.com/illionillion\" rel=\"nofollow\">https://github.com/illionillion</a></p>\n<p>X： <a href=\"https://x.com/Sei_engineer\" rel=\"nofollow\">https://x.com/Sei_engineer</a></p>\n<h3>これまでの様子</h3>\n<p>前回（#10）は過去一の人数でぎっちり作業会。1時間延長で集中しやすく、プロポーザル作業も進められました。雑談では脆弱性・テックカンファ・キーボード・引っ越しの話など。</p>\n<p><a href=\"https://x.com/Sei_engineer/status/2116473952310845859\" rel=\"nofollow\">https://x.com/Sei_engineer/status/2116473952310845859</a></p>",
+      "url": "https://akabane-yurumoku.connpass.com/event/413473/",
+      "image_url": "https://media.connpass.com/thumbs/34/fa/34fa441b8ad50acaa6303dc3cd37fe1d.png",
+      "hash_tag": "",
+      "started_at": "2026-12-26T14:00:00+09:00",
+      "ended_at": "2026-12-26T18:00:00+09:00",
+      "published_at": "2026-11-17T13:27:57+09:00",
+      "limit": 16,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 17436,
+        "subdomain": "akabane-yurumoku",
+        "title": "北区・赤羽エンジニアゆるもく会",
+        "url": "https://akabane-yurumoku.connpass.com/"
+      },
+      "address": "東京都北区赤羽2-45-8",
+      "place": "ファーストビル赤羽 2０1号室 ルームA",
+      "lat": "35.781451600000",
+      "lon": "139.723336900000",
+      "owner_id": 648156,
+      "owner_nickname": "dimyasvariant",
+      "owner_display_name": "Sei",
+      "accepted": 11,
+      "waiting": 0,
+      "updated_at": "2026-11-17T13:27:57+09:00"
+    },
+    {
       "id": 412696,
       "title": "jus共催 第78回ゴリゴリゴリゴリシェル芸勉強会",
       "catch": "地獄のパズルです",
@@ -263,7 +263,7 @@
       "owner_id": 841146,
       "owner_nickname": "shellgei",
       "owner_display_name": "シェル芸勉強会",
-      "accepted": 28,
+      "accepted": 29,
       "waiting": 0,
       "updated_at": "2026-12-05T14:08:51+09:00"
     },
@@ -392,37 +392,6 @@
       "updated_at": "2026-12-25T10:35:47+09:00"
     },
     {
-      "id": 414857,
-      "title": "CoderDojo末広町 第94回 プレゼンテーションデイ",
-      "catch": "ITの聖地、秋葉原でプログラミング！",
-      "description": "<h2>CoderDojo末広町 第94回</h2>\n<p>CoderDojo末広町は、秋葉原で開催している子ども向け参加費無料のプログラミングクラブです。<br>\n基本的に毎月一回第4土曜日に行っています。<br></p>\n<p>プログラミングに興味を持っている子どもたちが集まり、Scratchでゲームを作ったり、micro:bitやRaspberry Piで電子工作をしたり、それぞれ自分のやりたいことを行い交流するための場所です。<br>\nAIを活用したり、AIコーディング(Vibe Coding)をする子どもたちも集まっています。<br></p>\n<p><font size=\"+1\" color=\"#d63384\"><b>冬休みプレゼンテーションデイ</b></font><br>\n<font color=\"#d63384\">\n12月は、通常より発表時間を長めに取り、皆さんのプレゼンテーションを中心に開催します。\n今年一年の自信作、いつもより詳しく説明したいものなど、内容は何でも構いません。\nこの機会に発表したい方は、ぜひ事前に準備のうえご参加ください。\n発表はしないけど他の子が何しているか聞いてみたいという方の参加も大歓迎です。\n</font></p>\n<h3>開催内容</h3>\n<p>日　時 　: 2026年12月26日（土）　10:00～12:00ごろ<br>\n参加費 　: 無料<br>\n参加条件 : 7歳から17歳ぐらい<br></p>\n<p>定　員 : <br>\n・ニンジャ（参加してくれる子どもたち）　10名ぐらい<br>\n・見学者・メンター（支援者）　5名ぐらい<br></p>\n<p>準備するもの : <br>\n・好奇心<br>\n・パソコンやタブレットがある方は持ってきてもらえると嬉しいです。<br>\n　数に限りはありますが貸出用のパソコンも用意していますので遠慮なくご利用ください。<br>\n　パソコン貸出希望の方は、申し込み時に「参加者(PC貸出あり)」から申請してください。<br></p>\n<hr>\n<p>CoderDojo 末広町(コーダーどうじょうすえひろちょう、 CoderDojo Suehirocho)は、\n子ども向けの「参加費無料(むりょう)のプログラミングクラブ」です。</p>\n<p>プログラミングでわからない事(こと)があったら、周(まわ)りの友達(ともだち)や、メンター(助言者(じょげんしゃ))と呼(よ)ばれるプログラミングが得意(とくい)な参加者(さんかしゃ)に教(おし)えてもらえますので、どなたでも楽(たの)しくプログラミングに触(ふ)れることができます。</p>\n<p>Scratchでゲームをつくったり、ｍBotというロボットカーを動（うご）かしてみたり、メンターの凄技（すごわざ）を体験（たいけん）したり、楽（たの）しくすすめていきます。</p>\n<h3>開催の様子</h3>\n<p>Facebookにて毎月の実施風景をアップしています。ご参考にしてください。<br>\nまた宜しければFacebookページのフォローもお願いします。</p>\n<p><a href=\"https://www.facebook.com/coderdojo.suehirocho.amulet/\" rel=\"nofollow\">https://www.facebook.com/coderdojo.suehirocho.amulet/</a></p>\n<h3>メンター・運営ボランティアについて</h3>\n<p>CoderDojoのサポートをしていただくメンターや、ボランティアを募集しています。<br>\nプログラミングのできる方や専門家でなくても構いません。<br>\nむしろ子どもや保護者と一緒に考えたり、励ますことができる方を歓迎します。<br>\nまた準備や後片付けの支援だけでも助かります。<br>\n活動を支援したいと考えている方、興味のある方の参加をお待ちしております。</p>\n<hr>\n<p><strong>CoderDojo Suehirocho は、<a href=\"https://coderdojo.jp/charter\" rel=\"nofollow\">CoderDojo 憲章</a>に則り、ボランティアと寄付、スポンサーからの支援で運営されています。<br>\nどなたでも無料で参加できますので、お気軽にご参加ご申込みください。<br>\n見学のご希望・メンターご希望の方も事前にご登録をお願いします。<br>\n質問や気になる点がございましたら、Connpassの[イベントへのお問い合わせ]や<a href=\"https://www.facebook.com/coderdojo.suehirocho.amulet/\" rel=\"nofollow\">Facebookページ</a>へメッセージかメールでご連絡ください。</strong></p>",
-      "url": "https://coderdojosuehirocho.connpass.com/event/414857/",
-      "image_url": "https://media.connpass.com/thumbs/bf/ee/bfee9bfcf0783ecb48648af46463f8db.png",
-      "hash_tag": "coderdojosuehirocho",
-      "started_at": "2026-12-26T10:00:00+09:00",
-      "ended_at": "2026-12-26T12:00:00+09:00",
-      "published_at": "2026-12-01T12:23:36+09:00",
-      "limit": 24,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 8400,
-        "subdomain": "coderdojosuehirocho",
-        "title": "CoderDojo末広町@アミュレット",
-        "url": "https://coderdojosuehirocho.connpass.com/"
-      },
-      "address": "東京都千代田区外神田３ー５ー１１",
-      "place": "神田キリスト教会　１階ホール",
-      "lat": "35.701910300000",
-      "lon": "139.770293000000",
-      "owner_id": 277091,
-      "owner_nickname": "MitsuruIchikawa",
-      "owner_display_name": "MitsuruIchikawa",
-      "accepted": 7,
-      "waiting": 0,
-      "updated_at": "2026-12-01T12:23:36+09:00"
-    },
-    {
       "id": 416084,
       "title": "個人開発者のもくもく会 Part217 in 渋谷",
       "catch": "カフェでもくもく 途中退室OK 言語、プラットフォーム不問",
@@ -430,12 +399,12 @@
       "url": "https://k-dev.connpass.com/event/416084/",
       "image_url": "https://media.connpass.com/thumbs/07/1b/071bf88930ed85121eb4245da546912b.png",
       "hash_tag": "KDev",
-      "started_at": "2026-12-26T10:00:00+09:00",
-      "ended_at": "2026-12-26T18:00:00+09:00",
+      "started_at": "2026-12-26T10:30:00+09:00",
+      "ended_at": "2026-12-26T19:00:00+09:00",
       "published_at": "2026-12-12T23:07:02+09:00",
       "limit": 8,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 6766,
         "subdomain": "k-dev",
@@ -451,7 +420,38 @@
       "owner_display_name": "Ryosuke Tamura",
       "accepted": 6,
       "waiting": 0,
-      "updated_at": "2026-12-23T11:49:31+09:00"
+      "updated_at": "2026-12-26T09:09:19+09:00"
+    },
+    {
+      "id": 414857,
+      "title": "CoderDojo末広町 第94回 プレゼンテーションデイ",
+      "catch": "ITの聖地、秋葉原でプログラミング！",
+      "description": "<h2>CoderDojo末広町 第94回</h2>\n<p>CoderDojo末広町は、秋葉原で開催している子ども向け参加費無料のプログラミングクラブです。<br>\n基本的に毎月一回第4土曜日に行っています。<br></p>\n<p>プログラミングに興味を持っている子どもたちが集まり、Scratchでゲームを作ったり、micro:bitやRaspberry Piで電子工作をしたり、それぞれ自分のやりたいことを行い交流するための場所です。<br>\nAIを活用したり、AIコーディング(Vibe Coding)をする子どもたちも集まっています。<br></p>\n<p><font size=\"+1\" color=\"#d63384\"><b>冬休みプレゼンテーションデイ</b></font><br>\n<font color=\"#d63384\">\n12月は、通常より発表時間を長めに取り、皆さんのプレゼンテーションを中心に開催します。\n今年一年の自信作、いつもより詳しく説明したいものなど、内容は何でも構いません。\nこの機会に発表したい方は、ぜひ事前に準備のうえご参加ください。\n発表はしないけど他の子が何しているか聞いてみたいという方の参加も大歓迎です。\n</font></p>\n<h3>開催内容</h3>\n<p>日　時 　: 2026年12月26日（土）　10:00～12:00ごろ<br>\n参加費 　: 無料<br>\n参加条件 : 7歳から17歳ぐらい<br></p>\n<p>定　員 : <br>\n・ニンジャ（参加してくれる子どもたち）　10名ぐらい<br>\n・見学者・メンター（支援者）　5名ぐらい<br></p>\n<p>準備するもの : <br>\n・好奇心<br>\n・パソコンやタブレットがある方は持ってきてもらえると嬉しいです。<br>\n　数に限りはありますが貸出用のパソコンも用意していますので遠慮なくご利用ください。<br>\n　パソコン貸出希望の方は、申し込み時に「参加者(PC貸出あり)」から申請してください。<br></p>\n<hr>\n<p>CoderDojo 末広町(コーダーどうじょうすえひろちょう、 CoderDojo Suehirocho)は、\n子ども向けの「参加費無料(むりょう)のプログラミングクラブ」です。</p>\n<p>プログラミングでわからない事(こと)があったら、周(まわ)りの友達(ともだち)や、メンター(助言者(じょげんしゃ))と呼(よ)ばれるプログラミングが得意(とくい)な参加者(さんかしゃ)に教(おし)えてもらえますので、どなたでも楽(たの)しくプログラミングに触(ふ)れることができます。</p>\n<p>Scratchでゲームをつくったり、ｍBotというロボットカーを動（うご）かしてみたり、メンターの凄技（すごわざ）を体験（たいけん）したり、楽（たの）しくすすめていきます。</p>\n<h3>開催の様子</h3>\n<p>Facebookにて毎月の実施風景をアップしています。ご参考にしてください。<br>\nまた宜しければFacebookページのフォローもお願いします。</p>\n<p><a href=\"https://www.facebook.com/coderdojo.suehirocho.amulet/\" rel=\"nofollow\">https://www.facebook.com/coderdojo.suehirocho.amulet/</a></p>\n<h3>メンター・運営ボランティアについて</h3>\n<p>CoderDojoのサポートをしていただくメンターや、ボランティアを募集しています。<br>\nプログラミングのできる方や専門家でなくても構いません。<br>\nむしろ子どもや保護者と一緒に考えたり、励ますことができる方を歓迎します。<br>\nまた準備や後片付けの支援だけでも助かります。<br>\n活動を支援したいと考えている方、興味のある方の参加をお待ちしております。</p>\n<hr>\n<p><strong>CoderDojo Suehirocho は、<a href=\"https://coderdojo.jp/charter\" rel=\"nofollow\">CoderDojo 憲章</a>に則り、ボランティアと寄付、スポンサーからの支援で運営されています。<br>\nどなたでも無料で参加できますので、お気軽にご参加ご申込みください。<br>\n見学のご希望・メンターご希望の方も事前にご登録をお願いします。<br>\n質問や気になる点がございましたら、Connpassの[イベントへのお問い合わせ]や<a href=\"https://www.facebook.com/coderdojo.suehirocho.amulet/\" rel=\"nofollow\">Facebookページ</a>へメッセージかメールでご連絡ください。</strong></p>",
+      "url": "https://coderdojosuehirocho.connpass.com/event/414857/",
+      "image_url": "https://media.connpass.com/thumbs/bf/ee/bfee9bfcf0783ecb48648af46463f8db.png",
+      "hash_tag": "coderdojosuehirocho",
+      "started_at": "2026-12-26T10:00:00+09:00",
+      "ended_at": "2026-12-26T12:00:00+09:00",
+      "published_at": "2026-12-01T12:23:36+09:00",
+      "limit": 24,
+      "event_type": "participation",
+      "open_status": "open",
+      "group": {
+        "id": 8400,
+        "subdomain": "coderdojosuehirocho",
+        "title": "CoderDojo末広町@アミュレット",
+        "url": "https://coderdojosuehirocho.connpass.com/"
+      },
+      "address": "東京都千代田区外神田３ー５ー１１",
+      "place": "神田キリスト教会　１階ホール",
+      "lat": "35.701910300000",
+      "lon": "139.770293000000",
+      "owner_id": 277091,
+      "owner_nickname": "MitsuruIchikawa",
+      "owner_display_name": "MitsuruIchikawa",
+      "accepted": 8,
+      "waiting": 0,
+      "updated_at": "2026-12-01T12:23:36+09:00"
     },
     {
       "id": 416700,
@@ -466,7 +466,7 @@
       "published_at": "2026-12-19T13:24:11+09:00",
       "limit": 6,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 11642,
         "subdomain": "techmokmok",
@@ -497,7 +497,7 @@
       "published_at": "2026-11-04T08:18:23+09:00",
       "limit": 12,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 14409,
         "subdomain": "coderdojo-nihonbashi",
