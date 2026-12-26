@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T00:26:21.269114+09:00",
+  "fetched_at": "2026-12-27T04:50:27.645863+09:00",
   "date": "20261227",
   "count": 9,
   "events": [
@@ -247,7 +247,7 @@
       "owner_id": 203326,
       "owner_nickname": "coderdojo-akabane",
       "owner_display_name": "CoderDojo赤羽",
-      "accepted": 8,
+      "accepted": 9,
       "waiting": 0,
       "updated_at": "2026-12-08T20:40:37+09:00"
     },
