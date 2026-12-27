@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T08:15:42.351632+09:00",
+  "fetched_at": "2026-12-27T12:42:26.673933+09:00",
   "date": "20261227",
   "count": 9,
   "events": [
@@ -38,7 +38,7 @@
       "id": 415641,
       "title": "第12回 HackSick LT会",
       "catch": "LT&忘年会　〜ゆく年くる年〜",
-      "description": "<h1>すべての技術を楽しむ！HackSickの第12回LT会</h1>\n<ul>\n<li>場所：ロボスタディオン　様</li>\n<li>日程：12/27 Sun.</li>\n<li>時間 : 11:00~21:00 出入り自由</li>\n<li>コアタイム: 18:00〜19:00<br>\n発表参加者様はコアタイム中の参加をお願いします.     </li>\n<li>内容：<strong>技術</strong> に関連する内容ならなんでもOK！</li>\n<li>現地参加費用 : 1000円\n飲食物の持ち込みは自由です！</li>\n</ul>\n<p>※本会は録画なしの予定です．</p>\n<h2>登壇者紹介</h2>\n<ul>\n<li>霧峰 雫（<a href=\"https://x.com/kirimine170\" rel=\"nofollow\">@kirimine170</a>）<ul>\n<li>テーマ：HackSick活動報告</li>\n</ul>\n</li>\n</ul>\n<h2>発表募集</h2>\n<ul>\n<li>募集枠：3枠程度</li>\n<li>募集締切：12/25 Fri. 23:59</li>\n<li>メインテーマ：『LT&amp;忘年会　〜ゆく年くる年〜』</li>\n<li>募集内容：<ul>\n<li>タイトル（仮でもOK！）</li>\n<li>内容（ギリギリまで悩んでもOK！「悩み中…」と記入ください！</li>\n<li>希望持ち時間（10〜20分）</li>\n</ul>\n</li>\n</ul>\n<p>入力フォーム：<a href=\"https://forms.gle/h1yFVMVxQDGsU6ZYA\" rel=\"nofollow\">登壇者募集フォームはこちら！</a></p>\n<p>ちゃんとした成果やスライドがないとダメ〜！ってことはありません！<br>\n最近の開発で悩んでることとか，作ってみたアプリとかハードウェアを共有する時間でもOKです！<br>\n画面共有でも，プレゼン資料でも，カメラでの発表でも！</p>\n<p>メインテーマから逸れてしまう内容でも，どうしても見てほしい！聞いてほしい！場合は応募OKです！</p>",
+      "description": "<h1>すべての技術を楽しむ！HackSickの第12回LT会</h1>\n<ul>\n<li>場所：ロボスタディオン 様（東京都千代田区外神田6丁目11-16 GMビル1階）</li>\n<li>日程：12/27 Sun.</li>\n<li>時間：11:00〜21:00 出入り自由</li>\n<li>コアタイム（LT会）：18:00〜19:00\n  発表参加者様はコアタイム中の参加をお願いします．</li>\n<li>内容：<strong>技術</strong> に関連する内容ならなんでもOK！</li>\n<li>現地参加費用：1,000円\n  飲食物の持ち込みは自由です！</li>\n</ul>\n<p>※本会は録画なしの予定です．</p>\n<h2>登壇者紹介</h2>\n<ul>\n<li><strong>霧峰 雫</strong>（<a href=\"https://x.com/kirimine170\" rel=\"nofollow\">@kirimine170</a>）<ul>\n<li>テーマ：HackSick活動報告</li>\n</ul>\n</li>\n<li><strong>船橋 穂天</strong>（<a href=\"https://x.com/hotaka_0908\" rel=\"nofollow\">@hotaka_0908</a>）<ul>\n<li>テーマ：中国深圳で見たテクノロジー🇨🇳</li>\n<li>概要：先週深圳で体験してきたテクノロジーや，現地で買った謎ガジェット・muse charm などを紹介します（10〜15分）</li>\n</ul>\n</li>\n<li><strong>Plenaire（Victor）</strong>（<a href=\"https://x.com/Plenaire\" rel=\"nofollow\">@Plenaire</a>）<ul>\n<li>テーマ：AI VTuber「てふてふ えいろんうい」の紹介</li>\n<li>概要：クラウドAIを使わず自宅PCだけで動くAIキャラクター「てふてふ えいろんうい（<a href=\"https://x.com/EilonwyVT\" rel=\"nofollow\">@EilonwyVT</a>）」の個人開発について紹介します（10分）</li>\n</ul>\n</li>\n<li><strong>grassmixer（Zin）</strong>（<a href=\"https://x.com/ZinZin01833015\" rel=\"nofollow\">@ZinZin01833015</a>）<ul>\n<li>テーマ：テキサスホールデムポーカーってどんなゲーム？</li>\n<li>概要：確率と統計に基づいた今流行りの頭脳戦を楽しんでみよう</li>\n</ul>\n</li>\n</ul>\n<h2>忘年会・ポーカー試験実施について</h2>\n<p>LT会のあとはそのまま忘年会として，<strong>HackSick オリジナルトランプ</strong>を使ったポーカー（テキサスホールデム）の試験実施も行います！\n金銭を賭けないアミューズメント形式なので，ルールを知らない方もLTの解説を聞いてからそのまま気軽に参加できます．</p>\n<h2>当日参加について</h2>\n<p>事前登壇募集は締め切りましたが，<strong>聞くだけ参加・当日参加は大歓迎</strong>です！\n年末にふらっと秋葉原へ遊びに来てください．時間に余裕があれば当日の飛び込みLTも歓迎します．</p>",
       "url": "https://hacksick.connpass.com/event/415641/",
       "image_url": "https://media.connpass.com/thumbs/16/f4/16f45eea23e5733417826857bc168c11.png",
       "hash_tag": "HackSick",
@@ -61,9 +61,9 @@
       "owner_id": 775273,
       "owner_nickname": "kirimine170",
       "owner_display_name": "霧峰 雫/Shizuku Kirimine",
-      "accepted": 9,
+      "accepted": 12,
       "waiting": 0,
-      "updated_at": "2026-12-12T19:23:24+09:00"
+      "updated_at": "2026-12-27T09:46:23+09:00"
     },
     {
       "id": 415776,
@@ -92,7 +92,7 @@
       "owner_id": 30439,
       "owner_nickname": "kitazaki",
       "owner_display_name": "kitazaki",
-      "accepted": 7,
+      "accepted": 8,
       "waiting": 0,
       "updated_at": "2026-12-17T15:49:03+09:00"
     },
@@ -202,7 +202,7 @@
       "published_at": "2026-12-26T12:18:48+09:00",
       "limit": 8,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 966,
         "subdomain": "devmorning",
@@ -233,7 +233,7 @@
       "published_at": "2026-12-08T20:40:37+09:00",
       "limit": 16,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 5599,
         "subdomain": "coderdojo-akabane",
