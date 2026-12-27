@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T12:42:26.673933+09:00",
+  "fetched_at": "2026-12-27T19:52:03.867235+09:00",
   "date": "20261227",
   "count": 9,
   "events": [
@@ -16,7 +16,7 @@
       "published_at": "2026-11-29T00:32:45+09:00",
       "limit": 14,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 18215,
         "subdomain": "26er-newgrad-eng",
@@ -47,7 +47,7 @@
       "published_at": "2026-12-12T15:07:24+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 17320,
         "subdomain": "hacksick",
@@ -61,7 +61,7 @@
       "owner_id": 775273,
       "owner_nickname": "kirimine170",
       "owner_display_name": "霧峰 雫/Shizuku Kirimine",
-      "accepted": 12,
+      "accepted": 13,
       "waiting": 0,
       "updated_at": "2026-12-27T09:46:23+09:00"
     },
@@ -69,16 +69,16 @@
       "id": 415776,
       "title": "IoTLT アドカレ2026年振り返り忘年会 （※日程変更）",
       "catch": "アドベントカレンダー振り返り vol142",
-      "description": "<h3><font color=\"red\">イベントの開催に関するお知らせ</font></h3>\n<p><font color=\"red\"><b>\n※ 12/26を予定していましたが、諸事情により12/27に変更になりました。\n</b></font></p><b>\n<h2>業界初?! IoT縛りの勉強会/LT会です！</h2>\n<p>IoT領域には関連する幅広い知識や技術があります。\nまた、アイディアやインスピレーションも重要です。</p>\n<p>この会は個々が持っている知識や開発していることの情報共有や発信の場になります。 <br></p>\n<p><strong>IoTに興味のある、ハードウェア/Webエンジニアの方を中心にどなたでもご参加できます！</strong></p>\n<h2>開催前後の交流ためのFBグループもあります！</h2>\n<p><a href=\"https://www.facebook.com/groups/IoTLT\" rel=\"nofollow\">https://www.facebook.com/groups/IoTLT</a> <br>\n情報はこちらで流れてるので是非ご参加下さい！</p>\n<h2>今回はラジオ配信がメイン</h2>\n<p>今年の <strong>IoTLTアドベントカレンダーを振り返り</strong> ながらみんなでおしゃべりする会です。</p>\n<blockquote>\n<p><a href=\"https://qiita.com/advent-calendar/2025/iotlt\" rel=\"nofollow\">https://qiita.com/advent-calendar/2025/iotlt</a></p>\n</blockquote>\n<p>今回はこの内容を配信していきます。</p>\n<p>IoTLTによく参加してくださっている人、アドベントカレンダーに参加した人、IoTLTに参加したことないけど少し気になった人などどなたでもお越しください。</p>\n<h2>出演者</h2>\n<ul>\n<li>司会: のびすけ (IoTLT主催 / プロトアウトスタジオ)</li>\n<li>コメンテーター: ちーきく、ざっきー、とよた、みそ</li>\n<li>ゲストコメンテーター:  他に誰か来るかも</li>\n</ul>\n<h2>タイムテーブルWIP</h2>\n<p>** ゆるく調整中ですので、前後する場合があります。**</p>\n<ul>\n<li>17:30頃スタートの予定</li>\n<li>21:00頃終わりの予定</li>\n</ul>\n<h2>オンライン会場</h2>\n<p><a href=\"https://www.youtube.com/@IoTLT\" rel=\"nofollow\">IoTLTのYoutubeチャンネル</a>で配信します。</p>\n<p>配信URLはこちらになります！17:30頃から開始します！</p>\n<blockquote>\n<p><a href=\"https://youtube.com/live/plcHAkdctL0\" rel=\"nofollow\">https://youtube.com/live/plcHAkdctL0</a></p>\n</blockquote>\n<p>開始時間になったらツイートなどで案内します。 -&gt; <a href=\"https://twitter.com/hashtag/iotlt?src=hashtag_click&amp;f=live\" rel=\"nofollow\">#iotlt</a> </p>\n<p><strong>チャンネル登録してくれると嬉しいです。</strong></p>\n<h2>過去のイベント</h2>\n<ul>\n<li>2020年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/199665\" rel=\"nofollow\">https://iotlt.connpass.com/event/199665</a></li>\n</ul>\n</li>\n<li>2021年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/235073/\" rel=\"nofollow\">https://iotlt.connpass.com/event/235073/</a></li>\n</ul>\n</li>\n<li>2022年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/268256/\" rel=\"nofollow\">https://iotlt.connpass.com/event/268256/</a></li>\n</ul>\n</li>\n<li>2023年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/304581/\" rel=\"nofollow\">https://iotlt.connpass.com/event/304581/</a></li>\n</ul>\n</li>\n<li>2024年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/339941/\" rel=\"nofollow\">https://iotlt.connpass.com/event/339941/</a></li>\n</ul>\n</li>\n<li>2025年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/378118/\" rel=\"nofollow\">https://iotlt.connpass.com/event/378118/</a></li>\n</ul>\n</li>\n<li>その他ラジオ<ul>\n<li><a href=\"https://open.spotify.com/show/5a3d6ly5sYmZKXFJMrLwof\" rel=\"nofollow\">https://open.spotify.com/show/5a3d6ly5sYmZKXFJMrLwof</a></li>\n</ul>\n</li>\n</ul>\n<h3>登壇希望者はSNSなどでコメントください！</h3>\n<p>基本はラジオ配信ですがLTしたい方がいたら飛び込みOKです！</p>\n<p><a href=\"https://www.facebook.com/groups/IoTLT\" rel=\"nofollow\">IoTLTのFBグループ</a>の本イベントの募集投稿にコメントください！(スピンオフ企画など似ているけど別のイベントもあるので日程やリンクなどをよく確認下さい。)</p>\n<p>( <a href=\"https://www.facebook.com/groups/IoTLT/posts/2146337688870667/\" rel=\"nofollow\">こちら</a>が直リンクですがたまに見れないときあります。)</p>\n<p>※Facebookやってないよーって方は、<a href=\"https://line.me/ti/g2/vIa52QN-F4obgNAt5PoQSw\" rel=\"nofollow\">LINEのオープンチャット</a>や<a href=\"https://twitter.com/n0bisuke\" rel=\"nofollow\">Twitter</a>や<a href=\"https://twitter.com/i/communities/1501744700596043776\" rel=\"nofollow\">TwitterのIoTLTコミュニティ</a>などでも問い合わせ下さい。</p>\n<h2>主催</h2>\n<h3>プロトタイピング専門スクール プロトアウトスタジオ 菅原のびすけ</h3>\n<ul>\n<li>2019年4月からプロトタイピング専門スクール「<a href=\"https://protoout.studio\" rel=\"nofollow\">プロトアウトスタジオ</a>」スタートしました。</li>\n<li><a href=\"https://prtimes.jp/main/html/rd/p/000000005.000020328.html\" rel=\"nofollow\">プログラミング学習はもう古い。「令和」時代のイノベーションを担う日本初のプロトタイピング専門スクールを開校</a></li>\n<li><a href=\"https://note.mu/n0bisuke/n/n214f041ee558\" rel=\"nofollow\">「プログラミング学習はもう古い」って言ってしまった件について</a></li>\n</ul>\n<h2>諸注意</h2>\n<ul>\n<li>イベント内容は一部変更になる可能性がございます。</li>\n<li>イベント当日の様子は後日何らかの媒体にて公開させていただくことがございます。</li>\n<li>お申込後運営都合によりご参加をキャンセルさせて頂く場合がございます。予めご了承頂けますようお願いいたします。</li>\n</ul></b>",
+      "description": "<h3><font color=\"red\">イベントの開催に関するお知らせ</font></h3>\n<p><font color=\"red\"><b>\n※ 12/26を予定していましたが、諸事情により12/27に変更になりました。\n</b></font></p><b>\n<h2>業界初?! IoT縛りの勉強会/LT会です！</h2>\n<p>IoT領域には関連する幅広い知識や技術があります。\nまた、アイディアやインスピレーションも重要です。</p>\n<p>この会は個々が持っている知識や開発していることの情報共有や発信の場になります。 <br></p>\n<p><strong>IoTに興味のある、ハードウェア/Webエンジニアの方を中心にどなたでもご参加できます！</strong></p>\n<h2>開催前後の交流ためのFBグループもあります！</h2>\n<p><a href=\"https://www.facebook.com/groups/IoTLT\" rel=\"nofollow\">https://www.facebook.com/groups/IoTLT</a> <br>\n情報はこちらで流れてるので是非ご参加下さい！</p>\n<h2>今回はラジオ配信がメイン</h2>\n<p>今年の <strong>IoTLTアドベントカレンダーを振り返り</strong> ながらみんなでおしゃべりする会です。</p>\n<blockquote>\n<p><a href=\"https://qiita.com/advent-calendar/2026/iotlt\" rel=\"nofollow\">https://qiita.com/advent-calendar/2026/iotlt</a></p>\n</blockquote>\n<p>今回はこの内容を配信していきます。</p>\n<p>IoTLTによく参加してくださっている人、アドベントカレンダーに参加した人、IoTLTに参加したことないけど少し気になった人などどなたでもお越しください。</p>\n<h2>出演者</h2>\n<ul>\n<li>司会: のびすけ (IoTLT主催 / プロトアウトスタジオ)</li>\n<li>コメンテーター: ちーきく、ざっきー、とよた、みそ</li>\n<li>ゲストコメンテーター:  他に誰か来るかも</li>\n</ul>\n<h2>タイムテーブルWIP</h2>\n<p>** ゆるく調整中ですので、前後する場合があります。**</p>\n<ul>\n<li>17:30頃スタートの予定</li>\n<li>21:00頃終わりの予定</li>\n</ul>\n<h2>オンライン会場</h2>\n<p><a href=\"https://www.youtube.com/@IoTLT\" rel=\"nofollow\">IoTLTのYoutubeチャンネル</a>で配信します。</p>\n<p>配信URLはこちらになります！17:30頃から開始します！</p>\n<blockquote>\n<p><a href=\"https://youtube.com/live/plcHAkdctL0\" rel=\"nofollow\">https://youtube.com/live/plcHAkdctL0</a></p>\n</blockquote>\n<p>開始時間になったらツイートなどで案内します。 -&gt; <a href=\"https://twitter.com/hashtag/iotlt?src=hashtag_click&amp;f=live\" rel=\"nofollow\">#iotlt</a> </p>\n<p><strong>チャンネル登録してくれると嬉しいです。</strong></p>\n<h2>過去のイベント</h2>\n<ul>\n<li>2020年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/199665\" rel=\"nofollow\">https://iotlt.connpass.com/event/199665</a></li>\n</ul>\n</li>\n<li>2021年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/235073/\" rel=\"nofollow\">https://iotlt.connpass.com/event/235073/</a></li>\n</ul>\n</li>\n<li>2022年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/268256/\" rel=\"nofollow\">https://iotlt.connpass.com/event/268256/</a></li>\n</ul>\n</li>\n<li>2023年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/304581/\" rel=\"nofollow\">https://iotlt.connpass.com/event/304581/</a></li>\n</ul>\n</li>\n<li>2024年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/339941/\" rel=\"nofollow\">https://iotlt.connpass.com/event/339941/</a></li>\n</ul>\n</li>\n<li>2025年の振り返り<ul>\n<li><a href=\"https://iotlt.connpass.com/event/378118/\" rel=\"nofollow\">https://iotlt.connpass.com/event/378118/</a></li>\n</ul>\n</li>\n<li>その他ラジオ<ul>\n<li><a href=\"https://open.spotify.com/show/5a3d6ly5sYmZKXFJMrLwof\" rel=\"nofollow\">https://open.spotify.com/show/5a3d6ly5sYmZKXFJMrLwof</a></li>\n</ul>\n</li>\n</ul>\n<h3>登壇希望者はSNSなどでコメントください！</h3>\n<p>基本はラジオ配信ですがLTしたい方がいたら飛び込みOKです！</p>\n<p><a href=\"https://www.facebook.com/groups/IoTLT\" rel=\"nofollow\">IoTLTのFBグループ</a>の本イベントの募集投稿にコメントください！(スピンオフ企画など似ているけど別のイベントもあるので日程やリンクなどをよく確認下さい。)</p>\n<p>( <a href=\"https://www.facebook.com/groups/IoTLT/posts/2146337688870667/\" rel=\"nofollow\">こちら</a>が直リンクですがたまに見れないときあります。)</p>\n<p>※Facebookやってないよーって方は、<a href=\"https://line.me/ti/g2/vIa52QN-F4obgNAt5PoQSw\" rel=\"nofollow\">LINEのオープンチャット</a>や<a href=\"https://twitter.com/n0bisuke\" rel=\"nofollow\">Twitter</a>や<a href=\"https://twitter.com/i/communities/1501744700596043776\" rel=\"nofollow\">TwitterのIoTLTコミュニティ</a>などでも問い合わせ下さい。</p>\n<h2>主催</h2>\n<h3>プロトタイピング専門スクール プロトアウトスタジオ 菅原のびすけ</h3>\n<ul>\n<li>2019年4月からプロトタイピング専門スクール「<a href=\"https://protoout.studio\" rel=\"nofollow\">プロトアウトスタジオ</a>」スタートしました。</li>\n<li><a href=\"https://prtimes.jp/main/html/rd/p/000000005.000020328.html\" rel=\"nofollow\">プログラミング学習はもう古い。「令和」時代のイノベーションを担う日本初のプロトタイピング専門スクールを開校</a></li>\n<li><a href=\"https://note.mu/n0bisuke/n/n214f041ee558\" rel=\"nofollow\">「プログラミング学習はもう古い」って言ってしまった件について</a></li>\n</ul>\n<h2>諸注意</h2>\n<ul>\n<li>イベント内容は一部変更になる可能性がございます。</li>\n<li>イベント当日の様子は後日何らかの媒体にて公開させていただくことがございます。</li>\n<li>お申込後運営都合によりご参加をキャンセルさせて頂く場合がございます。予めご了承頂けますようお願いいたします。</li>\n</ul></b>",
       "url": "https://iotlt.connpass.com/event/415776/",
-      "image_url": "https://media.connpass.com/thumbs/29/c0/29c0f4c3bc13b36e66e9a4f51434462c.png",
+      "image_url": "https://media.connpass.com/thumbs/01/34/0134c25067272a2abc87092e07cf70a8.png",
       "hash_tag": "iotlt",
       "started_at": "2026-12-27T17:00:00+09:00",
       "ended_at": "2026-12-27T20:30:00+09:00",
       "published_at": "2026-12-09T20:19:31+09:00",
       "limit": 39,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 1121,
         "subdomain": "iotlt",
@@ -92,9 +92,9 @@
       "owner_id": 30439,
       "owner_nickname": "kitazaki",
       "owner_display_name": "kitazaki",
-      "accepted": 8,
+      "accepted": 13,
       "waiting": 0,
-      "updated_at": "2026-12-17T15:49:03+09:00"
+      "updated_at": "2026-12-27T15:47:08+09:00"
     },
     {
       "id": 417102,
@@ -109,7 +109,7 @@
       "published_at": "2026-12-23T11:26:18+09:00",
       "limit": 3,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 15508,
         "subdomain": "datamoku",
@@ -140,7 +140,7 @@
       "published_at": "2026-12-15T18:01:57+09:00",
       "limit": 7,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 16671,
         "subdomain": "coderdojokinuta",
@@ -264,7 +264,7 @@
       "published_at": "2026-11-22T19:31:48+09:00",
       "limit": 6,
       "event_type": "participation",
-      "open_status": "open",
+      "open_status": "close",
       "group": {
         "id": 17413,
         "subdomain": "yokohama-agile",
