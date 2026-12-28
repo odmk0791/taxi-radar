@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T06:44:37.413726+09:00",
+  "fetched_at": "2026-12-28T10:51:40.685145+09:00",
   "date": "20261228",
   "count": 1,
   "events": [
@@ -30,7 +30,7 @@
       "owner_id": 1050069,
       "owner_nickname": "wokashi_jbi",
       "owner_display_name": "wokashi_jbi",
-      "accepted": 5,
+      "accepted": 4,
       "waiting": 0,
       "updated_at": "2026-12-07T13:24:11+09:00"
     }
