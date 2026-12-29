@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T05:29:54.357723+09:00",
+  "fetched_at": "2026-12-29T12:21:12.629362+09:00",
   "date": "20261229",
   "count": 8,
   "events": [
@@ -97,37 +97,6 @@
       "updated_at": "2026-12-17T19:41:43+09:00"
     },
     {
-      "id": 414841,
-      "title": "MyNA/JPUG/JPOUG合同勉強会",
-      "catch": "",
-      "description": "<p>12月29日(火)、<a href=\"https://www.mysql.gr.jp\" rel=\"nofollow\">日本MySQLユーザ会 (MyNA)</a>、<a href=\"https://www.postgresql.jp\" rel=\"nofollow\">日本PostgreSQLユーザ会 (JPUG)</a>、<a href=\"https://www.jpoug.org\" rel=\"nofollow\">Japan Oracle User Group (JPOUG)</a>の3団体がそろう、年末ならではの合同勉強会を開催します。</p>\n<p>テーマは「AI時代のPostgreSQLやMySQLへのコントリビューション」や「レプリケーション」などを候補に調整中で、聞いてみたい話題や質問も募集中です。どんな話が飛び出すかは、当日のお楽しみ！</p>\n<p>ライトニングトークでしゃべりたい方は、参加登録の際に「LTしたいかも枠」の選択をお願いします。すでに登録済みの方でライトニングトーク希望の場合は、管理者宛にメッセージをお願いします。</p>\n<h2>タイムテーブル(仮)</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">時間</th>\n<th style=\"text-align: left;\">タイトル/内容</th>\n<th style=\"text-align: left;\">登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">14:00</td>\n<td style=\"text-align: left;\">開場</td>\n<td style=\"text-align: left;\"></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">-15:00</td>\n<td style=\"text-align: left;\">歓談タイム？</td>\n<td style=\"text-align: left;\"></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">15:00-15:30</td>\n<td style=\"text-align: left;\">RDBMS比較 - OracleとPostgreSQLのMVCCの仕組み</td>\n<td style=\"text-align: left;\">JPOUG 渡部さん @wrcsus4</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">15:30-16:00</td>\n<td style=\"text-align: left;\">「ANALYZEしても・vCPUを増やしても直らない」176.6秒→0.27秒の正体 <br> 〜PostgreSQL 18 で解剖する「選択率の指数関数的崩壊」と Nested Loop + BitmapAnd の罠〜</td>\n<td style=\"text-align: left;\">Ryuho@着物</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">16:00-16:30</td>\n<td style=\"text-align: left;\">MySQLのレプリケーション - はじめに - （仮）</td>\n<td style=\"text-align: left;\">MyNA 瀬島さん @ts4th</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">16:30-17:00</td>\n<td style=\"text-align: left;\">PostgreSQLのレプリケーションあれこれ</td>\n<td style=\"text-align: left;\">澤田さん @masahiko_sawada</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">17:00-18:00</td>\n<td style=\"text-align: left;\">AI時代でのPostgreSQLやMySQLへのコントリビューション」<br> &amp; 澤田さんに質問タイム</td>\n<td style=\"text-align: left;\">澤田さん &amp;</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">18:00-19:00</td>\n<td style=\"text-align: left;\">ライトニングトーク「今年の推し技術 2026」</td>\n<td style=\"text-align: left;\">登壇者募集中</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">19:30-</td>\n<td style=\"text-align: left;\">懇親会へ移動</td>\n<td style=\"text-align: left;\">参加申込み終了</td>\n</tr>\n</tbody>\n</table>\n<h2>ライトニングトーク</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">#</th>\n<th style=\"text-align: left;\">タイトル/内容</th>\n<th style=\"text-align: left;\">登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">1</td>\n<td style=\"text-align: left;\">AIが生成したSQLをLeanで形式検証する話</td>\n<td style=\"text-align: left;\">@yuji_amanogawa</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">2</td>\n<td style=\"text-align: left;\">MySQLのUnicode実装おさらい (仮)</td>\n<td style=\"text-align: left;\">@RKajiyama</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">3</td>\n<td style=\"text-align: left;\">現状活動報告紹介 (仮)</td>\n<td style=\"text-align: left;\">木下さん buildup-db (Yasufumi Kinoshita)</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">4</td>\n<td style=\"text-align: left;\">GPU Direct StorageでRAID5/6のボリュームを読み出す話 (仮)</td>\n<td style=\"text-align: left;\">@kkaigai</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">5</td>\n<td style=\"text-align: left;\">CockroachDB の実行計画を眺めてみよう</td>\n<td style=\"text-align: left;\">こたつ&amp;&amp;みかん @kota2and3kan</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">6</td>\n<td style=\"text-align: left;\">ExaDB-D@AWS導入のフィードバック</td>\n<td style=\"text-align: left;\">@ora_gonsuke777</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<p>会場は14時からオープン予定。</p>\n<p>イベント後の飲み会へのお申し込みありがとうございました。</p>",
-      "url": "https://mysql.connpass.com/event/414841/",
-      "image_url": "https://media.connpass.com/thumbs/1e/05/1e05703349e3216af7ebb13f2be450bd.png",
-      "hash_tag": "",
-      "started_at": "2026-12-29T14:00:00+09:00",
-      "ended_at": "2026-12-29T21:00:00+09:00",
-      "published_at": "2026-12-01T18:42:17+09:00",
-      "limit": null,
-      "event_type": "participation",
-      "open_status": "preopen",
-      "group": {
-        "id": 8615,
-        "subdomain": "mysql",
-        "title": "MyNA(日本MySQLユーザ会)",
-        "url": "https://mysql.connpass.com/"
-      },
-      "address": "港区北青山2-5-8　オラクル青山センター",
-      "place": "日本オラクル 13F セミナールーム",
-      "lat": "35.671246100000",
-      "lon": "139.718562900000",
-      "owner_id": 58062,
-      "owner_nickname": "sakaik1",
-      "owner_display_name": "sakaik",
-      "accepted": 55,
-      "waiting": 0,
-      "updated_at": "2026-12-28T19:02:03+09:00"
-    },
-    {
       "id": 417510,
       "title": "【データサイエンスonly】もくもく会",
       "catch": "作業もデータサイエンス限定のもくもく会です！※「【データサイエンス好き】～」とは区別してます。",
@@ -159,6 +128,37 @@
       "updated_at": "2026-12-28T09:17:14+09:00"
     },
     {
+      "id": 414841,
+      "title": "MyNA/JPUG/JPOUG合同勉強会",
+      "catch": "",
+      "description": "<p>12月29日(火)、<a href=\"https://www.mysql.gr.jp\" rel=\"nofollow\">日本MySQLユーザ会 (MyNA)</a>、<a href=\"https://www.postgresql.jp\" rel=\"nofollow\">日本PostgreSQLユーザ会 (JPUG)</a>、<a href=\"https://www.jpoug.org\" rel=\"nofollow\">Japan Oracle User Group (JPOUG)</a>の3団体がそろう、年末ならではの合同勉強会を開催します。</p>\n<p>テーマは「AI時代のPostgreSQLやMySQLへのコントリビューション」や「レプリケーション」などを候補に調整中で、聞いてみたい話題や質問も募集中です。どんな話が飛び出すかは、当日のお楽しみ！</p>\n<p>ライトニングトークでしゃべりたい方は、参加登録の際に「LTしたいかも枠」の選択をお願いします。すでに登録済みの方でライトニングトーク希望の場合は、管理者宛にメッセージをお願いします。</p>\n<h2>タイムテーブル(仮)</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">時間</th>\n<th style=\"text-align: left;\">タイトル/内容</th>\n<th style=\"text-align: left;\">登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">14:00</td>\n<td style=\"text-align: left;\">開場</td>\n<td style=\"text-align: left;\"></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">-15:00</td>\n<td style=\"text-align: left;\">歓談タイム？</td>\n<td style=\"text-align: left;\"></td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">15:00-15:30</td>\n<td style=\"text-align: left;\">RDBMS比較 - OracleとPostgreSQLのMVCCの仕組み</td>\n<td style=\"text-align: left;\">JPOUG 渡部さん @wrcsus4</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">15:30-16:00</td>\n<td style=\"text-align: left;\">「ANALYZEしても・vCPUを増やしても直らない」176.6秒→0.27秒の正体 <br> 〜PostgreSQL 18 で解剖する「選択率の指数関数的崩壊」と Nested Loop + BitmapAnd の罠〜</td>\n<td style=\"text-align: left;\">Ryuho@着物</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">16:00-16:30</td>\n<td style=\"text-align: left;\">MySQLのレプリケーション - はじめに - （仮）</td>\n<td style=\"text-align: left;\">MyNA 瀬島さん @ts4th</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">16:30-17:00</td>\n<td style=\"text-align: left;\">PostgreSQLのレプリケーションあれこれ</td>\n<td style=\"text-align: left;\">澤田さん @masahiko_sawada</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">17:00-18:00</td>\n<td style=\"text-align: left;\">AI時代でのPostgreSQLやMySQLへのコントリビューション」<br> &amp; 澤田さんに質問タイム</td>\n<td style=\"text-align: left;\">澤田さん &amp;</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">18:00-19:00</td>\n<td style=\"text-align: left;\">ライトニングトーク「今年の推し技術 2026」</td>\n<td style=\"text-align: left;\">登壇者募集中</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">19:30-</td>\n<td style=\"text-align: left;\">懇親会へ移動</td>\n<td style=\"text-align: left;\">参加申込み終了</td>\n</tr>\n</tbody>\n</table>\n<h2>ライトニングトーク</h2>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">#</th>\n<th style=\"text-align: left;\">タイトル/内容</th>\n<th style=\"text-align: left;\">登壇者</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">1</td>\n<td style=\"text-align: left;\">AIが生成したSQLをLeanで形式検証する話</td>\n<td style=\"text-align: left;\">@yuji_amanogawa</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">2</td>\n<td style=\"text-align: left;\">MySQLのUnicode実装おさらい (仮)</td>\n<td style=\"text-align: left;\">@RKajiyama</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">3</td>\n<td style=\"text-align: left;\">現状活動報告紹介 (仮)</td>\n<td style=\"text-align: left;\">木下さん buildup-db (Yasufumi Kinoshita)</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">4</td>\n<td style=\"text-align: left;\">GPU Direct StorageでRAID5/6のボリュームを読み出す話 (仮)</td>\n<td style=\"text-align: left;\">@kkaigai</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">5</td>\n<td style=\"text-align: left;\">CockroachDB の実行計画を眺めてみよう</td>\n<td style=\"text-align: left;\">こたつ&amp;&amp;みかん @kota2and3kan</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">6</td>\n<td style=\"text-align: left;\">ExaDB-D@AWS導入のフィードバック</td>\n<td style=\"text-align: left;\">@ora_gonsuke777</td>\n</tr>\n</tbody>\n</table>\n<hr>\n<p>会場は14時からオープン予定。</p>\n<p>イベント後の飲み会へのお申し込みありがとうございました。</p>",
+      "url": "https://mysql.connpass.com/event/414841/",
+      "image_url": "https://media.connpass.com/thumbs/1e/05/1e05703349e3216af7ebb13f2be450bd.png",
+      "hash_tag": "",
+      "started_at": "2026-12-29T14:00:00+09:00",
+      "ended_at": "2026-12-29T21:00:00+09:00",
+      "published_at": "2026-12-01T18:42:17+09:00",
+      "limit": null,
+      "event_type": "participation",
+      "open_status": "preopen",
+      "group": {
+        "id": 8615,
+        "subdomain": "mysql",
+        "title": "MyNA(日本MySQLユーザ会)",
+        "url": "https://mysql.connpass.com/"
+      },
+      "address": "港区北青山2-5-8　オラクル青山センター",
+      "place": "日本オラクル 13F セミナールーム",
+      "lat": "35.671246100000",
+      "lon": "139.718562900000",
+      "owner_id": 58062,
+      "owner_nickname": "sakaik1",
+      "owner_display_name": "sakaik",
+      "accepted": 57,
+      "waiting": 0,
+      "updated_at": "2026-12-28T19:02:03+09:00"
+    },
+    {
       "id": 416460,
       "title": "AIと始めるビットコインアプリ開発超入門講座",
       "catch": "",
@@ -169,7 +169,7 @@
       "started_at": "2026-12-29T13:00:00+09:00",
       "ended_at": "2026-12-29T16:00:00+09:00",
       "published_at": "2026-12-16T17:36:22+09:00",
-      "limit": 10,
+      "limit": 5,
       "event_type": "participation",
       "open_status": "preopen",
       "group": null,
@@ -180,9 +180,9 @@
       "owner_id": 1050069,
       "owner_nickname": "wokashi_jbi",
       "owner_display_name": "wokashi_jbi",
-      "accepted": 3,
+      "accepted": 5,
       "waiting": 0,
-      "updated_at": "2026-12-16T17:36:22+09:00"
+      "updated_at": "2026-12-29T10:18:11+09:00"
     },
     {
       "id": 413524,
@@ -197,7 +197,7 @@
       "published_at": "2026-12-28T08:56:57+09:00",
       "limit": 1,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 16634,
         "subdomain": "kintech",
@@ -228,7 +228,7 @@
       "published_at": "2026-12-23T09:48:47+09:00",
       "limit": 10,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 16464,
         "subdomain": "tlug",
