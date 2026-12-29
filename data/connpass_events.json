@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T12:21:12.629362+09:00",
+  "fetched_at": "2026-12-29T20:53:28.638192+09:00",
   "date": "20261229",
   "count": 8,
   "events": [
@@ -16,7 +16,7 @@
       "published_at": "2026-12-15T15:31:13+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 8615,
         "subdomain": "mysql",
@@ -78,7 +78,7 @@
       "published_at": "2026-12-16T16:06:46+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 14632,
         "subdomain": "artifactnoise",
@@ -92,7 +92,7 @@
       "owner_id": 554,
       "owner_nickname": "nonNoise",
       "owner_display_name": "nonNoise",
-      "accepted": 10,
+      "accepted": 11,
       "waiting": 0,
       "updated_at": "2026-12-17T19:41:43+09:00"
     },
@@ -140,7 +140,7 @@
       "published_at": "2026-12-01T18:42:17+09:00",
       "limit": null,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 8615,
         "subdomain": "mysql",
@@ -154,7 +154,7 @@
       "owner_id": 58062,
       "owner_nickname": "sakaik1",
       "owner_display_name": "sakaik",
-      "accepted": 57,
+      "accepted": 56,
       "waiting": 0,
       "updated_at": "2026-12-28T19:02:03+09:00"
     },
@@ -171,7 +171,7 @@
       "published_at": "2026-12-16T17:36:22+09:00",
       "limit": 5,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": null,
       "address": "東京都新宿区四谷本塩町2-8",
       "place": "Tokyo Bitcoin Base",
