@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T10:02:56.282573+09:00",
+  "fetched_at": "2026-12-30T17:51:37.773124+09:00",
   "date": "20261230",
   "count": 1,
   "events": [
@@ -16,7 +16,7 @@
       "published_at": "2026-11-26T09:31:55+09:00",
       "limit": 30,
       "event_type": "participation",
-      "open_status": "open",
+      "open_status": "close",
       "group": {
         "id": 7679,
         "subdomain": "pycon-hiroshima",
