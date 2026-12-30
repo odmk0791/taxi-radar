@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T04:28:02.749493+09:00",
+  "fetched_at": "2026-12-30T10:02:56.282573+09:00",
   "date": "20261230",
   "count": 1,
   "events": [
@@ -16,7 +16,7 @@
       "published_at": "2026-11-26T09:31:55+09:00",
       "limit": 30,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "open",
       "group": {
         "id": 7679,
         "subdomain": "pycon-hiroshima",
@@ -30,7 +30,7 @@
       "owner_id": 3955,
       "owner_nickname": "24motz",
       "owner_display_name": "にしもつ",
-      "accepted": 5,
+      "accepted": 6,
       "waiting": 0,
       "updated_at": "2026-12-29T18:00:01+09:00"
     }
