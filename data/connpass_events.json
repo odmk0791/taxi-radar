@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T12:17:08.695319+09:00",
+  "fetched_at": "2026-12-31T20:47:55.633390+09:00",
   "date": "20261231",
   "count": 1,
   "events": [
@@ -16,7 +16,7 @@
       "published_at": "2026-12-16T15:03:34+09:00",
       "limit": 20,
       "event_type": "participation",
-      "open_status": "preopen",
+      "open_status": "close",
       "group": {
         "id": 3173,
         "subdomain": "megurovim",
@@ -30,7 +30,7 @@
       "owner_id": 10330,
       "owner_nickname": "thinca",
       "owner_display_name": "thinca",
-      "accepted": 6,
+      "accepted": 7,
       "waiting": 0,
       "updated_at": "2026-12-16T15:03:34+09:00"
     }
