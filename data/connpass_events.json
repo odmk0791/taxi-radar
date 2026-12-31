@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T07:36:36.970613+09:00",
+  "fetched_at": "2026-12-31T12:17:08.695319+09:00",
   "date": "20261231",
   "count": 1,
   "events": [
@@ -30,7 +30,7 @@
       "owner_id": 10330,
       "owner_nickname": "thinca",
       "owner_display_name": "thinca",
-      "accepted": 7,
+      "accepted": 6,
       "waiting": 0,
       "updated_at": "2026-12-16T15:03:34+09:00"
     }
